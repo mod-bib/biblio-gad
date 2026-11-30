@@ -62,25 +62,39 @@ antt:Marginalia skos:prefLabel "Marginalia"@it .
 antt:Marginalia skos:broader antt:Postilla .
 
 # concept 
-antt:PostillaStrutturale  a skos:Concept .
-antt:PostillaStrutturale skos:inScheme antt:AnnotationTypeThesaurus .
-antt:PostillaStrutturale skos:prefLabel "Postilla strutturale"@it .
+antt:PostillaDidattica  a skos:Concept .
+antt:PostillaDidattica skos:inScheme antt:AnnotationTypeThesaurus .
+antt:PostillaDidattica skos:prefLabel "Postilla didattica"@it .
 
-antt:PostillaStrutturale skos:broader antt:Postilla .
-
-# concept 
-antt:PostillaMetatestuale  a skos:Concept .
-antt:PostillaMetatestuale skos:inScheme antt:AnnotationTypeThesaurus .
-antt:PostillaMetatestuale skos:prefLabel "Postilla metatestuale"@it .
-
-antt:PostillaMetatestuale skos:broader antt:Postilla .
+antt:PostillaDidattica skos:broader antt:Postilla .
 
 # concept 
-antt:FonteCertificazioneLinguistica  a skos:Concept .
-antt:FonteCertificazioneLinguistica skos:inScheme antt:AnnotationTypeThesaurus .
-antt:FonteCertificazioneLinguistica skos:prefLabel "Fonte di certificazione linguistica"@it .
+antt:PostillaCriticoElogiativa  a skos:Concept .
+antt:PostillaCriticoElogiativa skos:inScheme antt:AnnotationTypeThesaurus .
+antt:PostillaCriticoElogiativa skos:prefLabel "Postilla critico-elogiativa"@it .
 
-antt:FonteCertificazioneLinguistica skos:broader antt:Postilla .
+antt:PostillaCriticoElogiativa skos:broader antt:Postilla .
+
+# concept 
+antt:PostillaCriticoNegativa  a skos:Concept .
+antt:PostillaCriticoNegativa skos:inScheme antt:AnnotationTypeThesaurus .
+antt:PostillaCriticoNegativa skos:prefLabel "Postilla critico-negativa"@it .
+
+antt:PostillaCriticoNegativa skos:broader antt:Postilla .
+
+# concept 
+antt:PostillaLetteraria  a skos:Concept .
+antt:PostillaLetteraria skos:inScheme antt:AnnotationTypeThesaurus .
+antt:PostillaLetteraria skos:prefLabel "Postilla letteraria"@it .
+
+antt:PostillaLetteraria skos:broader antt:Postilla .
+
+# concept 
+antt:PostillaPersonale  a skos:Concept .
+antt:PostillaPersonale skos:inScheme antt:AnnotationTypeThesaurus .
+antt:PostillaPersonale skos:prefLabel "Postilla personale"@it .
+
+antt:PostillaPersonale skos:broader antt:Postilla .
 
 # concept 
 antt:Commento  a skos:Concept .
