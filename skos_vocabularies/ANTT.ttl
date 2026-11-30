@@ -8,14 +8,32 @@
 antt:AnnotationTypeThesaurus a skos:ConceptScheme .
 antt:AnnotationTypeThesaurus skos:prefLabel "Annotation Type Thesaurus"@en .
 
-# concept 1
+# concept 
+antt:SegnoLettura a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
+antt:SegnoLettura skos:inScheme antt:AnnotationTypeThesaurus .
+# preferred label
+antt:SegnoLettura skos:prefLabel "Segno di lettura"@it .
+
+# concept 
+antt:Sottolineatura a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
+antt:Sottolineatura skos:inScheme antt:AnnotationTypeThesaurus .
+# preferred label
+antt:Sottolineatura skos:prefLabel "Sottolineatura"@it .
+# semantic relation
+antt:Sottolineatura skos:broader antt:SegnoLettura .
+
+# concept 
 antt:Postilla a skos:Concept .
 # for each concept you need to say it is part of the thesaurus
 antt:Postilla skos:inScheme antt:AnnotationTypeThesaurus .
 # preferred label
 antt:Postilla skos:prefLabel "Postilla"@it .
+# semantic relation
+antt:Postilla skos:broader antt:SegnoLettura .
 
-# concept 2
+# concept 
 antt:PostillaTipografo a skos:Concept .
 antt:PostillaTipografo skos:inScheme antt:AnnotationTypeThesaurus .
 antt:PostillaTipografo skos:prefLabel "Postilla per il tipografo"@it .
@@ -24,44 +42,49 @@ antt:PostillaTipografo skos:prefLabel "Postilla per il tipografo"@it .
 # and then say that me:Car is a more specific concept than me:Vehicle
 antt:PostillaTipografo skos:broader antt:Postilla .
 
-# concept 3
+# concept 
 antt:Variante  a skos:Concept .
 antt:Variante skos:inScheme antt:AnnotationTypeThesaurus .
 antt:Variante skos:prefLabel "Variante"@it .
 
 antt:Variante skos:broader antt:Postilla .
 
-# concept 4
+# concept 
 antt:NotaPossesso  a skos:Concept .
 antt:NotaPossesso skos:inScheme antt:AnnotationTypeThesaurus .
 antt:NotaPossesso skos:prefLabel "Nota di possesso"@it .
 
-antt:Variante skos:broader antt:Postilla .
-
-# concept 5
+# concept 
 antt:Marginalia  a skos:Concept .
 antt:Marginalia skos:inScheme antt:AnnotationTypeThesaurus .
 antt:Marginalia skos:prefLabel "Marginalia"@it .
 
 antt:Marginalia skos:broader antt:Postilla .
 
-# concept 6
+# concept 
 antt:PostillaStrutturale  a skos:Concept .
 antt:PostillaStrutturale skos:inScheme antt:AnnotationTypeThesaurus .
 antt:PostillaStrutturale skos:prefLabel "Postilla strutturale"@it .
 
 antt:PostillaStrutturale skos:broader antt:Postilla .
 
-# concept 7
+# concept 
 antt:PostillaMetatestuale  a skos:Concept .
 antt:PostillaMetatestuale skos:inScheme antt:AnnotationTypeThesaurus .
 antt:PostillaMetatestuale skos:prefLabel "Postilla metatestuale"@it .
 
 antt:PostillaMetatestuale skos:broader antt:Postilla .
 
-# concept 8
+# concept 
 antt:FonteCertificazioneLinguistica  a skos:Concept .
 antt:FonteCertificazioneLinguistica skos:inScheme antt:AnnotationTypeThesaurus .
 antt:FonteCertificazioneLinguistica skos:prefLabel "Fonte di certificazione linguistica"@it .
 
 antt:FonteCertificazioneLinguistica skos:broader antt:Postilla .
+
+# concept 
+antt:Commento  a skos:Concept .
+antt:Commento skos:inScheme antt:AnnotationTypeThesaurus .
+antt:Commento skos:prefLabel "Commento"@it .
+
+antt:Commento skos:broader antt:Postilla .
