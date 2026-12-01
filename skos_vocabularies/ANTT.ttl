@@ -16,6 +16,15 @@ antt:SegnoLettura skos:inScheme antt:AnnotationTypeThesaurus .
 antt:SegnoLettura skos:prefLabel "Segno di lettura"@it .
 
 # concept 
+antt:Piegatura a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
+antt:Piegatura skos:inScheme antt:AnnotationTypeThesaurus .
+# preferred label
+antt:Piegatura skos:prefLabel "Piegatura"@it .
+# semantic relation
+antt:Piegatura skos:broader antt:SegnoLettura .
+
+# concept 
 antt:Sottolineatura a skos:Concept .
 # for each concept you need to say it is part of the thesaurus
 antt:Sottolineatura skos:inScheme antt:AnnotationTypeThesaurus .
