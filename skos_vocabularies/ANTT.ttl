@@ -14,6 +14,7 @@ antt:SegnoLettura a skos:Concept .
 antt:SegnoLettura skos:inScheme antt:AnnotationTypeThesaurus .
 # preferred label
 antt:SegnoLettura skos:prefLabel "Segno di lettura"@it .
+antt:SegnoLettura skos:definition "Un qualsiasi segno lasciato sulla pagina che possa testimoniare la lettura di una copia da parte dell'autore. Può includere piegature, sottolineature e postille più o meno estese."@it .
 
 # concept 
 antt:Piegatura a skos:Concept .
@@ -32,6 +33,24 @@ antt:Sottolineatura skos:inScheme antt:AnnotationTypeThesaurus .
 antt:Sottolineatura skos:prefLabel "Sottolineatura"@it .
 # semantic relation
 antt:Sottolineatura skos:broader antt:SegnoLettura .
+
+# concept 
+antt:SottolineaturaInterlinea a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
+antt:SottolineaturaInterlinea skos:inScheme antt:AnnotationTypeThesaurus .
+# preferred label
+antt:SottolineaturaInterlinea skos:prefLabel "Sottolineatura interlinea"@it .
+# semantic relation
+antt:SottolineaturaInterlinea skos:broader antt:Sottolineatura .
+
+# concept 
+antt:SottolineaturaVerticale a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
+antt:SottolineaturaVerticale skos:inScheme antt:AnnotationTypeThesaurus .
+# preferred label
+antt:SottolineaturaVerticale skos:prefLabel "Sottolineatura verticale"@it .
+# semantic relation
+antt:SottolineaturaVerticale skos:broader antt:Sottolineatura .
 
 # concept 
 antt:Postilla a skos:Concept .
