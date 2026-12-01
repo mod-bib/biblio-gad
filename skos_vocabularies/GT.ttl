@@ -50,25 +50,34 @@ gt:Saggio skos:prefLabel "Essay"@en .
 gt:Saggio skos:broader gt:Saggistica .
 
 # concept 6
+gt:Recensione a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
+gt:Recensione skos:inScheme gt:GenreThesaurus .
+# preferred label
+gt:Recensione skos:prefLabel "Recensione"@it .
+gt:Recensione skos:prefLabel "Book Review"@en .
+gt:Recensione skos:broader gt:Saggistica .
+
+# concept 7
 gt:ArticoloTecnico a skos:Concept .
 # for each concept you need to say it is part of the thesaurus
 gt:ArticoloTecnico skos:inScheme gt:GenreThesaurus .
 # preferred label
 gt:ArticoloTecnico skos:prefLabel "Articolo tecnico"@it .
 gt:ArticoloTecnico skos:prefLabel "Technical article"@en .
-gt:ArticoloTecnico skos:broader gt:Saggistica .
-
-
-# concept 7
-antt:PostillaMetatestuale  a skos:Concept .
-antt:PostillaMetatestuale skos:inScheme antt:AnnotationTypeThesaurus .
-antt:PostillaMetatestuale skos:prefLabel "Postilla metatestuale"@it .
-
-antt:PostillaMetatestuale skos:broader antt:Postilla .
 
 # concept 8
-antt:FonteCertificazioneLinguistica  a skos:Concept .
-antt:FonteCertificazioneLinguistica skos:inScheme antt:AnnotationTypeThesaurus .
-antt:FonteCertificazioneLinguistica skos:prefLabel "Fonte di certificazione linguistica"@it .
+gt:Poesia a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
+gt:Poesia skos:inScheme gt:GenreThesaurus .
+# preferred label
+gt:Poesia skos:prefLabel "Poesia"@it .
+gt:Poesia skos:prefLabel "Poetry"@en .
 
-antt:FonteCertificazioneLinguistica skos:broader antt:Postilla .
+# concept 9 (forse troppo generico: distinguere più specifici (documentario, adattamento cinematografico, adattamento teatrale o usarlo come BT))
+gt:Sceneggiatura a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
+gt:Sceneggiatura skos:inScheme gt:GenreThesaurus .
+# preferred label
+gt:Sceneggiatura skos:prefLabel "Sceneggiatura"@it .
+gt:Sceneggiatura skos:prefLabel "Screenplay"@en .

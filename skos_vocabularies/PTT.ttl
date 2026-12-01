@@ -51,57 +51,114 @@ ptt:ArticoloSaggioVolume skos:inScheme ptt:PublicationTypeThesaurus .
 ptt:ArticoloSaggioVolume skos:prefLabel "Articolo/saggio in volume"@it .
 
 # concept 7
-ptt:ProsaRaccontoVolume a skos:Concept .
+ptt:ProsaVolume a skos:Concept .
 # for each concept you need to say it is part of the thesaurus
-ptt:ProsaRaccontoVolume skos:inScheme ptt:PublicationTypeThesaurus .
+ptt:ProsaVolume skos:inScheme ptt:PublicationTypeThesaurus .
 # preferred label
-ptt:ProsaRaccontoVolume skos:prefLabel "Prosa/racconto in volume"@it .
+ptt:ProsaVolume skos:prefLabel "Prosa in volume"@it .
 
 # concept 8
-ptt:ProsaRaccontoPeriodico a skos:Concept .
+ptt:RaccontoVolume a skos:Concept .
 # for each concept you need to say it is part of the thesaurus
-ptt:ProsaRaccontoPeriodico skos:inScheme ptt:PublicationTypeThesaurus .
+ptt:RaccontoVolume skos:inScheme ptt:PublicationTypeThesaurus .
 # preferred label
-ptt:ProsaRaccontoPeriodico skos:prefLabel "Prosa/racconto su pubblicazione periodica"@it .
+ptt:RaccontoVolume skos:prefLabel "Racconto in volume"@it .
 
 # concept 9
+ptt:ProsaPeriodico a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
+ptt:ProsaPeriodico skos:inScheme ptt:PublicationTypeThesaurus .
+# preferred label
+ptt:ProsaPeriodico skos:prefLabel "Prosa su pubblicazione periodica"@it .
+
+# concept 10
+ptt:RaccontoPeriodico a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
+ptt:RaccontoPeriodico skos:inScheme ptt:PublicationTypeThesaurus .
+# preferred label
+ptt:RaccontoPeriodico skos:prefLabel "Racconto su pubblicazione periodica"@it .
+
+# concept 11
 ptt:ArticoloSaggioPeriodico a skos:Concept .
 # for each concept you need to say it is part of the thesaurus
 ptt:ArticoloSaggioPeriodico skos:inScheme ptt:PublicationTypeThesaurus .
 # preferred label
 ptt:ArticoloSaggioPeriodico skos:prefLabel "Articolo/saggio su pubblicazione periodica"@it .
 
-# concept 10
+# concept 12
 ptt:PoesiaPeriodico a skos:Concept .
 # for each concept you need to say it is part of the thesaurus
 ptt:PoesiaPeriodico skos:inScheme ptt:PublicationTypeThesaurus .
 # preferred label
 ptt:PoesiaPeriodico skos:prefLabel "Poesia su pubblicazione periodica"@it .
 
-# concept 11
+# concept 13
 ptt:PoesiaVolume a skos:Concept .
 # for each concept you need to say it is part of the thesaurus
 ptt:PoesiaVolume skos:inScheme ptt:PublicationTypeThesaurus .
 # preferred label
 ptt:PoesiaVolume skos:prefLabel "Poesia in volume"@it .
 
-# concept 12
+# concept 14
 ptt:TraduzioneVolume a skos:Concept .
 # for each concept you need to say it is part of the thesaurus
 ptt:TraduzioneVolume skos:inScheme ptt:PublicationTypeThesaurus .
 # preferred label
 ptt:TraduzioneVolume skos:prefLabel "Traduzione in volume"@it .
 
-# concept 13
+# concept 15
 ptt:TraduzionePeriodico a skos:Concept .
 # for each concept you need to say it is part of the thesaurus
 ptt:TraduzionePeriodico skos:inScheme ptt:PublicationTypeThesaurus .
 # preferred label
 ptt:TraduzionePeriodico skos:prefLabel "Traduzione su pubblicazione periodica"@it .
 
-# concept 14
+# concept 16
 ptt:Capitolo a skos:Concept .
 # for each concept you need to say it is part of the thesaurus
 ptt:Capitolo skos:inScheme ptt:PublicationTypeThesaurus .
 # preferred label
 ptt:Capitolo skos:prefLabel "Capitolo"@it .
+
+# concept 17
+ptt:OperaCompleta a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
+ptt:OperaCompleta skos:inScheme ptt:PublicationTypeThesaurus .
+# preferred label
+ptt:OperaCompleta skos:prefLabel "Opera completa"@it .
+
+# concept 18
+ptt:EdizioneCritica a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
+ptt:EdizioneCritica skos:inScheme ptt:PublicationTypeThesaurus .
+# preferred label
+ptt:EdizioneCritica skos:prefLabel "Edizione critica"@it .
+
+# concept 19
+ptt:EdizioneScientifica a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
+ptt:EdizioneScientifica skos:inScheme ptt:PublicationTypeThesaurus .
+# preferred label
+ptt:EdizioneScientifica skos:prefLabel "Edizione scientifica"@it .
+
+# concept 20 
+ptt:EdizioneScientificaDigitale a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
+ptt:EdizioneScientificaDigitale skos:inScheme ptt:PublicationTypeThesaurus .
+# preferred label
+ptt:EdizioneScientificaDigitale skos:prefLabel "Edizione scientifica digitale"@it .
+
+# concept 21
+ptt:Lettera a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
+ptt:Lettera skos:inScheme ptt:PublicationTypeThesaurus .
+# preferred label
+ptt:Lettera skos:prefLabel "Lettera"@it .
+
+# concept 21
+ptt:Carteggio a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
+ptt:Carteggio skos:inScheme ptt:PublicationTypeThesaurus .
+# preferred label
+ptt:Carteggio skos:prefLabel "Carteggio"@it .
+
