@@ -55,11 +55,10 @@ gt:Recensione a skos:Concept .
 gt:Recensione skos:inScheme gt:GenreThesaurus .
 # preferred label
 gt:Recensione skos:prefLabel "Recensione"@it .
-gt:Recensione skos:prefLabel "Review"@en 
+gt:Recensione skos:prefLabel "Review"@en .
 
 # concept 7
 gt:ArticoloTecnico a skos:Concept .
-# for each concept you need to say it is part of the thesaurus
 gt:ArticoloTecnico skos:inScheme gt:GenreThesaurus .
 # preferred label
 gt:ArticoloTecnico skos:prefLabel "Articolo tecnico"@it .
