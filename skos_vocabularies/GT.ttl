@@ -85,8 +85,8 @@ gt:Giornale a skos:Concept .
 # for each concept you need to say it is part of the thesaurus
 gt:Giornale skos:inScheme gt:GenreThesaurus .
 # preferred label
-gt:Giornale skos:prefLabel "Intervista"@it .
-gt:Giornale skos:prefLabel "Interview"@en .
+gt:Giornale skos:prefLabel "Giornale"@it .
+gt:Giornale skos:prefLabel "Diary"@en .
 gt:Giornale skos:broader gt:Saggistica .
 
 # concept 11

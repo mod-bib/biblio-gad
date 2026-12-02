@@ -44,11 +44,18 @@ ptt:Interventi skos:inScheme ptt:PublicationTypeThesaurus .
 ptt:Interventi skos:prefLabel "Interventi"@it .
 
 # concept 6
-ptt:ArticoloSaggioVolume a skos:Concept .
+ptt:ArticoloVolume a skos:Concept .
 # for each concept you need to say it is part of the thesaurus
-ptt:ArticoloSaggioVolume skos:inScheme ptt:PublicationTypeThesaurus .
+ptt:ArticoloVolume skos:inScheme ptt:PublicationTypeThesaurus .
 # preferred label
-ptt:ArticoloSaggioVolume skos:prefLabel "Articolo/saggio in volume"@it .
+ptt:ArticoloVolume skos:prefLabel "Articolo in volume"@it .
+
+# concept 6
+ptt:SaggioVolume a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
+ptt:SaggioVolume skos:inScheme ptt:PublicationTypeThesaurus .
+# preferred label
+ptt:SaggioVolume skos:prefLabel "Saggio in volume"@it .
 
 # concept 7
 ptt:ProsaVolume a skos:Concept .
@@ -79,11 +86,18 @@ ptt:RaccontoPeriodico skos:inScheme ptt:PublicationTypeThesaurus .
 ptt:RaccontoPeriodico skos:prefLabel "Racconto su pubblicazione periodica"@it .
 
 # concept 11
-ptt:ArticoloSaggioPeriodico a skos:Concept .
+ptt:ArticoloPeriodico a skos:Concept .
 # for each concept you need to say it is part of the thesaurus
-ptt:ArticoloSaggioPeriodico skos:inScheme ptt:PublicationTypeThesaurus .
+ptt:ArticoloPeriodico skos:inScheme ptt:PublicationTypeThesaurus .
 # preferred label
-ptt:ArticoloSaggioPeriodico skos:prefLabel "Articolo/saggio su pubblicazione periodica"@it .
+ptt:ArticoloPeriodico skos:prefLabel "Articolo su pubblicazione periodica"@it .
+
+# concept 11
+ptt:SaggioPeriodico a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
+ptt:SaggioPeriodico skos:inScheme ptt:PublicationTypeThesaurus .
+# preferred label
+ptt:SaggioPeriodico skos:prefLabel "Saggio su pubblicazione periodica"@it .
 
 # concept 12
 ptt:PoesiaPeriodico a skos:Concept .
@@ -133,6 +147,7 @@ ptt:EdizioneCritica a skos:Concept .
 ptt:EdizioneCritica skos:inScheme ptt:PublicationTypeThesaurus .
 # preferred label
 ptt:EdizioneCritica skos:prefLabel "Edizione critica"@it .
+ptt:EdizioneCritica skos:prefLabel "Critical Edition"@en .
 
 # concept 19
 ptt:EdizioneScientifica a skos:Concept .
@@ -140,6 +155,7 @@ ptt:EdizioneScientifica a skos:Concept .
 ptt:EdizioneScientifica skos:inScheme ptt:PublicationTypeThesaurus .
 # preferred label
 ptt:EdizioneScientifica skos:prefLabel "Edizione scientifica"@it .
+ptt:EdizioneScientifica skos:prefLabel "Scholarly Edition"@en .
 
 # concept 20 
 ptt:EdizioneScientificaDigitale a skos:Concept .
@@ -147,6 +163,7 @@ ptt:EdizioneScientificaDigitale a skos:Concept .
 ptt:EdizioneScientificaDigitale skos:inScheme ptt:PublicationTypeThesaurus .
 # preferred label
 ptt:EdizioneScientificaDigitale skos:prefLabel "Edizione scientifica digitale"@it .
+ptt:EdizioneScientificaDigitale skos:prefLabel "Digital Scholarly Edition"@en .
 
 # concept 21
 ptt:Lettera a skos:Concept .
