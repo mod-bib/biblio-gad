@@ -163,6 +163,46 @@ nav a:hover {
 #author-banner:hover, #model-banner:hover {
     background-color: rgba(148, 140, 174, 0.5);
 }
+/*----Model page----*/
+.class-or-prop {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.title-of-work {
+    font-style: italic;
+}
+
+.onto-diagram-figure {
+  border: thin silver solid;
+  border-radius: 10px;
+  display: flex;
+  flex-flow: column;
+  padding: 5px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.diagram-figcaption {
+  border-top: 1px solid silver;
+  color: black;
+  font: italic smaller sans-serif;
+  padding: 0.5em 0;
+  text-align: center;
+}
+
+#work-level-title, #expression-level-title, #manifestation-level-title, #item-level-title {
+    background-color: darkslategray;
+    color: white;
+    border-radius: 5px;
+    padding: 0.5em;
+    max-width: fit-content;
+    margin-top: 1em;
+}
+
+#skos-voc-sec {
+    padding: 1em;
+}
+
 /*----Case studies page----*/
 #main-case-studies {
     padding: 0;
