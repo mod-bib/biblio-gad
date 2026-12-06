@@ -113,18 +113,18 @@ nav a:hover {
 .title-highlight {
     font-weight: bold;
 }
-#project {
+#project, #main-model {
     height: fit-content;
     padding: 5em;
 }
-#project h1, #project h2 {
+#project h1, #project h2, #main-model h1, #main-model h2 {
     font-family: 'Georgia';
     color: black;
 }
-#project h1 {
+#project h1, #main-model h1 {
     font-size: 3.5em;
 }
-#project p {
+#project p, #main-model p {
     font-size: 1.5em;
 }
 #biblio h1:first-child, #tei-encoding h1:first-child, #main-doc h1:first-child {
