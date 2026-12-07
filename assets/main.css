@@ -124,7 +124,7 @@ nav a:hover {
 #project h1, #main-model h1 {
     font-size: 3.5em;
 }
-#project p, #main-model p {
+#project p, #main-model p, #main-model li {
     font-size: 1.5em;
 }
 #biblio h1:first-child, #tei-encoding h1:first-child, #main-doc h1:first-child {
