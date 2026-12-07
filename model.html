@@ -71,6 +71,401 @@
             <figure class="onto-diagram-figure"><img class="diagram-img" src="" alt="Item level diagram"/><figcaption class="diagram-figcaption">PriBibO - Item level diagram</figcaption></figure>
             <p> <!--PARAGRAFO SU ANNOTAZIONI--> </p>
             <!--accordion overview-->
+            <div class="accordion" id="accordionExample">
+              <div class="card">
+                <div class="card-header" id="headingOne">
+                  <h2 class="mb-0">
+                    <button class="btn btn-link" type="button" data-toggle="collapse" data-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                      Classes and Properties Overview
+                    </button>
+                  </h2>
+              </div>
+
+              <div id="collapseOne" class="collapse show" aria-labelledby="headingOne" data-parent="#accordionExample">
+                <div class="card-body">
+                  <p>The following tables offer an overview of the classes and properties in the model. For classes and properties reused from existing ontologies, where relevant the description provided in the ontology documentation is complemented by additional information.</p>
+                  <h3>Classes</h3>
+                  <table class="table table-hover table-bordered">
+                    <thead>
+                      <tr>
+                        <th scope="col">Class</th>
+                        <th scope="col">Description</th>
+                        <th scope="col">Source</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>F1 Work</td>
+                        <td>«This class comprises distinct intellectual ideas conveyed in artistic and intellectual creations, such a poems, stories or musical compositions».</td>
+                        <td>LRMoo</td>
+                      </tr>
+                      <tr>
+                        <td>F2 Expression</td>
+                        <td>«This class comprises the intellectual or artistic realisations of Works in the form of identifiable immaterial objects, such as texts, poems, jokes, musical or choreographic notations, movement pattern, sound pattern, images, multimedia objects, or any combination of such forms».</td>
+                        <td>LRMoo</td>
+                      </tr>
+                      <tr>
+                        <td>F3 Manifestation</td>
+                        <td>«This class comprises products rendering one or more Expressions. A Manifestation is defined by both the overall content and the form of its presentation. The substance of F3 Manifestation is not only signs, but also the manner in which they are presented to be consumed by users, including the kind of media adopted».</td>
+                        <td>LRMoo</td>
+                      </tr>
+                      <tr>
+                        <td>Volume Publication</td>
+                        <td>A subclass of F3 Manifestation limited to publications in volume.</td>
+                        <td>PriBibO</td>
+                      </tr>
+                      <tr>
+                        <td>PublicationComponent</td>
+                        <td>The individual contributions published either within a volume (chapters, contributions within a collection) or in a periodical issue.</td>
+                        <td>PriBibO</td>
+                      </tr>
+                      <tr>
+                        <td>Periodical</td>
+                        <td>«A group of related documents issued at regular intervals»</td>
+                        <td>BiBO</td>
+                      </tr>
+                      <tr>
+                        <td>PeriodicalIssue</td>
+                        <td>Issue of a periodical.</td>
+                        <td>PriBibO</td>
+                      </tr>
+                      <tr>
+                        <td>F5 Item</td>
+                        <td>«This class comprises physical objects (printed books, scores, CDs, DVDs, CD-ROMS, etc.) that were produced by (P186i) an industrial process involving a given instance of F3 Manifestation».</td>
+                        <td>LRMoo</td>
+                      </tr>
+                      <tr>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                      </tr>
+                      <tr>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                      </tr>
+                      <tr>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                      </tr>
+                      <tr>
+                        <td>PublishingHouse</td>
+                        <td>The Publishing House responsible for publishing a book.</td>
+                        <td>PriBibO</td>
+                      </tr>
+                      <tr>
+                        <td>Person</td>
+                        <td>«A person (alive, dead, undead, or fictional)». In the model it refers to authors and other contributors».</td>
+                        <td>Schema.org</td>
+                      </tr>
+                      <tr>
+                        <td>Place</td>
+                        <td>«Entities that have a somewhat fixed, physical extension».</td>
+                        <td>Schema.org</td>
+                      </tr>
+                      <tr>
+                        <td>E39 Actor</td>
+                        <td>«This class comprises people, either individually or in groups, who have the potential to perform intentional actions of kinds for which they can be held responsible». In the model it is used to record the keeper of an item».</td>
+                        <td>CIDOC-CRM</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                  <!--object properties-->
+                  <h3>Object Properties</h3>
+                  <table class="table table-hover table-bordered">
+                    <thead>
+                      <tr>
+                        <th scope="col">Property</th>
+                        <th scope="col">Domain &rarr; Range</th>
+                        <th scope="col">Description</th>
+                        <th scope="col">Cardinality</th>
+                        <th scope="col">Source</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>R3 is realised in</td>
+                        <td>F1 Work &rarr; F2 Expression</td>
+                        <td>Relates a Work to an Expression that realizes it.</td>
+                        <td>1..*</td>
+                        <td>LRMoo</td>
+                      </tr>
+                      <tr>
+                        <td>R4 is embodied in</td>
+                        <td>F2 Expression &rarr; F3 Manifestation</td>
+                        <td>Relates an Expression to a Manifestation that embodies it.</td>
+                        <td>1..*</td>
+                        <td>LRMoo</td>
+                      </tr>
+                      <tr>
+                        <td>R7i is exemplified by</td>
+                        <td>F3 Manifestation  &rarr; F5 Item</td>
+                        <td>Relates a Manifestation to an Item that exemplifies it.</td>
+                        <td>0..*</td>
+                        <td>LRMoo</td>
+                      </tr>
+                      <tr>
+                        <td>P30135 has work manifested</td>
+                        <td>F3 Manifestation &rarr; F1 Work</td>
+                        <td>Relates a Manifestation to a Work</td>
+                        <td></td>
+                        <td>RDA</td>
+                      </tr>
+                      <tr>
+                        <td>P40069 has related work of item</td>
+                        <td>F5 Item &rarr; F1 Work</td>
+                        <td>Relates an Item to a Work.</td>
+                        <td></td>
+                        <td>RDA</td>
+                      </tr>
+                      <tr>
+                        <td>isCarriedBy</td>
+                        <td>F2 Expression &rarr; PublicationComponent</td>
+                        <td>Relates an Expression to the individual contribution which carries it.</td>
+                        <td></td>
+                        <td>PriBibO</td>
+                      </tr>
+                      <tr>
+                        <td>isRepresentedBy</td>
+                        <td>PublicationComponent &rarr; F5 Item</td>
+                        <td>Relates a contribution to the related copy held in the author's library.</td>
+                        <td></td>
+                        <td>PriBibO</td>
+                      </tr>
+                      <tr>
+                        <td>R2 is derivative of</td>
+                        <td>F1 Work &rarr; F1 Work</td>
+                        <td></td>
+                        <td></td>
+                        <td>LRMoo</td>
+                      </tr>
+                      <tr>
+                        <td>R5i is component of</td>
+                        <td>F2 Expression &rarr; F2 Expression</td>
+                        <td>Connects an Expression to the Expression it is part of (e.g. chapters in a novel, stories in a collection).</td>
+                        <td></td>
+                        <td>LRMoo</td>
+                      </tr>
+                      <tr>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                      </tr>
+                      <tr>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                      </tr>
+                      <tr>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                      </tr>
+                      <tr>
+                        <td>R71i is part of</td>
+                        <td>F3 Manifestation &rarr; F3 Manifestation</td>
+                        <td>Connects Manifestations to the multivolume editions they are part of.</td>
+                        <td></td>
+                        <td>LRMoo</td>
+                      </tr>
+                      <tr>
+                        <td>isIncludedInVolume</td>
+                        <td>PublicationComponent &rarr; VolumePublication</td>
+                        <td>Connects editions to their components (contributions, chapters, etc.).</td>
+                        <td></td>
+                        <td>PriBibO</td>
+                      </tr>
+                      <tr>
+                        <td>isIncludedInPeriodicalIssue</td>
+                        <td>PublicationComponent &rarr; PeriodicalIssue</td>
+                        <td>Connects periodical issues to their components (contributions, chapters, etc.).</td>
+                        <td></td>
+                        <td>PriBibO</td>
+                      </tr>
+                      <tr>
+                        <td>hasPeriodicalIssue</td>
+                        <td>bibo:Periodical &rarr; PeriodicalIssue</td>
+                        <td>Connects a periodical to its issues.</td>
+                        <td></td>
+                        <td>PriBibO</td>
+                      </tr>
+                      <tr>
+                        <td>P60306 is continued by</td>
+                        <td>bibo:Periodical &rarr; bibo:Periodical<br/>PublicationComponent &rarr; PublicationComponent</td>
+                        <td>Connects a Periodical to a Periodical which continues it or a PublicationComponent published as an episode and continued in a following issue.</td>
+                        <td></td>
+                        <td>RDA (Unconstrained)</td>
+                      </tr>
+                      <tr>
+                        <td>P30088 has place of publication</td>
+                        <td>Publication &rarr; schema:Place</td>
+                        <td>Connects a book to its place of publication.</td>
+                        <td></td>
+                        <td>RDA (Unconstrained)</td>
+                      </tr>
+                      <tr>
+                        <td>hasSourceWork</td>
+                        <td>F1 Work &rarr; F1 Work</td>
+                        <td></td>
+                        <td></td>
+                        <td>PriBibO</td>
+                      </tr>
+                      <tr>
+                        <td>schema:contributor</td>
+                        <td>Publication &rarr; schema:Person</td>
+                        <td>Connects a publication to a person who contributed to it (e.g. an editor).</td>
+                        <td></td>
+                        <td>Schema.org</td>
+                      </tr>
+                      <tr>
+                        <td>publisher</td>
+                        <td>Publication &rarr; PublishingHouse</td>
+                        <td>Connects a publication to the publishing house which published it.</td>
+                        <td></td>
+                        <td>PriBibO</td>
+                      </tr>
+                      <tr>
+                        <td>schema:author</td>
+                        <td>F1 Work &rarr; schema:Person</td>
+                        <td>Connects a work to its creators.</td>
+                        <td></td>
+                        <td>Schema.org</td>
+                      </tr>
+                      <tr>
+                        <td>P50 has current keeper</td>
+                        <td>F5 Item &rarr; E39 Actor</td>
+                        <td>Connects an item to its holding institution.</td>
+                        <td></td>
+                        <td>CIDOC-CRM</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                  <!--Data properties-->
+                  <h3>Data Properties</h3>
+                  <table class="table table-hover table-bordered">
+                    <thead>
+                      <tr>
+                        <th scope="col">Property</th>
+                        <th scope="col">Domain &rarr; Range</th>
+                        <th scope="col">Description</th>
+                        <th scope="col">Cardinality</th>
+                        <th scope="col">Source</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>hasPosition</td>
+                        <td>F2 Expression &rarr; xsd:integer</td>
+                        <td>Records the position within a collection of a component Expression.</td>
+                        <td>0..1</td>
+                        <td>PriBibO</td>
+                      </tr>
+                      <tr>
+                        <td>hasNote</td>
+                        <td>&rarr; xsd:string</td>
+                        <td>Records additional information about an Expression or Manifestation.</td>
+                        <td>0..*</td>
+                        <td>PriBibO</td>
+                      </tr>
+                      <tr>
+                        <td>P30011 has date of publication</td>
+                        <td>VolumePublication  &rarr; rdfs:Literal</td>
+                        <td>Records the publication date of a book</td>
+                        <td>0..*</td>
+                        <td>RDA</td>
+                      </tr>
+                      <tr>
+                        <td>hasCompositionDateFrom</td>
+                        <td>F2 Expression &rarr; rdfs:Literal</td>
+                        <td>Relates a Manifestation to a Work</td>
+                        <td></td>
+                        <td>RDA</td>
+                      </tr>
+                      <tr>
+                        <td>hasCompositionDateTo</td>
+                        <td>F2 Expression &rarr; rdfs:Literal</td>
+                        <td>Relates an Item to a Work.</td>
+                        <td></td>
+                        <td>RDA</td>
+                      </tr>
+                      <tr>
+                        <td>isPartOfSection</td>
+                        <td>F3 Manifestation &rarr; xsd:string</td>
+                        <td>Connects an individual contribution to the section it is part of.</td>
+                        <td></td>
+                        <td>PriBibO</td>
+                      </tr>
+                      <tr>
+                        <td>schema:pagination</td>
+                        <td>PublicationComponent &rarr; xsd:string</td>
+                        <td>Records the page numbers of a contribution in volume or periodical issue.</td>
+                        <td></td>
+                        <td>Schema.org</td>
+                      </tr>
+                      <tr>
+                        <td>P30106 has series statement</td>
+                        <td>Publication &rarr; xsd:string</td>
+                        <td>Specifies the series for volume editions.</td>
+                        <td></td>
+                        <td>RDA</td>
+                      </tr>
+                      <tr>
+                        <td>hasIssueDetails</td>
+                        <td>PeriodicalIssue &rarr; xsd:string</td>
+                        <td>Records publication information about a periodical issue.</td>
+                        <td></td>
+                        <td>PriBibO</td>
+                      </tr>
+                      <tr>
+                        <td>isAnnotated</td>
+                        <td>F5 Item &rarr; xsd:boolean</td>
+                        <td>Specified whether an item is annotated.</td>
+                        <td></td>
+                        <td>PriBibO</td>
+                      </tr>
+                      <tr>
+                        <td>schema:birthDate</td>
+                        <td>schema:Person &rarr; xsd:date</td>
+                        <td>Records the date of birth of the author.</td>
+                        <td></td>
+                        <td>PriBibO</td>
+                      </tr>
+                      <tr>
+                        <td>schema:deathDate</td>
+                        <td>schema:Person &rarr; xsd:date</td>
+                        <td>Records the date of death of the author.</td>
+                        <td></td>
+                        <td>PriBibO</td>
+                      </tr>
+                      <tr>
+                        <td>hasPseudonym</td>
+                        <td>schema:Person &rarr; xsd:string</td>
+                        <td>Specifies eventual pseudonyms used by an author.</td>
+                        <td></td>
+                        <td>PriBibO</td>
+                      </tr>
+                      <tr>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                      </tr>
+                      <tr>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                      </tr>
+                      <tr>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
             <h2 id="skos-voc-sec">SKOS Vocabularies</h2>
             <p></p>
         </div>
@@ -89,5 +484,11 @@
             </div>
         </div>
     </main>
+
+    <!--bootstrap-->
+    <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js" integrity="sha384-J6qa4849blE2+poT4WnyKhv5vZF5SrPo0iEjwBvKU7imGFAV0wwj1yYfoRSJoZ+n" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/js/bootstrap.min.js" integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6" crossorigin="anonymous"></script>
+
 </body>
 </html>

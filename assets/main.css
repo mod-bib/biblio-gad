@@ -157,7 +157,7 @@ nav a:hover {
 #author-banner > h3, #model-banner > h3 {
     font-size:xx-large;
     font-weight: bold;
-    color:darkslategray;
+    color:#2f4f4f;
     transition: color 0.3s ease-in;
 }
 #author-banner:hover, #model-banner:hover {
@@ -198,6 +198,38 @@ nav a:hover {
     padding: 0.5em;
     max-width: fit-content;
     margin-top: 1em;
+}
+
+.accordion button {
+    color:white;
+    text-decoration: none;
+    font-size: 0.8em;
+}
+
+.accordion button:hover {
+    color:white;
+    text-decoration: none;
+}
+
+.card-header {
+    background-color: rgba(79, 47, 79, 0.9);
+}
+
+.card-body p {
+    font-size: small;
+}
+
+.card-body h3 {
+    background-color: rgba(66, 111, 111, 0.8);
+    width: fit-content;
+    color: white;
+    border-radius: 5px;
+    padding: 0.2em;
+}
+
+#collapseOne {
+    height: 35em;
+    overflow-y: scroll;
 }
 
 #skos-voc-sec {
