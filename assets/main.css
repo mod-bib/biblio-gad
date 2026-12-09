@@ -91,7 +91,6 @@ nav a:hover {
     position: absolute;
     top: 0;
     left: 0;
-    background-color: rgba(14, 27, 29, 0.7);
     background-color: rgba(255, 255, 255, 0.5);
     padding: 0;
 }
@@ -103,11 +102,13 @@ nav a:hover {
     text-align: center;
     font-size: 5em;
     color: black;
+    color: darkslategray;
 }
 #cover-subtitle {
     font-family: 'Georgia';
     font-size: 2em;
     color: black;
+    color: darkslategray;
     text-align: center;
 }
 .title-highlight {
