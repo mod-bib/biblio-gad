@@ -191,13 +191,17 @@ nav a:hover {
   text-align: center;
 }
 
-#work-level-title, #expression-level-title, #manifestation-level-title, #item-level-title {
+#work-level-title, #expression-level-title, #manifestation-level-title, #item-level-title, #antt-title, #gt-title, #ptt-title {
     background-color: darkslategray;
     color: white;
     border-radius: 5px;
     padding: 0.5em;
     max-width: fit-content;
     margin-top: 1em;
+}
+
+.accordion {
+    margin-top: 3em;
 }
 
 .accordion button {
@@ -233,7 +237,7 @@ nav a:hover {
 }
 
 #skos-voc-sec {
-    padding: 1em;
+    padding-top: 2em;
 }
 
 /*----Case studies page----*/
