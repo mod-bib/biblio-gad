@@ -221,7 +221,7 @@ nav a:hover {
 }
 
 .card-body p {
-    font-size: small;
+    font-size: large !important;
 }
 
 .card-body h3 {
