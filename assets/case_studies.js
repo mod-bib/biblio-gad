@@ -1,7 +1,34 @@
 const divCase1 = document.getElementById("case-1-sec")
 const divCase2 = document.getElementById("case-2-sec")
 
+const btnVolumi = document.getElementById("button-volumi")
+const btnContributi = document.getElementById("button-contributi")
+
+const divVolumi = document.getElementById("div-volumi")
+const divContributi = document.getElementById("div-contributi")
+
+
 document.addEventListener("DOMContentLoaded", (event) => {
+   // show volumes section
+   btnVolumi.addEventListener("click", () => {
+      showVolumesSec()
+   })
+   // show publication section
+   btnContributi.addEventListener("click", () => {
+      showContributesSec()
+   })
+
+   function showVolumesSec() {
+      console.log("Volumes button has been clicked")
+      divVolumi.classList.remove("d-none");
+      divContributi.classList.add("d-none");
+    } 
+   function showContributesSec() {
+      console.log("Contributes button has been clicked")
+      divVolumi.classList.add("d-none");
+      divContributi.classList.remove("d-none");
+   }
+
    const jsonRequest = new Request("data/sample_data_context.json");
 
    fetch(jsonRequest)
@@ -34,7 +61,7 @@ document.addEventListener("DOMContentLoaded", (event) => {
             // display work buttons
             if (classInfo == "F1_Work" && !excludedWorks.includes(entityId)) {
                workDiv.appendChild(document.createElement("button")).textContent = data["@graph"][i]["gbo:hasTitle"]
-               divCase1.appendChild(workDiv)
+               divVolumi.appendChild(workDiv)
             }
             // create publication boxes
             var publicationClasses = ["Publication", "PublicationComponent"]
@@ -201,7 +228,7 @@ document.addEventListener("DOMContentLoaded", (event) => {
 
                   pubDiv.appendChild(itemDiv)
                }
-               divCase1.appendChild(pubDiv)
+               divVolumi.appendChild(pubDiv)
 
                // poi lookup per relazioni con altre entità
          })

@@ -393,10 +393,22 @@ div[data-classType] {
     height: fit-content;
 }
 
-#tabs-case-studies {
-    height: 3.5em;
+.select-button-container {
+    display: flex;
+    justify-content: center;
+}
+
+.select-sec-case-1 {
+    height: 2em;
     font-size: larger;
+    margin: 0.5em;
     margin-top: 2.5em;
+    border:1px solid silver;
+}
+
+#div-volumi, #div-contributi {
+    height: 100%;
+    background-color: white;
 }
 
 /*----Footer----*/
