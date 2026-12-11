@@ -14,6 +14,8 @@
 
 lrmoo:R2_is_derivative_of a owl:ObjectProperty .
 
+lrmoo:R2i_has_derivative a owl:ObjectProperty .
+
 lrmoo:R3_is_realised_in a owl:ObjectProperty .
 
 lrmoo:R3i_realises a owl:ObjectProperty .
@@ -23,6 +25,8 @@ lrmoo:R4_embodies a owl:ObjectProperty .
 lrmoo:R4i_is_embodied_in a owl:ObjectProperty .
 
 lrmoo:R5i_is_component_of a owl:ObjectProperty .
+
+lrmoo:R5_has_component a owl:ObjectProperty .
 
 lrmoo:R71i_is_part_of a owl:ObjectProperty .
 
@@ -66,7 +70,11 @@ schema1:pagination a owl:DatatypeProperty .
 
 crm:P50_has_current_keeper a owl:ObjectProperty .
 
+crm:P50i_is_current_keeper_of a owl:ObjectProperty .
+
 gbo:carries a owl:ObjectProperty .
+
+gbo:hasAnnotationType a owl:ObjectProperty .
 
 gbo:hasCompositionDateFrom a owl:DatatypeProperty .
 
@@ -100,6 +108,8 @@ gbo:hasTitle a owl:DatatypeProperty .
 
 gbo:hasWork a owl:ObjectProperty .
 
+gbo:includes a owl:ObjectProperty .
+
 gbo:isAnnotated a owl:DatatypeProperty .
 
 gbo:isCarriedBy a owl:ObjectProperty .
@@ -113,6 +123,8 @@ gbo:isPartOfSection a owl:DatatypeProperty .
 gbo:isRepresentedBy a owl:ObjectProperty .
 
 gbo:isSourceWorkFor a owl:ObjectProperty .
+
+gbo:publishes a owl:ObjectProperty .
 
 #actors
 
