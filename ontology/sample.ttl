@@ -334,8 +334,8 @@ gbo:isSourceWorkFor a owl:ObjectProperty .
 
 <https://github.com/mod-bib/biblio-gad/ontology/publication/publication_la_1945> a gbo:Publication ;
     lrmoo:R4_embodies <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_la_seconda_edizione> ;
-    lrmoo:R7i_is_exemplified_by <https://github.com/mod-bib/biblio-gad/ontology/item/item_la_1945_bal>,
-        <https://github.com/mod-bib/biblio-gad/ontology/item/item_la_1945_btm> ;
+    lrmoo:R7i_is_exemplified_by <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1945_bal_1>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1945_bal_2>, <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1945_bal_3>, <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1945_btm> ;
     rdam:P30011_has_date_of_publication "1945"^^xsd:gYear ;
     rdam:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_firenze> ;
     rdam:P30106_has_series_statement "Quaderni di letteratura e d'arte;8-9"^^xsd:string ;
@@ -378,8 +378,8 @@ gbo:isSourceWorkFor a owl:ObjectProperty .
 
 <https://github.com/mod-bib/biblio-gad/ontology/publication/publication_la_1944> a gbo:Publication ;
     lrmoo:R4_embodies <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_la_princeps> ;
-    lrmoo:R7i_is_exemplified_by <https://github.com/mod-bib/biblio-gad/ontology/item/item_la_1943_bal>,
-        <https://github.com/mod-bib/biblio-gad/ontology/item/item_la_1944_btm> ;
+    lrmoo:R7i_is_exemplified_by <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1943_bal>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1944_btm> ;
     rdam:P30011_has_date_of_publication "1944"^^xsd:gYear ;
     rdam:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_firenze> ;
     rdam:P30106_has_series_statement "Quaderni di letteratura e d'arte;8-9"^^xsd:string ;
@@ -392,47 +392,83 @@ gbo:isSourceWorkFor a owl:ObjectProperty .
 
 # items
 
-<https://github.com/mod-bib/biblio-gad/ontology/item/item_centrale_1953_bal> a lrmoo:F5_Item ;
+<https://github.com/mod-bib/biblio-gad/ontology/offprintitem/offprintitem_centrale_1953_bal> a gbo:OffprintItem ;
     rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/work/work_la_centrale_di_cornigliano> ;
     crm:P50_has_current_keeper <https://github.com/mod-bib/biblio-gad/ontology/actor/actor_bal> ;
-    gbo:hasIdentifier "item_centrale_1953_bal"^^xsd:string ;
+    gbo:hasIdentifier "offprintitem_centrale_1953_bal"^^xsd:string ;
     gbo:hasNote "Estratto da «Civiltà delle macchine»"^^xsd:string ;
     gbo:hasTitle "La centrale di Cornigliano"^^xsd:string ;
     gbo:isAnnotated false ;
     gbo:represents <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_centrale_di_cornigliano_1953> .
 
-<https://github.com/mod-bib/biblio-gad/ontology/item/item_la_1943_bal> a lrmoo:F5_Item ;
+<https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1943_bal> a gbo:VolumeItem ;
     lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/publication/publication_la_1944> ;
     rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/work/work_la> ;
     crm:P50_has_current_keeper <https://github.com/mod-bib/biblio-gad/ontology/actor/actor_bal> ;
-    gbo:hasIdentifier "item_l'a_1943_bal"^^xsd:string ;
+    gbo:hasIdentifier "volumeitem_l'a_1944_bal"^^xsd:string ;
+    gbo:hasNote "Nota di possesso autografa e postille"^^xsd:string ;
     gbo:hasTitle "L'Adalgisa - Disegni milanesi"^^xsd:string ;
     gbo:isAnnotated true .
 
-<https://github.com/mod-bib/biblio-gad/ontology/item/item_la_1944_btm> a lrmoo:F5_Item ;
+<https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1944_bal> a gbo:VolumeItem ;
+    lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/publication/publication_la_1944> ;
+    rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/work/work_la> ;
+    crm:P50_has_current_keeper <https://github.com/mod-bib/biblio-gad/ontology/actor/actor_bal> ;
+    gbo:hasIdentifier "volumeitem_l'a_1944_bal"^^xsd:string ;
+    gbo:hasNote "Nota di possesso autografa e postille"^^xsd:string ;
+    gbo:hasTitle "L'Adalgisa - Disegni milanesi"^^xsd:string ;
+    gbo:isAnnotated true .
+
+<https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1944_btm> a gbo:VolumeItem ;
     lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/publication/publication_la_1944> ;
     rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/work/work_la> ;
     crm:P50_has_current_keeper <https://github.com/mod-bib/biblio-gad/ontology/actor/actor_btm> ;
-    gbo:hasIdentifier "item_l'a_1944_btm"^^xsd:string ;
+    gbo:hasIdentifier "volumeitem_l'a_1944_btm"^^xsd:string ;
     gbo:hasNote "Postille per il tipografo"^^xsd:string ;
     gbo:hasTitle "L'Adalgisa - Disegni milanesi"^^xsd:string ;
     gbo:isAnnotated true .
 
-<https://github.com/mod-bib/biblio-gad/ontology/item/item_la_1945_bal> a lrmoo:F5_Item ;
+<https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1945_bal_1> a gbo:VolumeItem ;
     lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/publication/publication_la_1945> ;
     rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/work/work_la> ;
     crm:P50_has_current_keeper <https://github.com/mod-bib/biblio-gad/ontology/actor/actor_bal> ;
-    gbo:hasIdentifier "item_l'a_1945_bal"^^xsd:string ;
+    gbo:hasIdentifier "volumeitem_l'a_1945_bal_1"^^xsd:string ;
+    gbo:hasNote "Nota di possesso autografa"^^xsd:string ;
     gbo:hasTitle "L'Adalgisa - Disegni milanesi"^^xsd:string ;
     gbo:isAnnotated true .
 
-<https://github.com/mod-bib/biblio-gad/ontology/item/item_la_1945_btm> a lrmoo:F5_Item ;
+<https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1945_bal_2> a gbo:VolumeItem ;
+    lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/publication/publication_la_1945> ;
+    rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/work/work_la> ;
+    crm:P50_has_current_keeper <https://github.com/mod-bib/biblio-gad/ontology/actor/actor_bal> ;
+    gbo:hasIdentifier "volumeitem_l'a_1945_bal_2"^^xsd:string ;
+    gbo:hasTitle "L'Adalgisa - Disegni milanesi"^^xsd:string ;
+    gbo:isAnnotated false .
+
+<https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1945_bal_3> a gbo:VolumeItem ;
+    lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/publication/publication_la_1945> ;
+    rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/work/work_la> ;
+    crm:P50_has_current_keeper <https://github.com/mod-bib/biblio-gad/ontology/actor/actor_bal> ;
+    gbo:hasIdentifier "volumeitem_l'a_1945_bal_3"^^xsd:string ;
+    gbo:hasTitle "L'Adalgisa - Disegni milanesi"^^xsd:string ;
+    gbo:isAnnotated false .
+
+<https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1945_btm> a gbo:VolumeItem ;
     lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/publication/publication_la_1945> ;
     rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/work/work_la> ;
     crm:P50_has_current_keeper <https://github.com/mod-bib/biblio-gad/ontology/actor/actor_btm> ;
-    gbo:hasIdentifier "item_l'a_1945_btm"^^xsd:string ;
+    gbo:hasIdentifier "volumeitem_l'a_1945_btm"^^xsd:string ;
     gbo:hasTitle "L'Adalgisa - Disegni milanesi"^^xsd:string ;
     gbo:isAnnotated false .
+
+<https://github.com/mod-bib/biblio-gad/ontology/issueitem/issueitem_tesoretto_1941_19_btm> a gbo:IssueItem ;
+    rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/work/work_ladalgisa> ;
+    crm:P50_has_current_keeper <https://github.com/mod-bib/biblio-gad/ontology/actor/actor_btm> ;
+    gbo:hasIdentifier "issueitem_tesoretto_1941_19_btm"^^xsd:string ;
+    gbo:hasNote "Correzioni"^^xsd:string ;
+    gbo:hasTitle "Il Tesoretto. Almanacco dello \"Specchio\""^^xsd:string ;
+    gbo:isAnnotated true ;
+    gbo:represents <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_ladalgisa_1941> .
 
 # publishing houses
 
