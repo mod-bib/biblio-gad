@@ -126,6 +126,8 @@ gbo:isSourceWorkFor a owl:ObjectProperty .
 
 gbo:publishes a owl:ObjectProperty .
 
+gbo:hasAnnotation a owl:ObjectProperty .
+
 #actors
 
 <https://github.com/mod-bib/biblio-gad/ontology/actor/actor_bal> a crm:E39_Actor ;
