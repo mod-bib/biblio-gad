@@ -526,3 +526,33 @@ gbo:isSourceWorkFor a owl:ObjectProperty .
     gbo:hasIdentifier "periodicalissue_primato_A4_N14"^^xsd:string ;
     gbo:hasIssueDetails "a. IV, n. 14"^^xsd:string ;
     gbo:hasPeriodical <https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_primato> .
+
+# concept
+
+<https://github.com/mod-bib/biblio-gad/ontology/concept/concept_antologia> a skos:Concept ;
+    rdfs:label "Antologia"^^xsd:string ;
+    gbo:hasIdentifier "concept_antologia"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/concept/concept_saggio> a skos:Concept ;
+    rdfs:label "Saggio"^^xsd:string ;
+    gbo:hasIdentifier "concept_saggio"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/concept/concept_narrativa> a skos:Concept ;
+    rdfs:label "Narrativa"^^xsd:string ;
+    gbo:hasIdentifier "concept_narrativa"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/concept/concept_racconto> a skos:Concept ;
+    rdfs:label "Racconto"^^xsd:string ;
+    gbo:hasIdentifier "concept_racconto"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/concept/concept_contributo_su_pubblicazione_periodica> a skos:Concept ;
+    rdfs:label "Contributo su pubblicazione periodica"^^xsd:string ;
+    gbo:hasIdentifier "concept_contributo_su_pubblicazione_periodica"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/concept/concept_opera_in_volume> a skos:Concept ;
+    rdfs:label "Opera in volume"^^xsd:string ;
+    gbo:hasIdentifier "concept_opera_in_volume"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/concept/concept_contributo_in_volume> a skos:Concept ;
+    rdfs:label "Contributo in volume"^^xsd:string ;
+    gbo:hasIdentifier "concept_contributo_in_volume"^^xsd:string .
