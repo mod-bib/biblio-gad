@@ -1,4 +1,3 @@
-@prefix bibo: <http://purl.org/ontology/bibo/1.3/> .
 @prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
 @prefix lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
@@ -132,6 +131,11 @@ pribibo:isCutFrom a owl:ObjectProperty .
 
 pribibo:isExtractedFrom a owl:ObjectProperty .
 
+pribibo:WorkingCopy a owl:NamedIndividual,
+        pribibo:Role .
+
+pribibo:hasRole a owl:ObjectProperty .
+
 #actors
 
 <https://github.com/mod-bib/biblio-gad/ontology/actor/actor_bal> a crm:E39_Actor ;
@@ -220,48 +224,48 @@ pribibo:isExtractedFrom a owl:ObjectProperty .
 
 <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_al_parco_in_una_sera_di_maggio_seconda_edizione> a lrmoo:F2_Expression ;
     lrmoo:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_al_parco_in_una_sera_di_maggio> ;
-    lrmoo:R4i_is_embodied_in <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_al_parco_in_una_sera_di_maggio_1945> ;
     lrmoo:R5i_is_component_of <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_la_seconda_edizione> ;
     pribibo:hasIdentifier "expression_al_parco_in_una_sera_di_maggio_seconda_edizione"^^xsd:string ;
     pribibo:hasNote "Testo della seconda edizione de L'Adalgisa (Le Monnier 1945)"^^xsd:string ;
     pribibo:hasPosition "6.0"^^xsd:string ;
-    pribibo:hasTitle "Al Parco, in una sera di maggio"^^xsd:string .
+    pribibo:hasTitle "Al Parco, in una sera di maggio"^^xsd:string ;
+    pribibo:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_al_parco_in_una_sera_di_maggio_1945> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_la_benignità_periodico> a lrmoo:F2_Expression ;
     lrmoo:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_al_parco_in_una_sera_di_maggio> ;
-    lrmoo:R4i_is_embodied_in <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_benignità_1943> ;
     pribibo:hasIdentifier "expression_la_benignità_periodico"^^xsd:string ;
     pribibo:hasNote "Testo dell'edizione pubblicata su «Primato»"^^xsd:string ;
-    pribibo:hasTitle "La benignità"^^xsd:string .
+    pribibo:hasTitle "La benignità"^^xsd:string ;
+    pribibo:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_benignità_1943> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_al_parco_in_una_sera_di_maggio_princeps> a lrmoo:F2_Expression ;
     lrmoo:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_al_parco_in_una_sera_di_maggio> ;
-    lrmoo:R4i_is_embodied_in <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_al_parco_in_una_sera_di_maggio_1944>,
-        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_al_parco_in_una_sera_di_maggio_2012> ;
     lrmoo:R5i_is_component_of <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_la_princeps> ;
     pribibo:hasIdentifier "expression_al_parco_in_una_sera_di_maggio_princeps"^^xsd:string ;
     pribibo:hasNote "Testo della prima edizione de L'Adalgisa (Le Monnier 1944)"^^xsd:string ;
     pribibo:hasPosition "9.0"^^xsd:string ;
-    pribibo:hasTitle "Al Parco, in una sera di maggio"^^xsd:string .
+    pribibo:hasTitle "Al Parco, in una sera di maggio"^^xsd:string ;
+    pribibo:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_al_parco_in_una_sera_di_maggio_1944>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_al_parco_in_una_sera_di_maggio_2012> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_al_parco_in_una_sera_di_maggio_sf> a lrmoo:F2_Expression ;
     lrmoo:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_al_parco_in_una_sera_di_maggio> ;
-    lrmoo:R4i_is_embodied_in <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_al_parco_in_una_sera_di_maggio_1955>,
-        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_al_parco_in_una_sera_di_maggio_1988> ;
     lrmoo:R5i_is_component_of <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_la_sf> ;
     pribibo:hasIdentifier "expression_al_parco_in_una_sera_di_maggio_sf"^^xsd:string ;
     pribibo:hasNote "Testo de L'Adalgisa (Einaudi 1955, parte della silloge I sogni la folgore)"^^xsd:string ;
     pribibo:hasPosition "9.0"^^xsd:string ;
-    pribibo:hasTitle "Al Parco, in una sera di maggio"^^xsd:string .
+    pribibo:hasTitle "Al Parco, in una sera di maggio"^^xsd:string ;
+    pribibo:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_al_parco_in_una_sera_di_maggio_1955>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_al_parco_in_una_sera_di_maggio_1988> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_la_centrale_di_cornigliano> a lrmoo:F2_Expression ;
     lrmoo:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_la_centrale_di_cornigliano> ;
-    lrmoo:R4i_is_embodied_in <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_centrale_di_cornigliano_1953>,
-        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_centrale_di_cornigliano_1986>,
-        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_centrale_di_cornigliano_1993> ;
     pribibo:hasIdentifier "expression_la_centrale_di_cornigliano"^^xsd:string ;
     pribibo:hasNote "Testo della prima pubblicazione, su «Civiltà delle macchine»"^^xsd:string ;
-    pribibo:hasTitle "La centrale di Cornigliano"^^xsd:string .
+    pribibo:hasTitle "La centrale di Cornigliano"^^xsd:string ;
+    pribibo:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_centrale_di_cornigliano_1953>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_centrale_di_cornigliano_1986>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_centrale_di_cornigliano_1993> .
 
 # publication components
 
@@ -272,7 +276,7 @@ pribibo:isExtractedFrom a owl:ObjectProperty .
     pribibo:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_contributo_in_volume> ;
     pribibo:hasTitle "Al Parco, in una sera di maggio"^^xsd:string ;
     pribibo:hasWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_al_parco_in_una_sera_di_maggio> ;
-    pribibo:isIncludedInVolume <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_la_1944> .
+    pribibo:isIncludedIn <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_la_1944> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_al_parco_in_una_sera_di_maggio_1945> a pribibo:PublicationComponent ;
     pribibo:carries <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_al_parco_in_una_sera_di_maggio_seconda_edizione> ;
@@ -280,7 +284,7 @@ pribibo:isExtractedFrom a owl:ObjectProperty .
     pribibo:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_contributo_in_volume> ;
     pribibo:hasTitle "Al Parco, in una sera di maggio"^^xsd:string ;
     pribibo:hasWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_al_parco_in_una_sera_di_maggio> ;
-    pribibo:isIncludedInVolume <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_la_1945> .
+    pribibo:isIncludedIn <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_la_1945> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_al_parco_in_una_sera_di_maggio_1955> a pribibo:PublicationComponent ;
     pribibo:carries <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_al_parco_in_una_sera_di_maggio_sf> ;
@@ -288,7 +292,7 @@ pribibo:isExtractedFrom a owl:ObjectProperty .
     pribibo:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_contributo_in_volume> ;
     pribibo:hasTitle "Al Parco, in una sera di maggio"^^xsd:string ;
     pribibo:hasWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_al_parco_in_una_sera_di_maggio> ;
-    pribibo:isIncludedInVolume <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_la_1955> .
+    pribibo:isIncludedIn <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_la_1955> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_al_parco_in_una_sera_di_maggio_1988> a pribibo:PublicationComponent ;
     schema1:pagination "481-507"^^xsd:string ;
@@ -297,7 +301,7 @@ pribibo:isExtractedFrom a owl:ObjectProperty .
     pribibo:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_contributo_in_volume> ;
     pribibo:hasTitle "Al Parco, in una sera di maggio"^^xsd:string ;
     pribibo:hasWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_al_parco_in_una_sera_di_maggio> ;
-    pribibo:isIncludedInVolume <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_la_1988> .
+    pribibo:isIncludedIn <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_la_1988> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_al_parco_in_una_sera_di_maggio_2012> a pribibo:PublicationComponent ;
     schema1:pagination "231-262"^^xsd:string ;
@@ -306,7 +310,7 @@ pribibo:isExtractedFrom a owl:ObjectProperty .
     pribibo:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_contributo_in_volume> ;
     pribibo:hasTitle "Al Parco, in una sera di maggio"^^xsd:string ;
     pribibo:hasWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_al_parco_in_una_sera_di_maggio> ;
-    pribibo:isIncludedInVolume <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_la_2012> .
+    pribibo:isIncludedIn <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_la_2012> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_benignità_1943> a pribibo:PublicationComponent ;
     rdam:P30011_has_date_of_publication "1943-07-15"^^xsd:date ;
@@ -316,7 +320,7 @@ pribibo:isExtractedFrom a owl:ObjectProperty .
     pribibo:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_contributo_su_pubblicazione_periodica> ;
     pribibo:hasTitle "La benignità"^^xsd:string ;
     pribibo:hasWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_al_parco_in_una_sera_di_maggio> ;
-    pribibo:isIncludedInPeriodicalIssue <https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_primato_A4_N14> .
+    pribibo:isIncludedIn <https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_primato_A4_N14> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_centrale_di_cornigliano_1953> a pribibo:PublicationComponent ;
     rdam:P30011_has_date_of_publication "1953-01"^^xsd:gYearMonth ;
@@ -326,8 +330,8 @@ pribibo:isExtractedFrom a owl:ObjectProperty .
     pribibo:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_contributo_su_pubblicazione_periodica> ;
     pribibo:hasTitle "La centrale di Cornigliano"^^xsd:string ;
     pribibo:hasWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_la_centrale_di_cornigliano> ;
-    pribibo:isIncludedInPeriodicalIssue <https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_civiltà_delle_macchine_A1_N5> ;
-    pribibo:isRepresentedBy <https://github.com/mod-bib/biblio-gad/ontology/item/item_centrale_1953_bal> .
+    pribibo:isIncludedIn <https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_civiltà_delle_macchine_A1_N5> ;
+    pribibo:isRepresentedBy <https://github.com/mod-bib/biblio-gad/ontology/offprintitem/offprintitem_centrale_1953_bal> .
 
 # publications
 
@@ -352,8 +356,8 @@ pribibo:isExtractedFrom a owl:ObjectProperty .
 
 <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_la_1945> a pribibo:VolumePublication ;
     lrmoo:R4_embodies <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_la_seconda_edizione> ;
-    lrmoo:R7i_is_exemplified_by <https://github.com/mod-bib/biblio-gad/ontology/item/item_la_1945_bal>,
-        <https://github.com/mod-bib/biblio-gad/ontology/item/item_la_1945_btm> ;
+    lrmoo:R7i_is_exemplified_by <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1945_bal>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1945_btm> ;
     rdam:P30011_has_date_of_publication "1945"^^xsd:gYear ;
     rdam:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_firenze> ;
     rdam:P30106_has_series_statement "Quaderni di letteratura e d'arte;8-9"^^xsd:string ;
@@ -396,8 +400,8 @@ pribibo:isExtractedFrom a owl:ObjectProperty .
 
 <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_la_1944> a pribibo:VolumePublication ;
     lrmoo:R4_embodies <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_la_princeps> ;
-    lrmoo:R7i_is_exemplified_by <https://github.com/mod-bib/biblio-gad/ontology/item/item_la_1943_bal>,
-        <https://github.com/mod-bib/biblio-gad/ontology/item/item_la_1944_btm> ;
+    lrmoo:R7i_is_exemplified_by <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1943_bal>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1944_btm> ;
     rdam:P30011_has_date_of_publication "1944"^^xsd:gYear ;
     rdam:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_firenze> ;
     rdam:P30106_has_series_statement "Quaderni di letteratura e d'arte;8-9"^^xsd:string ;
@@ -503,7 +507,7 @@ pribibo:isExtractedFrom a owl:ObjectProperty .
 
 # periodicals
 
-<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_civiltà_delle_macchine> a bibo:Periodical ;
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_civiltà_delle_macchine> a pribibo:Periodical ;
     rdam:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_milano> ;
     pribibo:hasIdentifier "periodical_civiltà_delle_macchine"^^xsd:string ;
     pribibo:hasPeriodicalIssue <https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_civiltà_delle_macchine_A1_N2>,
@@ -512,7 +516,7 @@ pribibo:isExtractedFrom a owl:ObjectProperty .
     pribibo:hasPublisher <https://github.com/mod-bib/biblio-gad/ontology/publishinghouse/publishinghouse_edindustria> ;
     pribibo:hasTitle "Civiltà delle macchine"^^xsd:string .
 
-<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_primato> a bibo:Periodical ;
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_primato> a pribibo:Periodical ;
     rdam:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_roma> ;
     pribibo:hasIdentifier "periodical_primato"^^xsd:string ;
     pribibo:hasPeriodicalIssue <https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_primato_A3_N12>,
