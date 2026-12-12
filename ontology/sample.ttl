@@ -113,9 +113,7 @@ pribibo:isAnnotated a owl:DatatypeProperty .
 
 pribibo:isCarriedBy a owl:ObjectProperty .
 
-pribibo:isIncludedInPeriodicalIssue a owl:ObjectProperty .
-
-pribibo:isIncludedInVolume a owl:ObjectProperty .
+pribibo:isIncludedIn a owl:ObjectProperty .
 
 pribibo:isPartOfSection a owl:DatatypeProperty .
 
