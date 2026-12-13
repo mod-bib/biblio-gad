@@ -1,0 +1,102 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix oa: http://www.w3.org/ns/oa# .
+
+# namespace
+@prefix apt: <https://github.com/mod-bib/biblio-gad/skos_vocabularies/APT.ttl> .
+
+# concept scheme that represents the thesaurus
+apt:AnnotationPurposeThesaurus a skos:ConceptScheme .
+apt:AnnotationPurposeThesaurus skos:prefLabel "Annotation Purpose Thesaurus"@en .
+
+# concept oa:highlighting
+oa:highlighting a skos:Concept .  # capire da voc dharc se nel caso di riuso da skosvoc esistenti c'è dichiarazione schema
+
+# concept oa:describing
+oa:describing a skos:Concept .
+
+# concept oa:assessing
+oa:assessing a skos:Concept .
+
+# concept listing variants
+apt:listingAlternativeVariants a skos:Concept .
+apt:listingAlternativeVariants skos:inScheme apt:AnnotationPurposeThesaurus .
+apt:listingAlternativeVariants skos:prefLabel "Listing Variants"@en .
+apt:listingAlternativeVariants skos:definition "The annotation is meant to provide and assess a range of variants."@en .
+apt:listingAlternativeVariants skos:broader oa:assessing .
+
+# concept critiquing solutions
+apt:critiquingTextualSolutions a skos:Concept .
+apt:critiquingTextualSolutions skos:inScheme apt:AnnotationPurposeThesaurus .
+apt:critiquingTextualSolutions skos:prefLabel "Critiquing textual solutions"@en .
+apt:critiquingTextualSolutions skos:definition "the annotation consists in a reflection or judgement of the author’s on his own text. Metatextual notes of this kind can include brief judgements related to specific words or sentences or more articulated explanations and justifications for a passage which, in the author’s opinion, require revision."@en .
+apt:critiquingTextualSolutions skos:broader oa:assessing .
+
+# concept oa:identifying
+oa:identifying a skos:Concept .
+
+# concept identifying sources
+apt:identifyingLiterarySources a skos:Concept .
+apt:identifyingLiterarySources skos:inScheme apt:AnnotationPurposeThesaurus .
+apt:identifyingLiterarySources skos:prefLabel "Identifying literary sources"@en .
+apt:identifyingLiterarySources skos:definition "The annotation consists in a bibliographic reference identifying a portion of text quoted in the annotated copy of the work."@en .
+apt:identifyingLiterarySources skos:broader oa:identifying .
+
+# concept oa:linking
+oa:linking a skos:Concept .
+
+# concept internal cross-referencing
+apt:internalCrossReferencing a skos:Concept .
+apt:internalCrossReferencing skos:inScheme apt:AnnotationPurposeThesaurus .
+apt:internalCrossReferencing skos:prefLabel "Internal cross-referencing"@en .
+apt:internalCrossReferencing skos:definition "The annotation consists in a reference within the author’s book."@en .
+apt:internalCrossReferencing skos:broader oa:linking .
+
+# concept oa:commenting
+oa:commenting a skos:Concept .
+
+# concept self-commenting
+apt:selfCommenting a skos:Concept .
+apt:selfCommenting skos:inScheme apt:AnnotationPurposeThesaurus .
+apt:selfCommenting skos:prefLabel "Internal cross-referencing"@en .
+apt:selfCommenting skos:definition "the annotation consists of a commentary, either aimed at legitimizing stylistic usages or clarifying the meaning of certain passages."@en .
+#source:  (source: Blasucci 1991)
+apt:selfCommenting skos:broader oa:commenting .
+
+# concept adding self-reminder
+apt:addingSelfReminder a skos:Concept .
+apt:addingSelfReminder skos:inScheme apt:AnnotationPurposeThesaurus .
+apt:addingSelfReminder skos:prefLabel "Adding self-reminder"@en .
+apt:addingSelfReminder skos:definition "The annotation serves as a reminder for the author regarding changes to be made to the text (some examples could be: 'remove reference', 'add note', 'check meaning',…)."@en .
+apt:addingSelfReminder skos:broader oa:commenting .
+
+# concept adding instruction
+apt:addingInstruction a skos:Concept .
+apt:addingInstruction skos:inScheme apt:AnnotationPurposeThesaurus .
+apt:addingInstruction skos:prefLabel "Adding instruction"@en .
+apt:addingInstruction skos:definition "The annotation consists of an indication for others."@en .
+apt:addingInstruction skos:broader oa:commenting .
+
+# concept oa:highlighting
+oa:highlighting a skos:Concept .
+
+# concept modifying
+apt:modifying a skos:Concept .
+apt:modifying skos:inScheme apt:AnnotationPurposeThesaurus .
+apt:modifying skos:prefLabel "Modifying"@en .
+
+
+# concept correcting
+apt:correcting a skos:Concept .
+apt:correcting skos:inScheme apt:AnnotationPurposeThesaurus .
+apt:correcting skos:prefLabel "Correcting"@en .
+apt:correcting skos:definition "The annotation consists in the correction of an error."@en .
+apt:correcting skos:broader apt:modifying .
+
+# concept introducing variants
+apt:introducingVariants a skos:Concept .
+apt:introducingVariants skos:inScheme apt:AnnotationPurposeThesaurus .
+apt:introducingVariants skos:prefLabel "Introducing variants"@en .
+apt:introducingVariants skos:definition "The annotation consists in the introduction of variants."@en .
+apt:introducingVariants skos:broader apt:modifying .
+
