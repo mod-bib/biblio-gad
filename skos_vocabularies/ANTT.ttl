@@ -8,125 +8,108 @@
 antt:AnnotationTypeThesaurus a skos:ConceptScheme .
 antt:AnnotationTypeThesaurus skos:prefLabel "Annotation Type Thesaurus"@en .
 
-# concept 
-antt:SegnoLettura a skos:Concept .
-# for each concept you need to say it is part of the thesaurus
-antt:SegnoLettura skos:inScheme antt:AnnotationTypeThesaurus .
-# preferred label
-antt:SegnoLettura skos:prefLabel "Segno di lettura"@it .
-antt:SegnoLettura skos:definition "Un qualsiasi segno lasciato sulla pagina che possa testimoniare la lettura di una copia da parte dell'autore. Può includere piegature, sottolineature e postille più o meno estese."@it .
-
-# concept 
-antt:Piegatura a skos:Concept .
-# for each concept you need to say it is part of the thesaurus
-antt:Piegatura skos:inScheme antt:AnnotationTypeThesaurus .
-# preferred label
-antt:Piegatura skos:prefLabel "Piegatura"@it .
-# semantic relation
-antt:Piegatura skos:broader antt:SegnoLettura .
-
-# concept 
-antt:Sottolineatura a skos:Concept .
-# for each concept you need to say it is part of the thesaurus
-antt:Sottolineatura skos:inScheme antt:AnnotationTypeThesaurus .
-# preferred label
-antt:Sottolineatura skos:prefLabel "Sottolineatura"@it .
-# semantic relation
-antt:Sottolineatura skos:broader antt:SegnoLettura .
-
-# concept 
-antt:SottolineaturaInterlinea a skos:Concept .
-# for each concept you need to say it is part of the thesaurus
-antt:SottolineaturaInterlinea skos:inScheme antt:AnnotationTypeThesaurus .
-# preferred label
-antt:SottolineaturaInterlinea skos:prefLabel "Sottolineatura interlinea"@it .
-# semantic relation
-antt:SottolineaturaInterlinea skos:broader antt:Sottolineatura .
-
-# concept 
-antt:SottolineaturaVerticale a skos:Concept .
-# for each concept you need to say it is part of the thesaurus
-antt:SottolineaturaVerticale skos:inScheme antt:AnnotationTypeThesaurus .
-# preferred label
-antt:SottolineaturaVerticale skos:prefLabel "Sottolineatura verticale"@it .
-# semantic relation
-antt:SottolineaturaVerticale skos:broader antt:Sottolineatura .
-
-# concept 
-antt:Postilla a skos:Concept .
-# for each concept you need to say it is part of the thesaurus
-antt:Postilla skos:inScheme antt:AnnotationTypeThesaurus .
-# preferred label
-antt:Postilla skos:prefLabel "Postilla"@it .
-# semantic relation
-antt:Postilla skos:broader antt:SegnoLettura .
-
-# concept 
-antt:PostillaTipografo a skos:Concept .
-antt:PostillaTipografo skos:inScheme antt:AnnotationTypeThesaurus .
-antt:PostillaTipografo skos:prefLabel "Postilla per il tipografo"@it .
-# alternate label
-
-# and then say that me:Car is a more specific concept than me:Vehicle
-antt:PostillaTipografo skos:broader antt:Postilla .
-
-# concept 
-antt:Variante  a skos:Concept .
-antt:Variante skos:inScheme antt:AnnotationTypeThesaurus .
-antt:Variante skos:prefLabel "Variante"@it .
-
-antt:Variante skos:broader antt:Postilla .
-
-# concept 
-antt:NotaPossesso  a skos:Concept .
+# concept nota possesso
+antt:NotaPossesso a skos:Concept .
+# state the concept is part of the thesaurus
 antt:NotaPossesso skos:inScheme antt:AnnotationTypeThesaurus .
-antt:NotaPossesso skos:prefLabel "Nota di possesso"@it .
+# preferred label 
+antt:NotaPossesso skos:prefLabel "Nota di possesso"@it . # no more than one value for language tag
+antt:NotaPossesso skos:prefLabel "Ownership note"@en .
 
-# concept 
-antt:Marginalia  a skos:Concept .
-antt:Marginalia skos:inScheme antt:AnnotationTypeThesaurus .
-antt:Marginalia skos:prefLabel "Marginalia"@it .
+# concept postilla
+antt:Postilla a skos:Concept .
+# state the concept is part of the thesaurus
+antt:Postilla skos:inScheme antt:AnnotationTypeThesaurus .
+# preferred label 
+antt:Postilla skos:prefLabel "Postilla"@it . # no more than one value for language tag
+antt:Postilla skos:prefLabel "Marginal note"@en .
 
-antt:Marginalia skos:broader antt:Postilla .
+# concept piegatura
+antt:Piegatura a skos:Concept .
+# state the concept is part of the thesaurus
+antt:Piegatura skos:inScheme antt:AnnotationTypeThesaurus .
+# preferred label 
+antt:Piegatura skos:prefLabel "Piegatura"@it . # no more than one value for language tag
+antt:Piegatura skos:prefLabel "Folding"@en .
+# express semantic relation
+antt:Piegatura skos:broader antt:Postilla
 
-# concept 
-antt:PostillaDidattica  a skos:Concept .
-antt:PostillaDidattica skos:inScheme antt:AnnotationTypeThesaurus .
-antt:PostillaDidattica skos:prefLabel "Postilla didattica"@it .
+# concept sottolineatura
+antt:Sottolineatura a skos:Concept .
+# state the concept is part of the thesaurus
+antt:Sottolineatura skos:inScheme antt:AnnotationTypeThesaurus .
+# preferred label 
+antt:Sottolineatura skos:prefLabel "Sottolineatura"@it . # no more than one value for language tag
+antt:Sottolineatura skos:prefLabel "Underlining"@en .
+# express semantic relation
+antt:Sottolineatura skos:broader antt:Postilla
 
-antt:PostillaDidattica skos:broader antt:Postilla .
+# concept sottolineatura vertical
+antt:SottolineaturaVerticale a skos:Concept .
+# state the concept is part of the thesaurus
+antt:SottolineaturaVerticale skos:inScheme antt:AnnotationTypeThesaurus .
+# preferred label 
+antt:SottolineaturaVerticale skos:prefLabel "Sottolineatura verticale"@it . # no more than one value for language tag
+antt:SottolineaturaVerticale skos:prefLabel "Vertical underlining"@en .
+# express semantic relation
+antt:SottolineaturaVerticale skos:broader antt:Sottolineatura
 
-# concept 
-antt:PostillaCriticoElogiativa  a skos:Concept .
-antt:PostillaCriticoElogiativa skos:inScheme antt:AnnotationTypeThesaurus .
-antt:PostillaCriticoElogiativa skos:prefLabel "Postilla critico-elogiativa"@it .
+# concept sottolineatura orizzontale
+antt:SottolineaturaOrizzontale a skos:Concept .
+# state the concept is part of the thesaurus
+antt:SottolineaturaOrizzontale skos:inScheme antt:AnnotationTypeThesaurus .
+# preferred label 
+antt:SottolineaturaOrizzontale skos:prefLabel "Sottolineatura orizzontale"@it . # no more than one value for language tag
+antt:SottolineaturaOrizzontale skos:prefLabel "Horizontal underlining"@en .
+# express semantic relation
+antt:SottolineaturaOrizzontale skos:broader antt:Sottolineatura
 
-antt:PostillaCriticoElogiativa skos:broader antt:Postilla .
+# concept sottolineatura doppia
+antt:SottolineaturaDoppia a skos:Concept .
+# state the concept is part of the thesaurus
+antt:SottolineaturaDoppia skos:inScheme antt:AnnotationTypeThesaurus .
+# preferred label 
+antt:SottolineaturaDoppia skos:prefLabel "Sottolineatura doppia"@it . # no more than one value for language tag
+antt:SottolineaturaDoppia skos:prefLabel "Double underlining"@en .
+# express semantic relation
+antt:SottolineaturaDoppia skos:broader antt:Sottolineatura
 
-# concept 
-antt:PostillaCriticoNegativa  a skos:Concept .
-antt:PostillaCriticoNegativa skos:inScheme antt:AnnotationTypeThesaurus .
-antt:PostillaCriticoNegativa skos:prefLabel "Postilla critico-negativa"@it .
+# concept punto interrogativo
+antt:PuntoInterrogativo a skos:Concept .
+# state the concept is part of the thesaurus
+antt:PuntoInterrogativo skos:inScheme antt:AnnotationTypeThesaurus .
+# preferred label 
+antt:PuntoInterrogativo skos:prefLabel "Punto interrogativo"@it . # no more than one value for language tag
+antt:PuntoInterrogativo skos:prefLabel "Question mark"@en .
+# express semantic relation
+antt:PuntoInterrogativo skos:broader antt:Postilla
 
-antt:PostillaCriticoNegativa skos:broader antt:Postilla .
+# concept asterisco
+antt:Asterisco a skos:Concept .
+# state the concept is part of the thesaurus
+antt:Asterisco skos:inScheme antt:AnnotationTypeThesaurus .
+# preferred label 
+antt:Asterisco skos:prefLabel "Asterisco"@it . # no more than one value for language tag
+antt:Asterisco skos:prefLabel "Asterisk"@en .
+# express semantic relation
+antt:Asterisco skos:broader antt:Postilla
 
-# concept 
-antt:PostillaLetteraria  a skos:Concept .
-antt:PostillaLetteraria skos:inScheme antt:AnnotationTypeThesaurus .
-antt:PostillaLetteraria skos:prefLabel "Postilla letteraria"@it .
+# concept asterisco
+antt:AsteriscoParentesi a skos:Concept .
+# state the concept is part of the thesaurus
+antt:AsteriscoParentesi skos:inScheme antt:AnnotationTypeThesaurus .
+# preferred label 
+antt:AsteriscoParentesi skos:prefLabel "Asterisco tra parentesi tonde"@it . # no more than one value for language tag
+antt:AsteriscoParentesi skos:prefLabel "Asterisk between round brackets"@en .
+# express semantic relation
+antt:AsteriscoParentesi skos:broader antt:Asterisk
 
-antt:PostillaLetteraria skos:broader antt:Postilla .
-
-# concept 
-antt:PostillaPersonale  a skos:Concept .
-antt:PostillaPersonale skos:inScheme antt:AnnotationTypeThesaurus .
-antt:PostillaPersonale skos:prefLabel "Postilla personale"@it .
-
-antt:PostillaPersonale skos:broader antt:Postilla .
-
-# concept 
-antt:Commento  a skos:Concept .
-antt:Commento skos:inScheme antt:AnnotationTypeThesaurus .
-antt:Commento skos:prefLabel "Commento"@it .
-
-antt:Commento skos:broader antt:Postilla .
+# concept annotazione testuale
+antt:AnnotazioneTestuale a skos:Concept .
+# state the concept is part of the thesaurus
+antt:AnnotazioneTestuale skos:inScheme antt:AnnotationTypeThesaurus .
+# preferred label 
+antt:AnnotazioneTestuale skos:prefLabel "Annotazione testuale"@it . # no more than one value for language tag
+antt:AnnotazioneTestuale skos:prefLabel "Textual annotation"@en .
+# express semantic relation
+antt:AnnotazioneTestuale skos:broader antt:Postilla
