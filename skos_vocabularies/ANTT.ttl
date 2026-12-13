@@ -32,7 +32,7 @@ antt:Piegatura skos:inScheme antt:AnnotationTypeThesaurus .
 antt:Piegatura skos:prefLabel "Piegatura"@it . # no more than one value for language tag
 antt:Piegatura skos:prefLabel "Folding"@en .
 # express semantic relation
-antt:Piegatura skos:broader antt:Postilla
+antt:Piegatura skos:broader antt:Postilla .
 
 # concept sottolineatura
 antt:Sottolineatura a skos:Concept .
@@ -42,7 +42,7 @@ antt:Sottolineatura skos:inScheme antt:AnnotationTypeThesaurus .
 antt:Sottolineatura skos:prefLabel "Sottolineatura"@it . # no more than one value for language tag
 antt:Sottolineatura skos:prefLabel "Underlining"@en .
 # express semantic relation
-antt:Sottolineatura skos:broader antt:Postilla
+antt:Sottolineatura skos:broader antt:Postilla .
 
 # concept sottolineatura vertical
 antt:SottolineaturaVerticale a skos:Concept .
@@ -52,7 +52,7 @@ antt:SottolineaturaVerticale skos:inScheme antt:AnnotationTypeThesaurus .
 antt:SottolineaturaVerticale skos:prefLabel "Sottolineatura verticale"@it . # no more than one value for language tag
 antt:SottolineaturaVerticale skos:prefLabel "Vertical underlining"@en .
 # express semantic relation
-antt:SottolineaturaVerticale skos:broader antt:Sottolineatura
+antt:SottolineaturaVerticale skos:broader antt:Sottolineatura .
 
 # concept sottolineatura orizzontale
 antt:SottolineaturaOrizzontale a skos:Concept .
@@ -62,7 +62,7 @@ antt:SottolineaturaOrizzontale skos:inScheme antt:AnnotationTypeThesaurus .
 antt:SottolineaturaOrizzontale skos:prefLabel "Sottolineatura orizzontale"@it . # no more than one value for language tag
 antt:SottolineaturaOrizzontale skos:prefLabel "Horizontal underlining"@en .
 # express semantic relation
-antt:SottolineaturaOrizzontale skos:broader antt:Sottolineatura
+antt:SottolineaturaOrizzontale skos:broader antt:Sottolineatura .
 
 # concept sottolineatura doppia
 antt:SottolineaturaDoppia a skos:Concept .
@@ -72,7 +72,7 @@ antt:SottolineaturaDoppia skos:inScheme antt:AnnotationTypeThesaurus .
 antt:SottolineaturaDoppia skos:prefLabel "Sottolineatura doppia"@it . # no more than one value for language tag
 antt:SottolineaturaDoppia skos:prefLabel "Double underlining"@en .
 # express semantic relation
-antt:SottolineaturaDoppia skos:broader antt:Sottolineatura
+antt:SottolineaturaDoppia skos:broader antt:Sottolineatura .
 
 # concept punto interrogativo
 antt:PuntoInterrogativo a skos:Concept .
@@ -82,7 +82,7 @@ antt:PuntoInterrogativo skos:inScheme antt:AnnotationTypeThesaurus .
 antt:PuntoInterrogativo skos:prefLabel "Punto interrogativo"@it . # no more than one value for language tag
 antt:PuntoInterrogativo skos:prefLabel "Question mark"@en .
 # express semantic relation
-antt:PuntoInterrogativo skos:broader antt:Postilla
+antt:PuntoInterrogativo skos:broader antt:Postilla .
 
 # concept asterisco
 antt:Asterisco a skos:Concept .
@@ -92,7 +92,7 @@ antt:Asterisco skos:inScheme antt:AnnotationTypeThesaurus .
 antt:Asterisco skos:prefLabel "Asterisco"@it . # no more than one value for language tag
 antt:Asterisco skos:prefLabel "Asterisk"@en .
 # express semantic relation
-antt:Asterisco skos:broader antt:Postilla
+antt:Asterisco skos:broader antt:Postilla .
 
 # concept asterisco
 antt:AsteriscoParentesi a skos:Concept .
@@ -102,7 +102,7 @@ antt:AsteriscoParentesi skos:inScheme antt:AnnotationTypeThesaurus .
 antt:AsteriscoParentesi skos:prefLabel "Asterisco tra parentesi tonde"@it . # no more than one value for language tag
 antt:AsteriscoParentesi skos:prefLabel "Asterisk between round brackets"@en .
 # express semantic relation
-antt:AsteriscoParentesi skos:broader antt:Asterisk
+antt:AsteriscoParentesi skos:broader antt:Asterisk .
 
 # concept annotazione testuale
 antt:AnnotazioneTestuale a skos:Concept .
@@ -112,4 +112,4 @@ antt:AnnotazioneTestuale skos:inScheme antt:AnnotationTypeThesaurus .
 antt:AnnotazioneTestuale skos:prefLabel "Annotazione testuale"@it . # no more than one value for language tag
 antt:AnnotazioneTestuale skos:prefLabel "Textual annotation"@en .
 # express semantic relation
-antt:AnnotazioneTestuale skos:broader antt:Postilla
+antt:AnnotazioneTestuale skos:broader antt:Postilla .

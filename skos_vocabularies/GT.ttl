@@ -8,159 +8,201 @@
 gt:GenreThesaurus a skos:ConceptScheme .
 gt:GenreThesaurus skos:prefLabel "Genre Thesaurus"@en .
 
-# concept 1
+# concept Narrativa
 gt:Narrativa a skos:Concept .
 # for each concept you need to say it is part of the thesaurus
 gt:Narrativa skos:inScheme gt:GenreThesaurus .
 # preferred label
 gt:Narrativa skos:prefLabel "Narrativa"@it .
 
-# concept 2
+# concept Romanzo
+gt:Romanzo a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
+gt:Romanzo skos:inScheme gt:GenreThesaurus .
+# preferred label
+gt:Romanzo skos:prefLabel "Romanzo"@it .
+# semantic relation
+gt:Romanzo skos:broader gt:Narrativa .
+
+# concept Racconto
+gt:Racconto a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
+gt:Racconto skos:inScheme gt:GenreThesaurus .
+# preferred label
+gt:Racconto skos:prefLabel "Racconto"@it .
+# semantic relation
+gt:Racconto skos:broader gt:Narrativa .
+
+# concept Prosa
+gt:Prosa a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
+gt:Prosa skos:inScheme gt:GenreThesaurus .
+# preferred label
+gt:Prosa skos:prefLabel "Prosa"@it .
+# semantic relation
+gt:Prosa skos:broader gt:Narrativa .
+
+# concept Saggistica
 gt:Saggistica a skos:Concept .
 # for each concept you need to say it is part of the thesaurus
 gt:Saggistica skos:inScheme gt:GenreThesaurus .
 # preferred label
 gt:Saggistica skos:prefLabel "Saggistica"@it .
 
-# concept 3
-gt:Romanzo a skos:Concept .
-# for each concept you need to say it is part of the thesaurus
-gt:Romanzo skos:inScheme gt:GenreThesaurus .
-# preferred label
-gt:Romanzo skos:prefLabel "Romanzo"@it .
-gt:Romanzo skos:prefLabel "Novel"@en .
-gt:Romanzo skos:broader gt:Narrativa .
-
-# concept 4
-gt:Racconto a skos:Concept .
-# for each concept you need to say it is part of the thesaurus
-gt:Racconto skos:inScheme gt:GenreThesaurus .
-# preferred label
-gt:Racconto skos:prefLabel "Racconto"@it .
-gt:Racconto skos:prefLabel "Short story"@en .
-gt:Racconto skos:broader gt:Narrativa .
-
-# concept 5
+# concept Saggio
 gt:Saggio a skos:Concept .
 # for each concept you need to say it is part of the thesaurus
 gt:Saggio skos:inScheme gt:GenreThesaurus .
 # preferred label
 gt:Saggio skos:prefLabel "Saggio"@it .
-gt:Saggio skos:prefLabel "Essay"@en .
+# semantic relation
 gt:Saggio skos:broader gt:Saggistica .
 
-# concept 6
+# concept Recensione
 gt:Recensione a skos:Concept .
 # for each concept you need to say it is part of the thesaurus
 gt:Recensione skos:inScheme gt:GenreThesaurus .
 # preferred label
 gt:Recensione skos:prefLabel "Recensione"@it .
-gt:Recensione skos:prefLabel "Review"@en .
+# semantic relation
+gt:Recensione skos:broader gt:Saggistica .
 
-# concept 7
+# concept Articolo tecnico
 gt:ArticoloTecnico a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
 gt:ArticoloTecnico skos:inScheme gt:GenreThesaurus .
 # preferred label
 gt:ArticoloTecnico skos:prefLabel "Articolo tecnico"@it .
-gt:ArticoloTecnico skos:prefLabel "Technical article"@en .
+# semantic relation
+gt:ArticoloTecnico skos:broader gt:Saggistica .
 
-# concept 8
-gt:Poesia a skos:Concept .
+# concept Prosa argomentativa
+gt:ProsaArgomentativa a skos:Concept .
 # for each concept you need to say it is part of the thesaurus
-gt:Poesia skos:inScheme gt:GenreThesaurus .
+gt:ProsaArgomentativa skos:inScheme gt:GenreThesaurus .
 # preferred label
-gt:Poesia skos:prefLabel "Poesia"@it .
-gt:Poesia skos:prefLabel "Poetry"@en .
+gt:ProsaArgomentativa skos:prefLabel "Prosa argomentativa"@it .
+# semantic relation
+gt:ProsaArgomentativa skos:broader gt:Saggistica .
 
-# concept 9
-gt:Intervista a skos:Concept .
-# for each concept you need to say it is part of the thesaurus
-gt:Intervista skos:inScheme gt:GenreThesaurus .
-# preferred label
-gt:Intervista skos:prefLabel "Intervista"@it .
-gt:Intervista skos:prefLabel "Interview"@en .
-
-# concept 10
+# concept Giornale
 gt:Giornale a skos:Concept .
 # for each concept you need to say it is part of the thesaurus
 gt:Giornale skos:inScheme gt:GenreThesaurus .
 # preferred label
 gt:Giornale skos:prefLabel "Giornale"@it .
-gt:Giornale skos:prefLabel "Diary"@en .
-gt:Giornale skos:broader gt:Saggistica .
 
-# concept 11
+# concept Favola
+gt:Favola a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
+gt:Favola skos:inScheme gt:GenreThesaurus .
+# preferred label
+gt:Favola skos:prefLabel "Favola"@it .
+
+# concept Intervista
+gt:Intervista a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
+gt:Intervista skos:inScheme gt:GenreThesaurus .
+# preferred label
+gt:Intervista skos:prefLabel "Intervista"@it .
+
+# concept Nota autobiografica
+gt:NotaAutobiografica a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
+gt:NotaAutobiografica skos:inScheme gt:GenreThesaurus .
+# preferred label
+gt:NotaAutobiografica skos:prefLabel "Nota autobiografica"@it .
+
+# concept Didascalia
+gt:Didascalia a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
+gt:Didascalia skos:inScheme gt:GenreThesaurus .
+# preferred label
+gt:Didascalia skos:prefLabel "Didascalia"@it .
+
+# concept Traduzione
 gt:Traduzione a skos:Concept .
 # for each concept you need to say it is part of the thesaurus
 gt:Traduzione skos:inScheme gt:GenreThesaurus .
 # preferred label
 gt:Traduzione skos:prefLabel "Traduzione"@it .
-gt:Traduzione skos:prefLabel "Translation"@en .
 
-# concept 12
+# concept Lettera
 gt:Lettera a skos:Concept .
 # for each concept you need to say it is part of the thesaurus
 gt:Lettera skos:inScheme gt:GenreThesaurus .
 # preferred label
 gt:Lettera skos:prefLabel "Lettera"@it .
-gt:Lettera skos:prefLabel "Letter"@en .
 
-# concept 13 
-gt:VoceVocabolario a skos:Concept .
-gt:VoceVocabolario skos:inScheme gt:GenreThesaurus .
+# concept Testo per radio
+gt:TestoRadio a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
+gt:TestoRadio skos:inScheme gt:GenreThesaurus .
 # preferred label
-gt:VoceVocabolario skos:prefLabel "Voce di vocabolario"@it .
-gt:VoceVocabolario skos:prefLabel "Vocabulary entry"@en .
-gt:VoceVocabolario skos:broader gt:Saggistica .
+gt:TestoRadio skos:prefLabel "Testo per radio"@it .
 
-# concept 14
-gt:AdattamentoTeatrale a skos:Concept .
-gt:AdattamentoTeatrale skos:inScheme gt:GenreThesaurus .
+# concept copione radio
+gt:CopioneRadiofonico a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
+gt:CopioneRadiofonico skos:inScheme gt:GenreThesaurus .
 # preferred label
-gt:AdattamentoTeatrale skos:prefLabel "Adattamento teatrale"@it .
-gt:AdattamentoTeatrale skos:prefLabel "Theatrical adaptation"@en .
-gt:AdattamentoTeatrale skos:broader gt:Teatro .
+gt:CopioneRadiofonico skos:prefLabel "Copione radiofonico"@it .
+# semantic relation
+gt:CopioneRadiofonico skos:broader gt:TestoRadio .
 
-# concept 15
-gt:Soggetto a skos:Concept .
-gt:Soggetto skos:inScheme gt:GenreThesaurus .
-# preferred label
-gt:Soggetto skos:prefLabel "Soggetto"@it .
-gt:Soggetto skos:prefLabel "Scriptment"@en .
-gt:Soggetto skos:broader gt:TestoCinema .
-
-# concept 16
+# concept Teatro
 gt:Teatro a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
 gt:Teatro skos:inScheme gt:GenreThesaurus .
 # preferred label
 gt:Teatro skos:prefLabel "Teatro"@it .
-gt:Teatro skos:prefLabel "Drama"@en .
 
-# concept 16
+# concept Adattamento teatrale
+gt:AdattamentoTeatrale a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
+gt:AdattamentoTeatrale skos:inScheme gt:GenreThesaurus .
+# preferred label
+gt:AdattamentoTeatrale skos:prefLabel "Adattamento teatrale"@it .
+# semantic relation
+gt:AdattamentoTeatrale skos:broader gt:Teatro .
+
+# concept Radiodramma
+gt:Radiodramma a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
+gt:Radiodramma skos:inScheme gt:GenreThesaurus .
+# preferred label
+gt:Radiodramma skos:prefLabel "Radiodramma"@it .
+# semantic relation
+gt:Radiodramma skos:broader gt:Teatro .
+
+# concept Testo per cinema
 gt:TestoCinema a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
 gt:TestoCinema skos:inScheme gt:GenreThesaurus .
 # preferred label
 gt:TestoCinema skos:prefLabel "Testo per cinema"@it .
-gt:TestoCinema skos:prefLabel "Text for motion picture"@en .
 
-# concept 17
-gt:NotaAutobiografica a skos:Concept .
-gt:TestoCinema skos:inScheme gt:GenreThesaurus .
+# concept Soggetto
+gt:Soggetto a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
+gt:Soggetto skos:inScheme gt:GenreThesaurus .
 # preferred label
-gt:NotaAutobiografica skos:prefLabel "Nota Autobiografica"@it .
-gt:NotaAutobiografica skos:prefLabel "Autobiographical note"@en .
+gt:Soggetto skos:prefLabel "Soggetto"@it .
+# semantic relation
+gt:Soggetto skos:broader gt:TestoCinema .
 
-# concept 18
-gt:Favola a skos:Concept .
-gt:Favola skos:inScheme gt:GenreThesaurus .
+# concept Testo per televisione
+gt:TestoTelevisione a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
+gt:TestoTelevisione skos:inScheme gt:GenreThesaurus .
 # preferred label
-gt:Favola skos:prefLabel "Favola"@it .
-gt:Favola skos:prefLabel "Fable"@en .
+gt:TestoTelevisione skos:prefLabel "Testo per televisione"@it .
 
-# concept 19
-gt:Didascalia a skos:Concept .
-gt:Didascalia skos:inScheme gt:GenreThesaurus .
+# concept Parlato documentario
+gt:ParlatoDocumentario a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
+gt:ParlatoDocumentario skos:inScheme gt:GenreThesaurus .
 # preferred label
-gt:Didascalia skos:prefLabel "Didascalia"@it .
-gt:Didascalia skos:prefLabel "Caption"@en .
-
+gt:ParlatoDocumentario skos:prefLabel "Parlato per documentario televisivo"@it .
+# semantic relation
+gt:ParlatoDocumentario skos:broader gt:TestoTelevisione .
