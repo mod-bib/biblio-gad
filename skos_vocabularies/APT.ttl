@@ -10,7 +10,7 @@ apt:AnnotationPurposeThesaurus a skos:ConceptScheme .
 apt:AnnotationPurposeThesaurus skos:prefLabel "Annotation Purpose Thesaurus"@en .
 
 # concept oa:highlighting
-oa:highlighting a skos:Concept .  # capire da voc dharc se nel caso di riuso da skosvoc esistenti c'è dichiarazione schema
+oa:highlighting a skos:Concept .
 
 # concept oa:describing
 oa:describing a skos:Concept .
