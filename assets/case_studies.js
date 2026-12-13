@@ -44,6 +44,7 @@ document.addEventListener("DOMContentLoaded", (event) => {
          pubDiv.setAttribute("class", "pub-div");
          // title array (to sort boxes later)
          var pubArray = []
+         var positionMap = new Map();
 
 
          // display works and publications
@@ -66,18 +67,27 @@ document.addEventListener("DOMContentLoaded", (event) => {
             // extract entity id
             var entityId = data["@graph"][i]["@id"].split("/").pop()
 
-            // exclusion lists
-            var excludedWorks = ["work_notte_di_luna_2", "work_la_centrale_di_cornigliano", "work_fulmine", "work_ns"]
+            // exclusion lists (for publication components)
+            var excludedWorks = ["work_notte_di_luna_2", "work_la_centrale_di_cornigliano", "work_la"]
+            var sourceWorks = ["work_fulmine", "work_ri", "work_cdd"]
             var excludedPublications = ["publicationcomponent_notte_di_luna_1989", "publicationcomponent_notte_di_luna_1971", "publication_ns_1971", "publicationcomponent_la_centrale_di_cornigliano_1953", "publicationcomponent_la_centrale_di_cornigliano_1986", "publicationcomponent_la_centrale_di_cornigliano_1993"]
             var excludedExpressions = ["expression_notte_di_luna_incompiuti", "expression_la_centrale_di_cornigliano"]
 
             // display work buttons
-            if (classInfo == "F1_Work" && !excludedWorks.includes(entityId)) {
-               workDiv.appendChild(document.createElement("button")).textContent = data["@graph"][i]["pribibo:hasTitle"]
-               divVolumi.appendChild(workDiv)
+            if (classInfo == "F1_Work" && !excludedWorks.includes(entityId) && !sourceWorks.includes(entityId)) {
+               // sort by order of appearance in the collection (hasPosition value) and create map to use later for sorting publications
+               var workTitle = data["@graph"][i]["pribibo:hasTitle"]
+               // take the expression of the first contribution in volume
+               var entityExpr = data["@graph"][i]["http://iflastandards.info/ns/lrm/lrmoo/R3_is_realised_in"]
+               // check that the expr is of the princeps (it is not always at index 1)
+               console.log(entityExpr) // 0: {"@id": "https://.../expression_racconto_versione"}
+               //var position = princepsExpr["pribibo:hasPosition"]
+               positionMap.set(workTitle, position)
+               workDiv.appendChild(document.createElement("button")).textContent = workTitle
+               divContributi.appendChild(workDiv)
             }
             // create publication boxes
-            var publicationClasses = ["Publication", "PublicationComponent"]
+            var publicationClasses = ["VolumePublication", "PublicationComponent"]
             if (publicationClasses.includes(classInfo) && !excludedPublications.includes(entityId)) {
                var dateSlug = data["@graph"][i]["pribibo:hasIdentifier"].split("_").pop()
                // create array to sort 
@@ -241,7 +251,7 @@ document.addEventListener("DOMContentLoaded", (event) => {
 
                   pubDiv.appendChild(itemDiv)
                }
-               divVolumi.appendChild(pubDiv)
+               divContributi.appendChild(pubDiv)
 
                // poi lookup per relazioni con altre entità
          })
