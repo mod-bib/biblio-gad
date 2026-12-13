@@ -48,8 +48,21 @@ document.addEventListener("DOMContentLoaded", (event) => {
 
          // display works and publications
          for (let i = 0; i < data["@graph"].length; i++) {
-            // extract class information
-            var classInfo = data["@graph"][i]["@type"].split("/").pop()
+            // isolate type to extract class information
+            var entityType = data["@graph"][i]["@type"]
+            // check whether type is a string, an array or undefined
+            if (typeof entityType === 'string' || entityType instanceof String) {
+               var classInfo = entityType.split("/").pop()
+            }
+            if (typeof entityType === 'object' || entityType instanceof Array) {
+               for (const uri of entityType) {
+                  var classInfo = entityType[0].split("/").pop()
+               }
+            }
+            else {
+               console.log("Type is not defined")
+            }
+            
             // extract entity id
             var entityId = data["@graph"][i]["@id"].split("/").pop()
 
@@ -60,22 +73,22 @@ document.addEventListener("DOMContentLoaded", (event) => {
 
             // display work buttons
             if (classInfo == "F1_Work" && !excludedWorks.includes(entityId)) {
-               workDiv.appendChild(document.createElement("button")).textContent = data["@graph"][i]["gbo:hasTitle"]
+               workDiv.appendChild(document.createElement("button")).textContent = data["@graph"][i]["pribibo:hasTitle"]
                divVolumi.appendChild(workDiv)
             }
             // create publication boxes
             var publicationClasses = ["Publication", "PublicationComponent"]
             if (publicationClasses.includes(classInfo) && !excludedPublications.includes(entityId)) {
-               var dateSlug = data["@graph"][i]["gbo:hasIdentifier"].split("_").pop()
+               var dateSlug = data["@graph"][i]["pribibo:hasIdentifier"].split("_").pop()
                // create array to sort 
-               var titleLabel = data["@graph"][i]["gbo:hasTitle"] + " " + "(" + dateSlug + ")"
+               var titleLabel = data["@graph"][i]["pribibo:hasTitle"] + " " + "(" + dateSlug + ")"
                
                // troubleshoot undefined item
                const entity = data["@graph"][i];
-               const rawTitle = entity["gbo:hasTitle"];
+               const rawTitle = entity["pribibo:hasTitle"];
 
                if (rawTitle === undefined || rawTitle === null || rawTitle === "") {
-                  console.warn("Missing gbo:hasTitle on graph item:", {
+                  console.warn("Missing pribibo:hasTitle on graph item:", {
                      index: i,
                      id: entity["@id"],
                      keys: Object.keys(entity),
@@ -86,7 +99,7 @@ document.addEventListener("DOMContentLoaded", (event) => {
                // populate publication array to sort alphabetically
                pubArray.push({
                   titleLabel,
-                  "Publication type": data["@graph"][i]["gbo:hasPublicationType"],
+                  "Publication type": data["@graph"][i]["pribibo:hasPublicationType"],
                   "Pages": data["@graph"][i]["schema:pagination"]
                });
                //console.log(pubArray)
@@ -126,18 +139,18 @@ document.addEventListener("DOMContentLoaded", (event) => {
                if (!node_or_uri) return "";
                if (typeof node_or_uri === "string") {
                   const target = mapRelations.get(node_or_uri);
-                  return target ? extractTitle(target["gbo:hasTitle"] ?? target["rdfs:label"]) || node_or_uri : node_or_uri;
+                  return target ? extractTitle(target["pribibo:hasTitle"] ?? target["rdfs:label"]) || node_or_uri : node_or_uri;
                }
                if (typeof node_or_uri === "object") {
                   const id = node_or_uri["@id"];
                   const target = id ? mapRelations.get(id) : null;
-                  const raw = target["gbo:hasTitle"] ?? target["rdfs:label"] ?? node_or_uri["gbo:hasTitle"] ?? node_or_uri["rdfs:label"] ?? id;
+                  const raw = target["pribibo:hasTitle"] ?? target["rdfs:label"] ?? node_or_uri["pribibo:hasTitle"] ?? node_or_uri["rdfs:label"] ?? id;
                   return extractTitle(raw) || String(id ?? "");
                }
                return String(node_or_uri);
             }
 
-            const keysPropertiesArray = ["crm:P50_has_current_keeper", "schema:author", "schema:contributor", "time:hasBeginning", "time:hasEnd", "lrmoo:R2_is_derivative_of", "gbo:hasSourceWork", "schema:birthPlace", "schema:deathPlace", "lrmoo:R3_is_realised_in", "gbo:hasCompositionSpan", "lrmoo:R5i_is_component_of", "lrmoo:R4_is_embodied_in", "lrmoo:R71i_is_part_of", "lrmoo:R7i_is_exemplified_by", "gbo:isIncludedInVolume", "gbo:isIncludedInPeriodical", "gbo:publisher", "rdam:P30088_has_place_of_publication", "gbo:isCarriedBy", "gbo:carries", "gbo:hasPeriodicalIssue", "gbo:hasPeriodical", "rdai:P40069_has_related_work_of_item", "rdam:P30135_has_work_manifested", "lrmoo:R4i_embodies", "lrmoo:R7_exemplifies", "rdaw:P10072_has_manifestation_of_work", "rdaw:P10310_has_related_item_of_work"]
+            const keysPropertiesArray = ["crm:P50_has_current_keeper", "schema:author", "schema:contributor", "lrmoo:R2_is_derivative_of", "pribibo:hasSourceWork", "schema:birthPlace", "schema:deathPlace", "lrmoo:R3_is_realised_in", "pribibo:hasCompositionSpan", "lrmoo:R5i_is_component_of", "lrmoo:R4i_is_embodied_in", "lrmoo:R71i_is_part_of", "lrmoo:R7i_is_exemplified_by", "pribibo:isIncludedInVolume", "pribibo:isIncludedInPeriodical", "pribibo:publisher", "rdam:P30088_has_place_of_publication", "pribibo:isCarriedBy", "pribibo:carries", "pribibo:hasPeriodicalIssue", "pribibo:hasPeriodical", "rdai:P40069_has_related_work_of_item", "rdam:P30135_has_work_manifested", "lrmoo:R4_embodies", "lrmoo:R7_exemplifies", "rdaw:P10072_has_manifestation_of_work", "rdaw:P10310_has_related_item_of_work"]
 
             function extractUrisFromKeys(entity, keys) {
                if (!entity || !Array.isArray(keys)) return [];
