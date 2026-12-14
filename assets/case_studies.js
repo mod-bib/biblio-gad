@@ -92,14 +92,15 @@ document.addEventListener("DOMContentLoaded", (event) => {
             var sourceWorks = ["work_fulmine", "work_ri", "work_cdd"]
             var excludedPublications = ["publicationcomponent_notte_di_luna_1989", "publicationcomponent_notte_di_luna_1971", "publication_ns_1971", "publicationcomponent_la_centrale_di_cornigliano_1953", "publicationcomponent_la_centrale_di_cornigliano_1986", "publicationcomponent_la_centrale_di_cornigliano_1993"]
             var excludedExpressions = ["expression_notte_di_luna_incompiuti", "expression_la_centrale_di_cornigliano"]
-
+            var sortedTitles = []
+            
             // display work buttons
             if (classInfo == "F1_Work" && !excludedWorks.includes(entityId) && !sourceWorks.includes(entityId)) {
                // sort by order of appearance in the collection (hasPosition value) and create map to use later for sorting publications
                // If positionMap is a JS Map: entries are [title, position]
                const entries = positionMap instanceof Map ? Array.from(positionMap.entries()) : Object.entries(positionMap);
                //console.log("Entries", entries)
-               const sortedTitles = entries.sort((a, b) => Number(a[1]) - Number(b[1])).map(([title]) => title);
+               sortedTitles = entries.sort((a, b) => Number(a[1]) - Number(b[1])).map(([title]) => title);
 
                //console.log("sorted titles", sortedTitles); // length: 10
 
@@ -115,6 +116,7 @@ document.addEventListener("DOMContentLoaded", (event) => {
                }
                divContributi.appendChild(workDiv);
             }
+
             // create publication boxes
             var publicationClasses = ["VolumePublication", "PublicationComponent"]
             if (publicationClasses.includes(classInfo) && !excludedPublications.includes(entityId)) {
@@ -138,7 +140,6 @@ document.addEventListener("DOMContentLoaded", (event) => {
                // populate publication array to sort alphabetically
                pubArray.push({
                   titleLabel,
-                  "Publication type": data["@graph"][i]["pribibo:hasPublicationType"],
                   "Pages": data["@graph"][i]["schema:pagination"]
                });
                //console.log(pubArray)
@@ -147,19 +148,6 @@ document.addEventListener("DOMContentLoaded", (event) => {
 
          }
 
-         // sort array alphabetically by title
-         pubArray.sort((a, b) => {
-            const titleA = a.titleLabel.toLowerCase(); 
-            const titleB = b.titleLabel.toLowerCase();
-            if (titleA < titleB) {
-               return -1;
-            }
-            if (titleA > titleB) {
-               return 1;
-            }
-            return 0;
-         });
-
          // map for relationships lookup
             const mapRelations = new Map();
             for (const node of data["@graph"]) {
@@ -167,6 +155,7 @@ document.addEventListener("DOMContentLoaded", (event) => {
                   mapRelations.set(node["@id"], node)
                }
             }
+            console.log("map relations:", mapRelations)
 
             function getClassInfo(graph_node) {
                if (!graph_node) return "";
