@@ -817,7 +817,7 @@
       },
       "pribibo:hasTitle": "Notte di luna",
       "pribibo:hasWork": {
-        "@id": "https://github.com/mod-bib/biblio-gad/ontology/work/work_notte_di_luna_1"
+        "@id": "https://github.com/mod-bib/biblio-gad/ontology/work/work_notte_di_luna"
       },
       "pribibo:isIncludedIn": {
         "@id": "https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_la_1944"
@@ -1314,7 +1314,7 @@
       },
       "pribibo:hasTitle": "Notte di luna",
       "pribibo:hasWork": {
-        "@id": "https://github.com/mod-bib/biblio-gad/ontology/work/work_notte_di_luna_1"
+        "@id": "https://github.com/mod-bib/biblio-gad/ontology/work/work_notte_di_luna"
       },
       "pribibo:isIncludedIn": {
         "@id": "https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_la_2012"
@@ -1728,7 +1728,7 @@
       ]
     },
     {
-      "@id": "https://github.com/mod-bib/biblio-gad/ontology/work/work_notte_di_luna_1",
+      "@id": "https://github.com/mod-bib/biblio-gad/ontology/work/work_notte_di_luna",
       "@type": "http://iflastandards.info/ns/lrm/lrmoo/F1_Work",
       "http://iflastandards.info/ns/lrm/lrmoo/R3_is_realised_in": [
         {
@@ -1826,7 +1826,7 @@
       },
       "pribibo:hasTitle": "Notte di luna",
       "pribibo:hasWork": {
-        "@id": "https://github.com/mod-bib/biblio-gad/ontology/work/work_notte_di_luna_1"
+        "@id": "https://github.com/mod-bib/biblio-gad/ontology/work/work_notte_di_luna"
       },
       "pribibo:isIncludedIn": {
         "@id": "https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_la_1955"
@@ -2240,7 +2240,7 @@
         "@id": "https://github.com/mod-bib/biblio-gad/ontology/expression/expression_ri"
       },
       "https://github.com/mod-bib/biblio-gad/ontology/isSourceWorkFor": {
-        "@id": "https://github.com/mod-bib/biblio-gad/ontology/work/work_notte_di_luna_1"
+        "@id": "https://github.com/mod-bib/biblio-gad/ontology/work/work_notte_di_luna"
       },
       "pribibo:hasIdentifier": "work_ri",
       "pribibo:hasTitle": "Racconto italiano di ignoto del novecento",
@@ -2421,7 +2421,7 @@
       },
       "pribibo:hasTitle": "Notte di luna",
       "pribibo:hasWork": {
-        "@id": "https://github.com/mod-bib/biblio-gad/ontology/work/work_notte_di_luna_1"
+        "@id": "https://github.com/mod-bib/biblio-gad/ontology/work/work_notte_di_luna"
       },
       "pribibo:isIncludedIn": {
         "@id": "https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_la_1988"
@@ -2564,7 +2564,7 @@
       "@id": "https://github.com/mod-bib/biblio-gad/ontology/expression/expression_notte_di_luna_incompiuti",
       "@type": "http://iflastandards.info/ns/lrm/lrmoo/F2_Expression",
       "lrmoo:R3i_realises": {
-        "@id": "https://github.com/mod-bib/biblio-gad/ontology/work/work_notte_di_luna"
+        "@id": "https://github.com/mod-bib/biblio-gad/ontology/work/work_notte_di_luna_i"
       },
       "pribibo:hasIdentifier": "expression_notte_di_luna_incompiuti",
       "pribibo:hasNote": "Testo della prima pubblicazione (in Novella seconda, Garzanti 1971)",
@@ -2688,7 +2688,7 @@
       },
       "pribibo:hasTitle": "Notte di luna – Paese, a guisa d’introduzione",
       "pribibo:hasWork": {
-        "@id": "https://github.com/mod-bib/biblio-gad/ontology/work/work_notte_di_luna_1"
+        "@id": "https://github.com/mod-bib/biblio-gad/ontology/work/work_notte_di_luna"
       },
       "pribibo:isIncludedIn": {
         "@id": "https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_primato_A3_N12"
