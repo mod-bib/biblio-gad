@@ -440,9 +440,6 @@ oa:motivatedBy rdf:type owl:ObjectProperty .
 ###  https://github.com/mod-bib/biblio-gad/ontology/hasAnnotationScope
 pribibo:hasAnnotationScope rdf:type owl:ObjectProperty .
 
-###  http://purl.org/dc/terms/created
-dcterms:created rdf:type owl:ObjectProperty .
-
 ###  http://purl.org/dc/terms/creator
 dcterms:creator rdf:type owl:ObjectProperty .
 
@@ -536,6 +533,8 @@ pribibo:isPartOfSection rdf:type owl:DatatypeProperty ;
                         rdfs:domain pribibo:PublicationComponent ;
                         rdfs:range xsd:string .
 
+###  http://purl.org/dc/terms/created
+dcterms:created rdf:type owl:DatatypeProperty .
 
 #################################################################
 #    Classes
