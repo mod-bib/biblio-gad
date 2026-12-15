@@ -253,6 +253,20 @@ nav a:hover {
     padding-left: 60px;
 }
 
+.cq-wrapper {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1em;
+}
+
+.cq-box {
+    border: 0.2px solid rgba(128, 128, 128, 0.4);
+    border-radius: 5px;
+    padding: 1em;
+    font-size: x-small;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
 /*----Case studies page----*/
 #main-case-studies {
     padding: 0;
