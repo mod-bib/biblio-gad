@@ -241,6 +241,18 @@ nav a:hover {
     padding-top: 2em;
 }
 
+#antt-ul, #apt-ul, #gt-ul, #ptt-ul {
+    list-style-type: none;
+}
+
+.level-2-li {
+    padding-left: 30px;
+}
+
+.level-3-li {
+    padding-left: 60px;
+}
+
 /*----Case studies page----*/
 #main-case-studies {
     padding: 0;

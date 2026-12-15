@@ -29,7 +29,7 @@ apt:listingAlternativeVariants skos:broader oa:assessing .
 apt:critiquingTextualSolutions a skos:Concept .
 apt:critiquingTextualSolutions skos:inScheme apt:AnnotationPurposeThesaurus .
 apt:critiquingTextualSolutions skos:prefLabel "Critiquing textual solutions"@en .
-apt:critiquingTextualSolutions skos:definition "the annotation consists in a reflection or judgement of the author’s on his own text. Metatextual notes of this kind can include brief judgements related to specific words or sentences or more articulated explanations and justifications for a passage which, in the author’s opinion, require revision."@en .
+apt:critiquingTextualSolutions skos:definition "The annotation consists in a reflection or judgement of the author’s on his own text. Metatextual notes of this kind can include brief judgements related to specific words or sentences or more articulated explanations and justifications for a passage which, in the author’s opinion, require revision."@en .
 apt:critiquingTextualSolutions skos:broader oa:assessing .
 
 # concept oa:identifying
@@ -59,7 +59,7 @@ oa:commenting a skos:Concept .
 apt:selfCommenting a skos:Concept .
 apt:selfCommenting skos:inScheme apt:AnnotationPurposeThesaurus .
 apt:selfCommenting skos:prefLabel "Internal cross-referencing"@en .
-apt:selfCommenting skos:definition "the annotation consists of a commentary, either aimed at legitimizing stylistic usages or clarifying the meaning of certain passages."@en .
+apt:selfCommenting skos:definition "The annotation consists of a commentary, either aimed at legitimizing stylistic usages or clarifying the meaning of certain passages."@en .
 #source:  (source: Blasucci 1991)
 apt:selfCommenting skos:broader oa:commenting .
 
@@ -77,14 +77,10 @@ apt:addingInstruction skos:prefLabel "Adding instruction"@en .
 apt:addingInstruction skos:definition "The annotation consists of an indication for others."@en .
 apt:addingInstruction skos:broader oa:commenting .
 
-# concept oa:highlighting
-oa:highlighting a skos:Concept .
-
 # concept modifying
 apt:modifying a skos:Concept .
 apt:modifying skos:inScheme apt:AnnotationPurposeThesaurus .
 apt:modifying skos:prefLabel "Modifying"@en .
-
 
 # concept correcting
 apt:correcting a skos:Concept .
