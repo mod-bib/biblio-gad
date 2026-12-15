@@ -242,7 +242,8 @@ pribibo:carries rdf:type owl:ObjectProperty ;
 pribibo:hasAnnotation rdf:type owl:ObjectProperty ,
                                owl:AsymmetricProperty ,
                                owl:IrreflexiveProperty ;
-                      rdfs:domain lrmoo:F5_Item .
+                      rdfs:domain lrmoo:F5_Item ;
+                      rdfs:range <http://www.w3.org/ns/oa#Annotation> .
 
 
 ###  https://github.com/mod-bib/biblio-gad/ontology/hasAnnotationType
@@ -343,7 +344,13 @@ pribibo:isCarriedBy rdf:type owl:ObjectProperty ,
 pribibo:isCutFrom rdf:type owl:ObjectProperty ,
                            owl:AsymmetricProperty ,
                            owl:IrreflexiveProperty ;
-                  rdfs:domain pribibo:Clipping .
+                  rdfs:domain pribibo:Clipping ;
+                  rdfs:range [ rdf:type owl:Class ;
+                               owl:unionOf ( pribibo:IssueItem
+                                             pribibo:OffprintItem
+                                             pribibo:VolumeItem
+                                           )
+                             ] .
 
 
 ###  https://github.com/mod-bib/biblio-gad/ontology/isExtractedFrom
@@ -541,6 +548,22 @@ crm:E39_Actor rdf:type owl:Class .
 skos:Concept rdf:type owl:Class .
 
 
+###  http://www.w3.org/ns/oa#Annotation
+<http://www.w3.org/ns/oa#Annotation> rdf:type owl:Class .
+
+
+###  http://www.w3.org/ns/oa#Motivation
+<http://www.w3.org/ns/oa#Motivation> rdf:type owl:Class .
+
+
+###  http://www.w3.org/ns/oa#SpecificResource
+<http://www.w3.org/ns/oa#SpecificResource> rdf:type owl:Class .
+
+
+###  http://www.w3.org/ns/oa#TextualBody
+<http://www.w3.org/ns/oa#TextualBody> rdf:type owl:Class .
+
+
 ###  https://github.com/mod-bib/biblio-gad/ontology/Clipping
 pribibo:Clipping rdf:type owl:Class ;
                  rdfs:subClassOf lrmoo:F5_Item ;
@@ -558,7 +581,11 @@ pribibo:IssueItem rdf:type owl:Class ;
 
 ###  https://github.com/mod-bib/biblio-gad/ontology/Offprint
 pribibo:Offprint rdf:type owl:Class ;
-                 rdfs:subClassOf lrmoo:F3_Manifestation ;
+                 rdfs:subClassOf pribibo:Publication ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty lrmoo:R7i_is_exemplified_by ;
+                                   owl:allValuesFrom pribibo:OffprintItem
+                                 ] ;
                  owl:disjointWith pribibo:PeriodicalIssue ,
                                   pribibo:VolumePublication .
 
@@ -575,8 +602,17 @@ pribibo:Periodical rdf:type owl:Class .
 
 ###  https://github.com/mod-bib/biblio-gad/ontology/PeriodicalIssue
 pribibo:PeriodicalIssue rdf:type owl:Class ;
-                        rdfs:subClassOf lrmoo:F3_Manifestation ;
+                        rdfs:subClassOf pribibo:Publication ,
+                                        [ rdf:type owl:Restriction ;
+                                          owl:onProperty lrmoo:R7i_is_exemplified_by ;
+                                          owl:allValuesFrom pribibo:IssueItem
+                                        ] ;
                         owl:disjointWith pribibo:VolumePublication .
+
+
+###  https://github.com/mod-bib/biblio-gad/ontology/Publication
+pribibo:Publication rdf:type owl:Class ;
+                    rdfs:subClassOf lrmoo:F3_Manifestation .
 
 
 ###  https://github.com/mod-bib/biblio-gad/ontology/PublicationComponent
@@ -598,12 +634,44 @@ pribibo:VolumeItem rdf:type owl:Class ;
 
 ###  https://github.com/mod-bib/biblio-gad/ontology/VolumePublication
 pribibo:VolumePublication rdf:type owl:Class ;
-                          rdfs:subClassOf lrmoo:F3_Manifestation .
+                          rdfs:subClassOf pribibo:Publication ,
+                                          [ rdf:type owl:Restriction ;
+                                            owl:onProperty lrmoo:R7i_is_exemplified_by ;
+                                            owl:allValuesFrom pribibo:VolumeItem
+                                          ] .
 
 
 #################################################################
 #    Individuals
 #################################################################
+
+###  http://www.w3.org/ns/oa#assessing
+<http://www.w3.org/ns/oa#assessing> rdf:type owl:NamedIndividual .
+
+
+###  http://www.w3.org/ns/oa#bookmarking
+<http://www.w3.org/ns/oa#bookmarking> rdf:type owl:NamedIndividual .
+
+
+###  http://www.w3.org/ns/oa#commenting
+<http://www.w3.org/ns/oa#commenting> rdf:type owl:NamedIndividual .
+
+
+###  http://www.w3.org/ns/oa#describing
+<http://www.w3.org/ns/oa#describing> rdf:type owl:NamedIndividual .
+
+
+###  http://www.w3.org/ns/oa#highlighting
+<http://www.w3.org/ns/oa#highlighting> rdf:type owl:NamedIndividual .
+
+
+###  http://www.w3.org/ns/oa#identifying
+<http://www.w3.org/ns/oa#identifying> rdf:type owl:NamedIndividual .
+
+
+###  http://www.w3.org/ns/oa#linking
+<http://www.w3.org/ns/oa#linking> rdf:type owl:NamedIndividual .
+
 
 ###  https://github.com/mod-bib/biblio-gad/ontology/WorkingCopy
 pribibo:WorkingCopy rdf:type owl:NamedIndividual ,
