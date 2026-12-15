@@ -2,7 +2,7 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
 # namespace
-@prefix antt: <https://github.com/mod-bib/biblio-gad/skos_vocabularies/ANTT.ttl> .
+@prefix antt: <https://raw.githubusercontent.com/mod-bib/biblio-gad/refs/heads/main/skos_vocabularies/ANTT.ttl> .
 
 # concept scheme that represents the thesaurus
 antt:AnnotationTypeThesaurus a skos:ConceptScheme .

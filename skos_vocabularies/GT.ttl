@@ -2,7 +2,7 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
 # namespace
-@prefix gt: <https://github.com/mod-bib/biblio-gad/skos_vocabularies/GT.ttl> .
+@prefix gt: <https://raw.githubusercontent.com/mod-bib/biblio-gad/refs/heads/main/skos_vocabularies/GT.ttl> .
 
 # concept scheme that represents the thesaurus
 gt:GenreThesaurus a skos:ConceptScheme .

@@ -3,7 +3,7 @@
 @prefix oa: http://www.w3.org/ns/oa# .
 
 # namespace
-@prefix apt: <https://github.com/mod-bib/biblio-gad/skos_vocabularies/APT.ttl> .
+@prefix apt: <https://raw.githubusercontent.com/mod-bib/biblio-gad/refs/heads/main/skos_vocabularies/APT.ttl> .
 
 # concept scheme that represents the thesaurus
 apt:AnnotationPurposeThesaurus a skos:ConceptScheme .

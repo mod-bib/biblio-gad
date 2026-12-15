@@ -2,7 +2,7 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
 # namespace
-@prefix ptt: <https://github.com/mod-bib/biblio-gad/skos_vocabularies/PTT.ttl> .
+@prefix ptt: <https://raw.githubusercontent.com/mod-bib/biblio-gad/refs/heads/main/skos_vocabularies/PTT.ttl> .
 
 # concept scheme that represents the thesaurus
 ptt:PublicationTypeThesaurus a skos:ConceptScheme .
