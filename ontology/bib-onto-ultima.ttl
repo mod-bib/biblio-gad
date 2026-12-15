@@ -1,4 +1,5 @@
 @prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/>
 @prefix oa: <http://www.w3.org/ns/oa#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
@@ -94,6 +95,11 @@ lrmoo:R5i_is_component_of rdf:type owl:ObjectProperty ,
                           rdfs:domain lrmoo:F2_Expression ;
                           rdfs:range lrmoo:F2_Expression .
 
+###  http://iflastandards.info/ns/lrm/lrmoo/R67_has_part
+lrmoo:R67_has_part rdf:type owl:ObjectProperty .
+
+###  http://iflastandards.info/ns/lrm/lrmoo/R67i_forms_part_of
+lrmoo:R67i_forms_part_of rdf:type owl:ObjectProperty .
 
 ###  http://iflastandards.info/ns/lrm/lrmoo/R71i_is_part_of
 lrmoo:R71i_is_part_of rdf:type owl:ObjectProperty ,
@@ -433,6 +439,12 @@ oa:motivatedBy rdf:type owl:ObjectProperty .
 
 ###  https://github.com/mod-bib/biblio-gad/ontology/hasAnnotationScope
 pribibo:hasAnnotationScope rdf:type owl:ObjectProperty .
+
+###  http://purl.org/dc/terms/created
+dcterms:created rdf:type owl:ObjectProperty .
+
+###  http://purl.org/dc/terms/creator
+dcterms:creator rdf:type owl:ObjectProperty .
 
 #################################################################
 #    Data properties

@@ -9,11 +9,14 @@
 apt:AnnotationPurposeThesaurus a skos:ConceptScheme .
 apt:AnnotationPurposeThesaurus skos:prefLabel "Annotation Purpose Thesaurus"@en .
 
-# concept oa:highlighting
-oa:highlighting a skos:Concept .
+# concept oa:bookmarking
+oa:bookmarking a skos:Concept .
 
 # concept oa:describing
 oa:describing a skos:Concept .
+
+# concept oa:highlighting
+oa:highlighting a skos:Concept .
 
 # concept oa:assessing
 oa:assessing a skos:Concept .
