@@ -583,20 +583,71 @@ pribibo:isPartOfSection rdf:type owl:DatatypeProperty ;
 #################################################################
 
 ###  http://iflastandards.info/ns/lrm/lrmoo/F1_Work
-lrmoo:F1_Work rdf:type owl:Class .
+lrmoo:F1_Work rdf:type owl:Class ;
+              rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                owl:onProperty lrmoo:R3_is_realised_in ;
+                                owl:someValuesFrom lrmoo:F2_Expression
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty rdaw:P10072_has_manifestation_of_work ;
+                                owl:someValuesFrom lrmoo:F3_Manifestation
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty schema1:author ;
+                                owl:someValuesFrom schema1:Person
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty schema1:genre ;
+                                owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                owl:onClass skos:Concept
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty lrmoo:R2_is_derivative_of ;
+                                owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                owl:onClass lrmoo:F1_Work
+                              ] .
 
 
 ###  http://iflastandards.info/ns/lrm/lrmoo/F2_Expression
-lrmoo:F2_Expression rdf:type owl:Class .
+lrmoo:F2_Expression rdf:type owl:Class ;
+                    rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                      owl:onProperty lrmoo:R4i_is_embodied_in ;
+                                      owl:someValuesFrom lrmoo:F3_Manifestation
+                                    ] ,
+                                    [ rdf:type owl:Restriction ;
+                                      owl:onProperty lrmoo:R3i_realises ;
+                                      owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                      owl:onClass lrmoo:F1_Work
+                                    ] .
 
 
 ###  http://iflastandards.info/ns/lrm/lrmoo/F3_Manifestation
 lrmoo:F3_Manifestation rdf:type owl:Class ;
-                       owl:disjointWith pribibo:PublicationComponent .
+                       rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                         owl:onProperty lrmoo:R4_embodies ;
+                                         owl:someValuesFrom lrmoo:F2_Expression
+                                       ] ,
+                                       [ rdf:type owl:Restriction ;
+                                         owl:onProperty rdam:P30135_has_work_manifested ;
+                                         owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                         owl:onClass lrmoo:F1_Work
+                                       ] ;
+                       owl:disjointWith lrmoo:F5_Item ,
+                                        pribibo:PublicationComponent .
 
 
 ###  http://iflastandards.info/ns/lrm/lrmoo/F5_Item
-lrmoo:F5_Item rdf:type owl:Class .
+lrmoo:F5_Item rdf:type owl:Class ;
+              rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                owl:onProperty rdai:P40069_has_related_work_of_item ;
+                                owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                owl:onClass lrmoo:F1_Work
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty crm:P50_has_current_keeper ;
+                                owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                owl:onClass crm:E39_Actor
+                              ] .
 
 
 ###  http://schema.org/Person
@@ -608,7 +659,11 @@ schema1:Place rdf:type owl:Class .
 
 
 ###  http://www.cidoc-crm.org/cidoc-crm/E39_Actor
-crm:E39_Actor rdf:type owl:Class .
+crm:E39_Actor rdf:type owl:Class ;
+              rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                owl:onProperty crm:P50i_is_current_keeper_of ;
+                                owl:someValuesFrom lrmoo:F5_Item
+                              ] .
 
 
 ###  http://www.w3.org/2004/02/skos/core#Concept
@@ -616,7 +671,21 @@ skos:Concept rdf:type owl:Class .
 
 
 ###  http://www.w3.org/ns/oa#Annotation
-oa:Annotation rdf:type owl:Class .
+oa:Annotation rdf:type owl:Class ;
+              rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                owl:onProperty oa:hasTarget ;
+                                owl:someValuesFrom oa:SpecificResource
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty oa:motivatedBy ;
+                                owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                owl:onClass skos:Concept
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty pribibo:hasAnnotationType ;
+                                owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                owl:onClass skos:Concept
+                              ] .
 
 
 ###  http://www.w3.org/ns/oa#Motivation
@@ -633,7 +702,22 @@ oa:TextualBody rdf:type owl:Class .
 
 ###  https://github.com/mod-bib/biblio-gad/ontology/Clipping
 pribibo:Clipping rdf:type owl:Class ;
-                 rdfs:subClassOf lrmoo:F5_Item ;
+                 rdfs:subClassOf lrmoo:F5_Item ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty pribibo:isCutFrom ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onClass pribibo:IssueItem
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty pribibo:isCutFrom ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onClass pribibo:OffprintItem
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty pribibo:isCutFrom ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onClass pribibo:VolumeItem
+                                 ] ;
                  owl:disjointWith pribibo:IssueItem ,
                                   pribibo:OffprintItem ,
                                   pribibo:VolumeItem .
@@ -652,6 +736,16 @@ pribibo:Offprint rdf:type owl:Class ;
                                  [ rdf:type owl:Restriction ;
                                    owl:onProperty lrmoo:R7i_is_exemplified_by ;
                                    owl:allValuesFrom pribibo:OffprintItem
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty pribibo:isExtractedFrom ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onClass pribibo:PeriodicalIssue
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty pribibo:isExtractedFrom ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onClass pribibo:VolumePublication
                                  ] ;
                  owl:disjointWith pribibo:PeriodicalIssue ,
                                   pribibo:VolumePublication .
@@ -664,7 +758,11 @@ pribibo:OffprintItem rdf:type owl:Class ;
 
 
 ###  https://github.com/mod-bib/biblio-gad/ontology/Periodical
-pribibo:Periodical rdf:type owl:Class .
+pribibo:Periodical rdf:type owl:Class ;
+                   rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                     owl:onProperty pribibo:hasPeriodicalIssue ;
+                                     owl:someValuesFrom pribibo:PeriodicalIssue
+                                   ] .
 
 
 ###  https://github.com/mod-bib/biblio-gad/ontology/PeriodicalIssue
@@ -683,11 +781,29 @@ pribibo:Publication rdf:type owl:Class ;
 
 
 ###  https://github.com/mod-bib/biblio-gad/ontology/PublicationComponent
-pribibo:PublicationComponent rdf:type owl:Class .
+pribibo:PublicationComponent rdf:type owl:Class ;
+                             rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                               owl:onProperty schema1:contributor ;
+                                               owl:someValuesFrom schema1:Person
+                                             ] ,
+                                             [ rdf:type owl:Restriction ;
+                                               owl:onProperty pribibo:carries ;
+                                               owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                               owl:onClass lrmoo:F2_Expression
+                                             ] ,
+                                             [ rdf:type owl:Restriction ;
+                                               owl:onProperty pribibo:isIncludedIn ;
+                                               owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                               owl:onClass pribibo:Publication
+                                             ] .
 
 
 ###  https://github.com/mod-bib/biblio-gad/ontology/PublishingHouse
-pribibo:PublishingHouse rdf:type owl:Class .
+pribibo:PublishingHouse rdf:type owl:Class ;
+                        rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                          owl:onProperty pribibo:publishes ;
+                                          owl:someValuesFrom pribibo:Publication
+                                        ] .
 
 
 ###  https://github.com/mod-bib/biblio-gad/ontology/Role
@@ -702,6 +818,10 @@ pribibo:VolumeItem rdf:type owl:Class ;
 ###  https://github.com/mod-bib/biblio-gad/ontology/VolumePublication
 pribibo:VolumePublication rdf:type owl:Class ;
                           rdfs:subClassOf pribibo:Publication ,
+                                          [ rdf:type owl:Restriction ;
+                                            owl:onProperty schema1:contributor ;
+                                            owl:someValuesFrom schema1:Person
+                                          ] ,
                                           [ rdf:type owl:Restriction ;
                                             owl:onProperty lrmoo:R7i_is_exemplified_by ;
                                             owl:allValuesFrom pribibo:VolumeItem
