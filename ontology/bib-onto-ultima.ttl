@@ -1,4 +1,5 @@
 @prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix oa: <http://www.w3.org/ns/oa#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix xml: <http://www.w3.org/XML/1998/namespace> .
@@ -421,6 +422,17 @@ pribibo:represents rdf:type owl:ObjectProperty ,
                                ] ;
                    rdfs:range pribibo:PublicationComponent .
 
+###  http://www.w3.org/ns/oa#hasBody
+oa:hasBody rdf:type owl:ObjectProperty .
+
+###  http://www.w3.org/ns/oa#hasTarget
+oa:hasTarget rdf:type owl:ObjectProperty .
+
+###  http://www.w3.org/ns/oa#motivatedBy
+oa:motivatedBy rdf:type owl:ObjectProperty .
+
+###  https://github.com/mod-bib/biblio-gad/ontology/hasAnnotationScope
+pribibo:hasAnnotationScope rdf:type owl:ObjectProperty .
 
 #################################################################
 #    Data properties
@@ -484,6 +496,8 @@ pribibo:hasName rdf:type owl:DatatypeProperty .
 ###  https://github.com/mod-bib/biblio-gad/ontology/hasNote
 pribibo:hasNote rdf:type owl:DatatypeProperty .
 
+###  https://github.com/mod-bib/biblio-gad/ontology/hasItemIdentifier
+pribibo:hasItemIdentifier rdf:type owl:DatatypeProperty .
 
 ###  https://github.com/mod-bib/biblio-gad/ontology/hasPosition
 pribibo:hasPosition rdf:type owl:DatatypeProperty ;
