@@ -1,6 +1,5 @@
-@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
-@prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix oa: <http://www.w3.org/ns/oa#> .
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix xml: <http://www.w3.org/XML/1998/namespace> .
@@ -12,11 +11,13 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix pribibo: <https://github.com/mod-bib/biblio-gad/ontology/> .
 @prefix schema1: <http://schema.org/> .
 @base <http://www.w3.org/2002/07/owl#> .
 
-[ rdf:type owl:Ontology
+[ rdf:type owl:Ontology ;
+   owl:imports <http://www.w3.org/2004/02/skos/core>
  ] .
 
 #################################################################
@@ -95,11 +96,21 @@ lrmoo:R5i_is_component_of rdf:type owl:ObjectProperty ,
                           rdfs:domain lrmoo:F2_Expression ;
                           rdfs:range lrmoo:F2_Expression .
 
+
 ###  http://iflastandards.info/ns/lrm/lrmoo/R67_has_part
-lrmoo:R67_has_part rdf:type owl:ObjectProperty .
+lrmoo:R67_has_part rdf:type owl:ObjectProperty ;
+                   owl:inverseOf lrmoo:R67i_forms_part_of ;
+                   rdfs:domain lrmoo:F1_Work ;
+                   rdfs:range lrmoo:F1_Work .
+
 
 ###  http://iflastandards.info/ns/lrm/lrmoo/R67i_forms_part_of
-lrmoo:R67i_forms_part_of rdf:type owl:ObjectProperty .
+lrmoo:R67i_forms_part_of rdf:type owl:ObjectProperty ,
+                                  owl:AsymmetricProperty ,
+                                  owl:IrreflexiveProperty ;
+                         rdfs:domain lrmoo:F1_Work ;
+                         rdfs:range lrmoo:F1_Work .
+
 
 ###  http://iflastandards.info/ns/lrm/lrmoo/R71i_is_part_of
 lrmoo:R71i_is_part_of rdf:type owl:ObjectProperty ,
@@ -119,6 +130,14 @@ lrmoo:R7_exemplifies rdf:type owl:ObjectProperty ;
 lrmoo:R7i_is_exemplified_by rdf:type owl:ObjectProperty ;
                             rdfs:domain lrmoo:F3_Manifestation ;
                             rdfs:range lrmoo:F5_Item .
+
+
+###  http://purl.org/dc/terms/creator
+dcterms:creator rdf:type owl:ObjectProperty ,
+                         owl:AsymmetricProperty ,
+                         owl:IrreflexiveProperty ;
+                rdfs:domain oa:Annotation ;
+                rdfs:range schema1:Person .
 
 
 ###  http://rdaregistry.info/Elements/i/P40069_has_related_work_of_item
@@ -236,6 +255,24 @@ crm:P50i_is_current_keeper_of rdf:type owl:ObjectProperty ,
                               rdfs:range lrmoo:F5_Item .
 
 
+###  http://www.w3.org/ns/oa#hasBody
+oa:hasBody rdf:type owl:ObjectProperty ;
+           rdfs:domain oa:Annotation ;
+           rdfs:range oa:TextualBody .
+
+
+###  http://www.w3.org/ns/oa#hasTarget
+oa:hasTarget rdf:type owl:ObjectProperty ;
+             rdfs:domain oa:Annotation ;
+             rdfs:range oa:SpecificResource .
+
+
+###  http://www.w3.org/ns/oa#motivatedBy
+oa:motivatedBy rdf:type owl:ObjectProperty ;
+               rdfs:domain oa:Annotation ;
+               rdfs:range oa:Motivation .
+
+
 ###  https://github.com/mod-bib/biblio-gad/ontology/carries
 pribibo:carries rdf:type owl:ObjectProperty ;
                 owl:inverseOf pribibo:isCarriedBy ;
@@ -250,11 +287,23 @@ pribibo:hasAnnotation rdf:type owl:ObjectProperty ,
                                owl:AsymmetricProperty ,
                                owl:IrreflexiveProperty ;
                       rdfs:domain lrmoo:F5_Item ;
-                      rdfs:range <http://www.w3.org/ns/oa#Annotation> .
+                      rdfs:range oa:Annotation .
+
+
+###  https://github.com/mod-bib/biblio-gad/ontology/hasAnnotationScope
+pribibo:hasAnnotationScope rdf:type owl:ObjectProperty ,
+                                    owl:AsymmetricProperty ,
+                                    owl:IrreflexiveProperty ;
+                           rdfs:domain oa:Annotation ;
+                           rdfs:range pribibo:PublicationComponent .
 
 
 ###  https://github.com/mod-bib/biblio-gad/ontology/hasAnnotationType
-pribibo:hasAnnotationType rdf:type owl:ObjectProperty .
+pribibo:hasAnnotationType rdf:type owl:ObjectProperty ,
+                                   owl:AsymmetricProperty ,
+                                   owl:IrreflexiveProperty ;
+                          rdfs:domain oa:Annotation ;
+                          rdfs:range skos:Concept .
 
 
 ###  https://github.com/mod-bib/biblio-gad/ontology/hasPeriodical
@@ -428,24 +477,16 @@ pribibo:represents rdf:type owl:ObjectProperty ,
                                ] ;
                    rdfs:range pribibo:PublicationComponent .
 
-###  http://www.w3.org/ns/oa#hasBody
-oa:hasBody rdf:type owl:ObjectProperty .
-
-###  http://www.w3.org/ns/oa#hasTarget
-oa:hasTarget rdf:type owl:ObjectProperty .
-
-###  http://www.w3.org/ns/oa#motivatedBy
-oa:motivatedBy rdf:type owl:ObjectProperty .
-
-###  https://github.com/mod-bib/biblio-gad/ontology/hasAnnotationScope
-pribibo:hasAnnotationScope rdf:type owl:ObjectProperty .
-
-###  http://purl.org/dc/terms/creator
-dcterms:creator rdf:type owl:ObjectProperty .
 
 #################################################################
 #    Data properties
 #################################################################
+
+###  http://purl.org/dc/terms/created
+dcterms:created rdf:type owl:DatatypeProperty ;
+                rdfs:domain oa:Annotation ;
+                rdfs:range rdfs:Literal .
+
 
 ###  http://rdaregistry.info/Elements/m/P30011_has_date_of_publication
 rdam:P30011_has_date_of_publication rdf:type owl:DatatypeProperty ;
@@ -498,6 +539,11 @@ pribibo:hasIssueDetails rdf:type owl:DatatypeProperty ;
                         rdfs:range xsd:string .
 
 
+###  https://github.com/mod-bib/biblio-gad/ontology/hasItemIdentifier
+pribibo:hasItemIdentifier rdf:type owl:DatatypeProperty ;
+                          rdfs:domain lrmoo:F5_Item .
+
+
 ###  https://github.com/mod-bib/biblio-gad/ontology/hasName
 pribibo:hasName rdf:type owl:DatatypeProperty .
 
@@ -505,8 +551,6 @@ pribibo:hasName rdf:type owl:DatatypeProperty .
 ###  https://github.com/mod-bib/biblio-gad/ontology/hasNote
 pribibo:hasNote rdf:type owl:DatatypeProperty .
 
-###  https://github.com/mod-bib/biblio-gad/ontology/hasItemIdentifier
-pribibo:hasItemIdentifier rdf:type owl:DatatypeProperty .
 
 ###  https://github.com/mod-bib/biblio-gad/ontology/hasPosition
 pribibo:hasPosition rdf:type owl:DatatypeProperty ;
@@ -533,8 +577,6 @@ pribibo:isPartOfSection rdf:type owl:DatatypeProperty ;
                         rdfs:domain pribibo:PublicationComponent ;
                         rdfs:range xsd:string .
 
-###  http://purl.org/dc/terms/created
-dcterms:created rdf:type owl:DatatypeProperty .
 
 #################################################################
 #    Classes
@@ -574,19 +616,19 @@ skos:Concept rdf:type owl:Class .
 
 
 ###  http://www.w3.org/ns/oa#Annotation
-<http://www.w3.org/ns/oa#Annotation> rdf:type owl:Class .
+oa:Annotation rdf:type owl:Class .
 
 
 ###  http://www.w3.org/ns/oa#Motivation
-<http://www.w3.org/ns/oa#Motivation> rdf:type owl:Class .
+oa:Motivation rdf:type owl:Class .
 
 
 ###  http://www.w3.org/ns/oa#SpecificResource
-<http://www.w3.org/ns/oa#SpecificResource> rdf:type owl:Class .
+oa:SpecificResource rdf:type owl:Class .
 
 
 ###  http://www.w3.org/ns/oa#TextualBody
-<http://www.w3.org/ns/oa#TextualBody> rdf:type owl:Class .
+oa:TextualBody rdf:type owl:Class .
 
 
 ###  https://github.com/mod-bib/biblio-gad/ontology/Clipping
@@ -670,32 +712,98 @@ pribibo:VolumePublication rdf:type owl:Class ;
 #    Individuals
 #################################################################
 
+###  http://www.co-ode.org/ontologies/ont.owl#addingInstruction
+<http://www.co-ode.org/ontologies/ont.owl#addingInstruction> rdf:type owl:NamedIndividual ,
+                                                                      oa:Motivation ;
+                                                             skos:broader oa:commenting .
+
+
+###  http://www.co-ode.org/ontologies/ont.owl#addingSelfReminder
+<http://www.co-ode.org/ontologies/ont.owl#addingSelfReminder> rdf:type owl:NamedIndividual ,
+                                                                       oa:Motivation ;
+                                                              skos:broader oa:commenting .
+
+
+###  http://www.co-ode.org/ontologies/ont.owl#correcting
+<http://www.co-ode.org/ontologies/ont.owl#correcting> rdf:type owl:NamedIndividual ,
+                                                               oa:Motivation ;
+                                                      skos:broader <http://www.co-ode.org/ontologies/ont.owl#modifying> .
+
+
+###  http://www.co-ode.org/ontologies/ont.owl#critiquingTextualSolutions
+<http://www.co-ode.org/ontologies/ont.owl#critiquingTextualSolutions> rdf:type owl:NamedIndividual ,
+                                                                               oa:Motivation ;
+                                                                      skos:broader oa:assessing .
+
+
+###  http://www.co-ode.org/ontologies/ont.owl#identifyingLiterarySources
+<http://www.co-ode.org/ontologies/ont.owl#identifyingLiterarySources> rdf:type owl:NamedIndividual ,
+                                                                               oa:Motivation ;
+                                                                      skos:broader oa:identifying .
+
+
+###  http://www.co-ode.org/ontologies/ont.owl#internalCrossReferencing
+<http://www.co-ode.org/ontologies/ont.owl#internalCrossReferencing> rdf:type owl:NamedIndividual ,
+                                                                             oa:Motivation ;
+                                                                    skos:broader oa:linking .
+
+
+###  http://www.co-ode.org/ontologies/ont.owl#introducingVariants
+<http://www.co-ode.org/ontologies/ont.owl#introducingVariants> rdf:type owl:NamedIndividual ,
+                                                                        oa:Motivation ;
+                                                               skos:broader <http://www.co-ode.org/ontologies/ont.owl#modifying> .
+
+
+###  http://www.co-ode.org/ontologies/ont.owl#listingAlternativeVariants
+<http://www.co-ode.org/ontologies/ont.owl#listingAlternativeVariants> rdf:type owl:NamedIndividual ,
+                                                                               oa:Motivation ;
+                                                                      skos:broader oa:assessing .
+
+
+###  http://www.co-ode.org/ontologies/ont.owl#modifying
+<http://www.co-ode.org/ontologies/ont.owl#modifying> rdf:type owl:NamedIndividual ,
+                                                              oa:Motivation .
+
+
+###  http://www.co-ode.org/ontologies/ont.owl#selfCommenting
+<http://www.co-ode.org/ontologies/ont.owl#selfCommenting> rdf:type owl:NamedIndividual ,
+                                                                   oa:Motivation ;
+                                                          skos:broader oa:commenting .
+
+
 ###  http://www.w3.org/ns/oa#assessing
-<http://www.w3.org/ns/oa#assessing> rdf:type owl:NamedIndividual .
+oa:assessing rdf:type owl:NamedIndividual ,
+                      oa:Motivation .
 
 
 ###  http://www.w3.org/ns/oa#bookmarking
-<http://www.w3.org/ns/oa#bookmarking> rdf:type owl:NamedIndividual .
+oa:bookmarking rdf:type owl:NamedIndividual ,
+                        oa:Motivation .
 
 
 ###  http://www.w3.org/ns/oa#commenting
-<http://www.w3.org/ns/oa#commenting> rdf:type owl:NamedIndividual .
+oa:commenting rdf:type owl:NamedIndividual ,
+                       oa:Motivation .
 
 
 ###  http://www.w3.org/ns/oa#describing
-<http://www.w3.org/ns/oa#describing> rdf:type owl:NamedIndividual .
+oa:describing rdf:type owl:NamedIndividual ,
+                       oa:Motivation .
 
 
 ###  http://www.w3.org/ns/oa#highlighting
-<http://www.w3.org/ns/oa#highlighting> rdf:type owl:NamedIndividual .
+oa:highlighting rdf:type owl:NamedIndividual ,
+                         oa:Motivation .
 
 
 ###  http://www.w3.org/ns/oa#identifying
-<http://www.w3.org/ns/oa#identifying> rdf:type owl:NamedIndividual .
+oa:identifying rdf:type owl:NamedIndividual ,
+                        oa:Motivation .
 
 
 ###  http://www.w3.org/ns/oa#linking
-<http://www.w3.org/ns/oa#linking> rdf:type owl:NamedIndividual .
+oa:linking rdf:type owl:NamedIndividual ,
+                    oa:Motivation .
 
 
 ###  https://github.com/mod-bib/biblio-gad/ontology/WorkingCopy
