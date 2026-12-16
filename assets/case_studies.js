@@ -97,7 +97,7 @@ document.addEventListener("DOMContentLoaded", (event) => {
                // sort by order of appearance in the collection (hasPosition value) and create map to use later for sorting publications
                // If positionMap is a JS Map: entries are [title, position]
                const entries = positionMap instanceof Map ? Array.from(positionMap.entries()) : Object.entries(positionMap);
-               console.log("Entries", entries)
+               //console.log("Entries", entries)
                sortedTitles = entries.sort((a, b) => Number(a[1]) - Number(b[1])).map(([title]) => title);
 
                //console.log("sorted titles", sortedTitles); // length: 10
@@ -114,6 +114,48 @@ document.addEventListener("DOMContentLoaded", (event) => {
                }
                divContributi.appendChild(workDiv);
             }
+
+            // display entity boxes: publications
+            if (classInfo === "volumepublication" || classInfo === "publicationcomponent" && !excludedPublications.includes(entityId)) {
+               var pubTitle = data[i]["title"]
+               var pubYear = data[i]["id"].split("_").pop()
+               for (innerDict of data[i]["literals"]) {
+                  if (innerDict["property"] === "pagination") {
+                     var pag = innerDict["value"]
+                  }
+               }
+               for (innerDict of data[i]["links"]) {
+                  if (innerDict["property"] === "hasPublicationType") {
+                     var pubType = innerDict["label"]
+                     var pubTypeId = innerDict["targetId"]
+                  }
+                  if (innerDict["property"] === "isIncludedIn") {
+                     var includedIn = innerDict["label"]
+                  }
+               }
+               const itemList = []
+               const pubBox = document.createElement("div")
+               pubBox.innerHTML = '<h3>' + pubTitle + " " + "(" + pubYear + ")" + '</h3>'
+               const pubBoxUl = document.createElement("ul")
+               // append elements as list items
+               const liItem1 = document.createElement("li")
+               liItem1.innerHTML = '<b>' + 'Publication type' + '</b>:' + ' ' + pubType
+               itemList.push(liItem1)
+               const liItem2 = document.createElement("li")
+               liItem2.innerHTML = '<b>' + 'Pages' + '</b>:' + ' ' + pag
+               itemList.push(liItem2)
+               const liItem3 = document.createElement("li")
+               liItem3.innerHTML = '<b>' + 'Is part of' + '</b>:' + ' ' + includedIn
+               itemList.push(liItem3)
+               
+               for (item of itemList) {
+                  pubBoxUl.appendChild(item)
+               }
+               pubBox.appendChild(pubBoxUl)
+               pubDiv.appendChild(pubBox)
+               divContributi.appendChild(pubDiv)
+            }
+
    }  
 })
    .catch(console.error);
