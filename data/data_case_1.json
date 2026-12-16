@@ -5103,6 +5103,11 @@
         "property": "isCarriedBy",
         "label": "Notte di luna",
         "targetId": "https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_notte_di_luna_2012"
+      },
+      {
+        "property": "R3i_realises",
+        "label": "Notte di luna",
+        "targetId": "https://github.com/mod-bib/biblio-gad/ontology/work/work_notte_di_luna_1"
       }
     ],
     "popups": []

@@ -29,7 +29,7 @@ document.addEventListener("DOMContentLoaded", (event) => {
       divContributi.classList.remove("d-none");
    }
 
-   const jsonRequest = new Request("data/sample_data_context.json");
+   const jsonRequest = new Request("data/data_case_1.json");
 
    fetch(jsonRequest)
       .then((response) => response.json())
@@ -47,59 +47,41 @@ document.addEventListener("DOMContentLoaded", (event) => {
          var positionMap = new Map();
          var position = ""
 
-         // Create a fast lookup map of all nodes in @graph by their @id
-         const entityMap = new Map();
-         data["@graph"].forEach(node => {
-            if (node["@id"]) {
-               entityMap.set(node["@id"], node);
-            }
-         });
-
-         // Helper to extract a human-readable label from any target node
-         function getReadableLabel(node, fallbackUri) {
-            if (!node) return fallbackUri.split(/[#/:]/).pop(); // Fallback to URI slug
-   
-            // Check common label predicates in order of preference
-            return node["pribibo:hasTitle"] || node["rdfs:label"] || node["pribibo:hasName"] || node["@id"].split(/[#/:]/).pop();
-         }
-
-
          // display works and publications
-         for (let i = 0; i < data["@graph"].length; i++) {
+         for (let i = 0; i < data.length; i++) {
             // isolate type to extract class information
-            var entityType = data["@graph"][i]["@type"]
+            var entity = data[i]["id"]
             // check whether type is a string, an array or undefined
-            if (typeof entityType === 'string' || entityType instanceof String) {
-               var classInfo = entityType.split("/").pop()
-            }
-            if (typeof entityType === 'object' || entityType instanceof Array) {
-               for (const uri of entityType) {
-                  var classInfo = entityType[0].split("/").pop()
-               }
+            if (typeof  entity === 'string' || entityType instanceof String) {
+               var classInfo = entity.split("/").slice(-2, -1)[0]
             }
             else {
-               console.log("Type is not defined")
+               console.log("Class info not extracted")
             }
             
             // extract entity id
-            var entityId = data["@graph"][i]["@id"].split("/").pop()
+            var entityId = data[i]["id"].split("/").pop()
 
             // take the expression of the first contribution in volume
             var re = /^expression_\w{3,}_princeps$/;
             if (re.test(entityId)) {
-               position = data["@graph"][i]["pribibo:hasPosition"]
-               var realises = data["@graph"][i]["lrmoo:R3i_realises"]
-               //console.log("realises:", realises)
-               var workEntity = realises["@id"]
-               // extract the title information where the id has value workEntity
-               var workNode = data["@graph"].find(function(node){
-                  return node["@id"] === workEntity;
-               })
-               var workTitle = workNode ? workNode["pribibo:hasTitle"] : undefined;
+               // access inner dictionary and extract position
+               for (innerDict of data[i]["literals"]) {
+                  if (innerDict["property"] === "hasPosition") {
+                     var position = innerDict["value"]
+                     //console.log("The position of the text is:", position)
+                  }
+               }
+               for (innerDict of data[i]["links"]) {
+                  if (innerDict["property"] === "R3i_realises") {
+                     var workTitle = innerDict["label"]
+                     //console.log("The title of the text is:", workTitle)
+                  }
+               }
                if (workTitle !== undefined){
                   positionMap.set(workTitle, position)
                }
-               //console.log("The position map:", positionMap) //"0": {work => n}
+               console.log("The position map:", positionMap) //"0": {work => n}
             }
                
 
@@ -111,11 +93,11 @@ document.addEventListener("DOMContentLoaded", (event) => {
             var sortedTitles = []
             
             // display work buttons
-            if (classInfo == "F1_Work" && !excludedWorks.includes(entityId) && !sourceWorks.includes(entityId)) {
+            if (classInfo == "work" && !excludedWorks.includes(entityId) && !sourceWorks.includes(entityId)) {
                // sort by order of appearance in the collection (hasPosition value) and create map to use later for sorting publications
                // If positionMap is a JS Map: entries are [title, position]
                const entries = positionMap instanceof Map ? Array.from(positionMap.entries()) : Object.entries(positionMap);
-               //console.log("Entries", entries)
+               console.log("Entries", entries)
                sortedTitles = entries.sort((a, b) => Number(a[1]) - Number(b[1])).map(([title]) => title);
 
                //console.log("sorted titles", sortedTitles); // length: 10
