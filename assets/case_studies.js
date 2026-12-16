@@ -7,6 +7,7 @@ const btnContributi = document.getElementById("button-contributi")
 const divVolumi = document.getElementById("div-volumi")
 const divContributi = document.getElementById("div-contributi")
 
+const pubBand = document.getElementById("pub-band")
 
 document.addEventListener("DOMContentLoaded", (event) => {
    // show volumes section
@@ -40,6 +41,8 @@ document.addEventListener("DOMContentLoaded", (event) => {
          const workDiv = document.createElement("div");
          workDiv.setAttribute("class", "work-div");
          // div for publication boxes
+         const workBoxDiv = document.createElement("div");
+         workBoxDiv.setAttribute("class", "work-box-div")
          const pubDiv = document.createElement("div");
          pubDiv.setAttribute("class", "pub-div");
          // title array (to sort boxes later)
@@ -115,6 +118,55 @@ document.addEventListener("DOMContentLoaded", (event) => {
                divContributi.appendChild(workDiv);
             }
 
+            //display work boxes
+            // display entity boxes: works
+            if (classInfo === "work" && !excludedWorks.includes(entityId) && !sourceWorks.includes(entityId)) {
+               var wTitle = data[i]["title"]
+               for (innerDict of data[i]["links"]) {
+                  if (innerDict["property"] === "genre") {
+                     var genre = innerDict["label"]
+                  }
+                  if (innerDict["property"] === "R3_is_realised_in") {
+                     var expr = innerDict["label"]
+                  }
+                  if (innerDict["property"] === "hasPublicationComponent") {
+                     var pubComp = innerDict["label"]
+                  }
+                  if (innerDict["property"] === "hasSourceWork") {
+                     var sourceWork = innerDict["label"]
+                  }
+                  if (innerDict["property"] === "isSourceWorkFor") {
+                     var derivWork = innerDict["label"]
+                  }
+               }
+               const itemList = []
+               const workBox = document.createElement("div")
+               workBox.innerHTML = '<h3>' + wTitle + " " + '</h3>'
+               const workBoxUl = document.createElement("ul")
+               // append elements as list items
+               const workItem1 = document.createElement("li")
+               workItem1.innerHTML = '<b>' + 'Genre' + '</b>:' + ' ' + genre
+               itemList.push(workItem1)
+               const workItem2 = document.createElement("li")
+               workItem2.innerHTML = '<b>' + 'Realised in' + '</b>:' + ' ' + expr // si vede solo un valore nel caso di multiple entità collegate a un work (quindi per expression, publication component e item (non ancora incluso))
+               itemList.push(workItem2)
+               const workItem3 = document.createElement("li")
+               workItem3.innerHTML = '<b>' + 'Related publication' + '</b>:' + ' ' + pubComp
+               itemList.push(workItem3)
+               const workItem4 = document.createElement("li")
+               workItem4.innerHTML = '<b>' + 'Has source work' + '</b>:' + ' ' + sourceWork
+               itemList.push(workItem4)
+
+
+               for (item of itemList) {
+                  workBoxUl.appendChild(item)
+               }
+               workBox.appendChild(workBoxUl)
+
+               workBoxDiv.appendChild(workBox)
+               divContributi.appendChild(workBoxDiv)
+            }
+
             // display entity boxes: publications
             if (classInfo === "volumepublication" || classInfo === "publicationcomponent" && !excludedPublications.includes(entityId)) {
                var pubTitle = data[i]["title"]
@@ -152,6 +204,7 @@ document.addEventListener("DOMContentLoaded", (event) => {
                   pubBoxUl.appendChild(item)
                }
                pubBox.appendChild(pubBoxUl)
+
                pubDiv.appendChild(pubBox)
                divContributi.appendChild(pubDiv)
             }

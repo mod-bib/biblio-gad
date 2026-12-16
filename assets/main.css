@@ -395,7 +395,15 @@ nav a:hover {
     margin: 1em;
 }
 
-.pub-div > div {
+.work-box-div {
+    height: fit-content;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 0.5em;
+    margin: 1em;
+}
+
+.pub-div > div, .work-box-div > div {
     background-color: #ffffff;
     border: 2px solid darkslategray;
     height: fit-content;
@@ -403,7 +411,11 @@ nav a:hover {
     border-radius: 10px;
 }
 
-.pub-div > div > h3 {
+.work-box-div > div {
+    border: 2px solid maroon;
+}
+
+.pub-div > div > h3, .work-box-div > div > h3 {
     padding: 0.5em;
 }
 
@@ -436,6 +448,12 @@ div[data-classType] {
     height: 100%;
     background-color: white;
 }
+
+#div-contributi li {
+    list-style-type: none;
+    padding-left: 0;
+}
+
 
 /*----Footer----*/
 #footer {
