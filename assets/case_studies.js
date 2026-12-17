@@ -124,7 +124,7 @@ document.addEventListener("DOMContentLoaded", (event) => {
                   btn.textContent = title;
                   workDiv.appendChild(btn);
                }
-               divContributi.appendChild(workDiv);
+               divContributi.prepend(workDiv, workBand);
             }
 
             //display work boxes
@@ -174,7 +174,6 @@ document.addEventListener("DOMContentLoaded", (event) => {
 
                workBoxDiv.appendChild(workBox)
                workBand.appendChild(workBoxDiv)
-               divContributi.appendChild(workBand)
             }
 
             //display expression boxes
@@ -229,7 +228,6 @@ document.addEventListener("DOMContentLoaded", (event) => {
 
                exprBoxDiv.appendChild(exprBox)
                exprBand.appendChild(exprBoxDiv)
-               divContributi.appendChild(exprBand)
             }
 
             // display entity boxes: publications
@@ -272,7 +270,6 @@ document.addEventListener("DOMContentLoaded", (event) => {
 
                pubDiv.appendChild(pubBox)
                pubBand.appendChild(pubDiv)
-               divContributi.appendChild(pubBand)
             }
 
             //display item boxes
@@ -330,7 +327,6 @@ document.addEventListener("DOMContentLoaded", (event) => {
 
                itemBoxDiv.appendChild(itemBox)
                itemBand.appendChild(itemBoxDiv)
-               pubBand.after(itemBand)
             }
 
    }  
