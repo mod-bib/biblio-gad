@@ -7,7 +7,11 @@ const btnContributi = document.getElementById("button-contributi")
 const divVolumi = document.getElementById("div-volumi")
 const divContributi = document.getElementById("div-contributi")
 
+const workBand = document.getElementById("work-band")
+const exprBand = document.getElementById("expr-band")
 const pubBand = document.getElementById("pub-band")
+const itemBand = document.getElementById("item-band")
+
 
 document.addEventListener("DOMContentLoaded", (event) => {
    // show volumes section
@@ -30,21 +34,26 @@ document.addEventListener("DOMContentLoaded", (event) => {
       divContributi.classList.remove("d-none");
    }
 
+   // div for work buttons
+   const workDiv = document.createElement("div");
+   workDiv.setAttribute("class", "work-div");
+   // div for publication boxes
+   const workBoxDiv = document.createElement("div");
+   workBoxDiv.setAttribute("class", "work-box-div")
+   const exprBoxDiv = document.createElement("div");
+   exprBoxDiv.setAttribute("class", "expr-box-div")
+   const pubDiv = document.createElement("div");
+   pubDiv.setAttribute("class", "pub-div");
+   const itemBoxDiv = document.createElement("div");
+   itemBoxDiv.setAttribute("class", "item-box-div");
+
    const jsonRequest = new Request("data/data_case_1.json");
 
    fetch(jsonRequest)
       .then((response) => response.json())
       .then((data) => {
          //console.log("JSON data fetched")
-
-         // div for work buttons
-         const workDiv = document.createElement("div");
-         workDiv.setAttribute("class", "work-div");
-         // div for publication boxes
-         const workBoxDiv = document.createElement("div");
-         workBoxDiv.setAttribute("class", "work-box-div")
-         const pubDiv = document.createElement("div");
-         pubDiv.setAttribute("class", "pub-div");
+         
          // title array (to sort boxes later)
          var pubArray = []
          var positionMap = new Map();
@@ -164,7 +173,63 @@ document.addEventListener("DOMContentLoaded", (event) => {
                workBox.appendChild(workBoxUl)
 
                workBoxDiv.appendChild(workBox)
-               divContributi.appendChild(workBoxDiv)
+               workBand.appendChild(workBoxDiv)
+               divContributi.appendChild(workBand)
+            }
+
+            //display expression boxes
+            // display entity boxes: expressions
+            if (classInfo === "expression" && !excludedExpressions.includes(entityId)) {
+               var exprTitle = data[i]["title"]
+               for (innerDict of data[i]["links"]) {
+                  if (innerDict["property"] === "R5i_is_component_of") {
+                     var containerExpr = innerDict["label"]
+                  }
+                  if (innerDict["property"] === "isCarriedBy") {
+                     var exprPubComp = innerDict["label"]
+                  }
+                  if (innerDict["property"] === "R3i_realises") {
+                     var exprWork = innerDict["label"]
+                  }
+               }
+               for (innerDict of data[i]["literals"]) {
+                  if (innerDict["property"] === "hasPosition") {
+                     var position = innerDict["value"]
+                  }
+                  if (innerDict["property"] === "hasNote") {
+                     var note = innerDict["value"]
+                  }
+               }
+               const itemExprList = []
+               const exprBox = document.createElement("div")
+               exprBox.innerHTML = '<h3>' + exprTitle + " " + '</h3>'
+               const exprBoxUl = document.createElement("ul")
+               // append elements as list items
+               const exprItem1 = document.createElement("li")
+               exprItem1.innerHTML = '<b>' + 'Is part of' + '</b>:' + ' ' + containerExpr
+               itemExprList.push(exprItem1)
+               const exprItem2 = document.createElement("li")
+               exprItem2.innerHTML = '<b>' + 'Position' + '</b>:' + ' ' + position // si vede solo un valore nel caso di multiple entità collegate a un work (quindi per expression, publication component e item (non ancora incluso))
+               itemExprList.push(exprItem2)
+               const exprItem3 = document.createElement("li")
+               exprItem3.innerHTML = '<b>' + 'Note' + '</b>:' + ' ' + note
+               itemExprList.push(exprItem3)
+               const exprItem4 = document.createElement("li")
+               exprItem4.innerHTML = '<b>' + 'Has related publication' + '</b>:' + ' ' + exprPubComp
+               itemExprList.push(exprItem4)
+               const exprItem5 = document.createElement("li")
+               exprItem5.innerHTML = '<b>' + 'Realises' + '</b>:' + ' ' + exprWork
+               itemExprList.push(exprItem5)
+
+
+               for (item of itemExprList) {
+                  exprBoxUl.appendChild(item)
+               }
+               exprBox.appendChild(exprBoxUl)
+
+               exprBoxDiv.appendChild(exprBox)
+               exprBand.appendChild(exprBoxDiv)
+               divContributi.appendChild(exprBand)
             }
 
             // display entity boxes: publications
@@ -206,7 +271,66 @@ document.addEventListener("DOMContentLoaded", (event) => {
                pubBox.appendChild(pubBoxUl)
 
                pubDiv.appendChild(pubBox)
-               divContributi.appendChild(pubDiv)
+               pubBand.appendChild(pubDiv)
+               divContributi.appendChild(pubBand)
+            }
+
+            //display item boxes
+            // display entity boxes: items
+            
+            if (classInfo === "issueitem" || classInfo === "offprintitem" || classInfo === "volumeitem") {
+               var itemTitle = data[i]["title"]
+               for (innerDict of data[i]["popups"]) {
+                  if (innerDict["property"] === "P50_has_current_keeper") {
+                     var keeper = innerDict["label"]
+                  }
+               }
+               for (innerDict of data[i]["literals"]) {
+                  if (innerDict["property"] === "isAnnotated") {
+                     var annotated = innerDict["value"]
+                  }
+                  if (innerDict["property"] === "hasNote") {
+                     var itemNote = innerDict["value"]
+                  }
+               }
+               for (innerDict of data[i]["links"]) {
+                  if (innerDict["property"] === "represents") {
+                     var itemPub = innerDict["label"]
+                  }
+                  if (innerDict["property"] === "P40069_has_related_work_of_item") {
+                     var itemWork = innerDict["label"]
+                  }
+               }
+               const itemsList = []
+               const itemBox = document.createElement("div")
+               itemBox.innerHTML = '<h3>' + itemTitle + " " + '</h3>'
+               const itemBoxUl = document.createElement("ul")
+               // append elements as list items
+               const Items1 = document.createElement("li")
+               Items1.innerHTML = '<b>' + 'Has current keeper' + '</b>:' + ' ' + keeper
+               itemsList.push(Items1)
+               const Items2 = document.createElement("li")
+               Items2.innerHTML = '<b>' + 'Has annotations' + '</b>:' + ' ' + annotated // si vede solo un valore nel caso di multiple entità collegate a un work (quindi per expression, publication component e item (non ancora incluso))
+               itemsList.push(Items2)
+               const Items3 = document.createElement("li")
+               Items3.innerHTML = '<b>' + 'Note' + '</b>:' + ' ' + itemNote
+               itemsList.push(Items3)
+               const Items4 = document.createElement("li")
+               Items4.innerHTML = '<b>' + 'Has related publication' + '</b>:' + ' ' + itemPub
+               itemsList.push(Items4)
+               const Items5 = document.createElement("li")
+               Items5.innerHTML = '<b>' + 'Has related work' + '</b>:' + ' ' + itemWork
+               itemsList.push(Items5)
+
+
+               for (item of itemsList) {
+                  itemBoxUl.appendChild(item)
+               }
+               itemBox.appendChild(itemBoxUl)
+
+               itemBoxDiv.appendChild(itemBox)
+               itemBand.appendChild(itemBoxDiv)
+               pubBand.after(itemBand)
             }
 
    }  

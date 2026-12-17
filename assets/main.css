@@ -403,7 +403,23 @@ nav a:hover {
     margin: 1em;
 }
 
-.pub-div > div, .work-box-div > div {
+.expr-box-div {
+    height: fit-content;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 0.5em;
+    margin: 1em;
+}
+
+.item-box-div {
+    height: fit-content;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 0.5em;
+    margin: 1em;
+}
+
+.pub-div > div, .work-box-div > div, .expr-box-div > div, .item-box-div > div {
     background-color: #ffffff;
     border: 2px solid darkslategray;
     height: fit-content;
@@ -415,7 +431,15 @@ nav a:hover {
     border: 2px solid maroon;
 }
 
-.pub-div > div > h3, .work-box-div > div > h3 {
+.expr-box-div > div {
+    border: 2px solid blueviolet;
+}
+
+.item-box-div > div {
+    border: 2px solid yellowgreen;
+}
+
+.pub-div > div > h3, .work-box-div > div > h3, .expr-box-div > div > h3, .item-box-div > div > h3 {
     padding: 0.5em;
 }
 
