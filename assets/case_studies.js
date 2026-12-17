@@ -294,6 +294,9 @@ document.addEventListener("DOMContentLoaded", (event) => {
                   if (innerDict["property"] === "represents") {
                      var itemPub = innerDict["label"]
                   }
+                  if (innerDict["property"] === "R7_exemplifies") {
+                     var itemPub = innerDict["label"]
+                  }
                   if (innerDict["property"] === "P40069_has_related_work_of_item") {
                      var itemWork = innerDict["label"]
                   }
