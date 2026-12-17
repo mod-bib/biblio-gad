@@ -278,14 +278,14 @@ nav a:hover {
     font-size: 1.5em;
 }
 
-#wrapper-case-1 {
+/* #wrapper-case-1 {
     display: grid;
     grid-template-columns: 20% 80%;
     border-top: 1px solid gray;
     margin-top: 2em;
-}
+} */
 
-#sidebar-case-1 {
+/* #sidebar-case-1 {
     border-right: 1px solid gray;
 }
 
@@ -302,7 +302,7 @@ nav a:hover {
     color: darkslategray;
     font-weight: bold;
     padding: 0.5em;
-}
+} */
 
 #case-studies-title {
     font-size: 3.5em;
@@ -422,7 +422,6 @@ nav a:hover {
 .pub-div > div, .work-box-div > div, .expr-box-div > div, .item-box-div > div {
     background-color: #ffffff;
     border: 2px solid darkslategray;
-    height: fit-content;
     margin: 0.5em 0.5em;
     border-radius: 10px;
 }
@@ -441,6 +440,36 @@ nav a:hover {
 
 .pub-div > div > h3, .work-box-div > div > h3, .expr-box-div > div > h3, .item-box-div > div > h3 {
     padding: 0.5em;
+}
+
+/*wemi levels bands*/
+#div-contributi > div > h3 {
+    padding-left: 2em;
+}
+
+/*wemi levels bands colors and other styling*/
+#work-band {
+    border: 2px solid rgba(0, 0, 128, 0.2);
+    height: 35vh;
+    overflow-y: scroll;
+}
+
+#expr-band {
+    border: 2px solid rgba(0, 0, 128, 0.2);
+    height: 35vh;
+    overflow-y: scroll;
+}
+
+#pub-band {
+    border: 2px solid rgba(0, 0, 128, 0.2);
+    height: 35vh;
+    overflow-y: scroll;
+}
+
+#item-band {
+    border: 2px solid rgba(0, 0, 128, 0.2);
+    height: 35vh;
+    overflow-y: scroll;
 }
 
 .metadata-ul {
