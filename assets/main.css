@@ -24,6 +24,8 @@
     --body-complementary-light: rgba(52, 32, 30, 0.8);
     --body-complementary: rgb(47, 24, 21);
     --nav-height: 10vh;
+    --height-title-case-la: 6vh;
+    --option-band-case-la: 15vh;
 }
 body {
     /* background-color: white; */
@@ -94,6 +96,7 @@ nav a:hover {
     background-color: rgba(255, 255, 255, 0.5);
     padding: 0;
 }
+
 .cover-title {
     padding-top: 25vh;
 }
@@ -484,17 +487,18 @@ div[data-classType] {
     height: fit-content;
 }
 
-.select-button-container {
+.option-band-case-la {
     display: flex;
-    justify-content: center;
+    height: var(--option-band-case-la);
+    padding: 0.5em;
 }
 
-.select-sec-case-1 {
-    height: 2em;
-    font-size: larger;
-    margin: 0.5em;
-    margin-top: 2.5em;
-    border:1px solid silver;
+#radio-racconti {
+    margin-left: 0.5em;
+}
+
+.form-check-label {
+    font-size: large;
 }
 
 #div-volumi, #div-contributi {
@@ -542,4 +546,17 @@ footer .row {
 #footer i {
     padding-right: 0.5rem;
     color: black;
+}
+
+/*Visualization 1 L'A*/
+#main-case-1 {
+    height:100vh;
+}
+#title-div-1 {
+    height: var(--height-title-case-la);
+    background-color: darkslategray;
+    padding-left: 2em;
+    padding-top: 0.2em;
+    font-size: x-large;
+    color: aliceblue;
 }

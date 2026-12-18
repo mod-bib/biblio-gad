@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Modelling Primary Bibliographies</title>
+     <!-- Bootstrap CSS -->
+     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+     <!--Google fonts-->
+     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;1,300&family=Inter:wght@300;800&display=swap">
+     <!-- project css -->
+     <link rel="stylesheet" href="assets/main.css">
+</head>
+<body>
+    <main id="main-case-1">
+      <div id="title-div-1">L'Adalgisa</div>
+         <!--Selezione sezione-->
+          <div class="option-band-case-la">
+            <div class="form-check" id="radio-raccolta">
+              <input class="form-check-input" type="radio" name="Raccolta" id="raccolta">
+              <label class="form-check-label" for="flexRadioDefault1">Raccolta</label>
+            </div>
+            <div class="form-check" id="radio-racconti">
+              <input class="form-check-input" type="radio" name="Racconti" id="racconti" checked>
+              <label class="form-check-label" for="flexRadioDefault2">Racconti</label>
+            </div>
+              </div>
+            <!-- <div id="wrapper-case-1"> -->
+            <!--sidebar for faceted search-->
+            <!-- <div id="sidebar-case-1">
+              <h1><i>L'Adalgisa</i></h1>
+              <ul id="filters-case-1">
+                <li id="li-title"><a>Title</a></li>
+                <li id="li-pub-type"><a>Publication type</a></li>
+                <li id="li-pub-date"><a>Publication date</a></li>
+                <li id="li-periodical"><a>Periodical</a></li>
+                <li id="li-publisher"><a>Publishing House</a></li>
+                <li id="li-series"><a>Series</a></li>
+                <li id="li-contributor"><a>Editor</a></li>
+              </ul>
+            </div> -->
+            <!--sezione caso 1-->
+            <div id="case-1-sec">
+              <!--div per volumi-->
+              <div id="div-volumi"></div>
+              <!--div per contributi-->
+              <div id="div-contributi" class="d-none">
+                <div id="work-band">
+                  <h3>Works</h3>
+                </div>
+                <div id="expr-band">
+                  <h3>Versions</h3>
+                </div>
+                <div id="pub-band">
+                  <h3>Publications</h3>
+                </div>
+                <div id="item-band">
+                  <h3>Items</h3>
+                </div>
+              </div>
+            </div>
+    </main>
+    <!--project JS-->
+    <script defer src="assets/case_studies.js"></script>
+</body>
