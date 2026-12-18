@@ -489,26 +489,27 @@ div[data-classType] {
 
 .option-band-case-la {
     display: flex;
-    height: var(--option-band-case-la);
+    /*height: var(--option-band-case-la);*/
     padding: 0.5em;
+    gap: 0.5em;
 }
 
-#radio-racconti {
-    margin-left: 0.5em;
-}
-
-.form-check-label {
-    font-size: large;
+.option-band-case-la > button {
+    background-color: #023847;
 }
 
 #div-volumi, #div-contributi {
-    height: 100%;
+    height: calc(100vh - var(--height-title-case-la) - var(--option-band-case-la));
     background-color: white;
 }
 
 #div-contributi li {
     list-style-type: none;
     padding-left: 0;
+}
+
+#work-band, #expr-band, #pub-band, #item-band {
+    height: calc((100vh - var(--height-title-case-la) - var(--option-band-case-la)) / 4)
 }
 
 

@@ -1,5 +1,6 @@
 const divCase1 = document.getElementById("case-1-sec")
 const divCase2 = document.getElementById("case-2-sec")
+const workDiv = document.getElementById("work-div")
 
 const btnVolumi = document.getElementById("button-volumi")
 const btnContributi = document.getElementById("button-contributi")
@@ -35,8 +36,8 @@ document.addEventListener("DOMContentLoaded", (event) => {
    }
 
    // div for work buttons
-   const workDiv = document.createElement("div");
-   workDiv.setAttribute("class", "work-div");
+   /* const workDiv = document.createElement("div");
+   workDiv.setAttribute("class", "work-div"); */
    // div for publication boxes
    const workBoxDiv = document.createElement("div");
    workBoxDiv.setAttribute("class", "work-box-div")
