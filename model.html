@@ -43,9 +43,7 @@
             </nav>
         </div>
         <div class="note-item container col-md-12" id="main-model">
-            <h1>The model</h1>
-            <p>The following sections will present the ontology and the SKOS vocabularies developed for some of the values in the ontological model.</p>
-            <h2 id="ontology-sec">Ontology</h2>
+            <h1><img class="title-icon" src="imgs/diagram.png" alt="ontology-icon">Ontology</h1>
             <p>PriBibO is a FRBR-based ontology for representing primary bibliographies. The model was developed from the case study of Carlo Emilio Gadda's bibliography, which, for its complexity in terms of quantity of publications, editorial history and internal history of the texts, was considered an interesting benchmark to design modeling choices against. PriBibo both reuses some existing bibliographic and general purpose ontologies and defines additional classes and properties needed for representing the domain. Spefically, LRMoo was selected as the ontology's backbone and integrated with more granular properties offered by RDA Registry, whereas Schema.org was used for modelling information related to authors and other agents involved in the production of bibliographic entities. The ontology can be broken down in four layers, corresponding to FRBR Group 1 entities (Work, Expression, Manifestation, Item), which will be further explained below and accompanied by a set of Competency Questions useful for defining the model's requirements.</p> <!--Presentazione dell'ontologia (organizzata per livelli, collegamenti tra opere, versioni, pubblicazioni e opere dell'autore nella sua biblioteca), screen dal data model, poi spiegazione per livelli e in ogni livello CQ. s-->
             <!--mettere relazioni prima dei livelli-->
             <h3 id="work-level-title">Work level</h3>
@@ -504,91 +502,6 @@
               </div>
             </div>
           </div>
-            <h2 id="skos-voc-sec">SKOS Vocabularies</h2>
-            <p>All values for typings in the model were defined in devoted SKOS vocabularies: Annotation Type Thesaurus (for types of annotations available on copies of the author's works in his library), Genre Thesaurus and Publication Type Thesaurus.</p>
-            <h3 id="antt-title">ANTT - Annotation Type Thesaurus</h3>
-            <p>The Annotation Type Thesaurus aims to provide a formal classification of the annotations present on the copies of Gadda's works annotated by the author. The vocabulary includes the following concepts:</p>
-            <ul id="antt-ul">
-              <li class="level-1-li"><strong>Nota di possesso (ownership note)</strong></li>
-              <li class="level-1-li"><strong>Postilla (marginal note)</strong></li>
-                <li class="level-2-li"><strong>Piegatura (folding)</strong></li>
-                <li class="level-2-li"><strong>Sottolineatura (underlining)</strong></li>
-                  <li class="level-3-li"><strong>Sottolineatura verticale (vertical underlining)</strong></li>
-                  <li class="level-3-li"><strong>Sottolineatura orizzontale (horizontal underlining)</strong></li>
-                  <li class="level-3-li"><strong>Sottolineatura doppia (double underlining)</strong></li>
-                <li class="level-2-li"><strong>Punto interrogativo (question mark)</strong></li>
-                <li class="level-2-li"><strong>Asterisco (asterisk)</strong></li>
-                  <li class="level-3-li"><strong>Asterisco tra parentesi tonde (asterisk between round brackets)</strong></li>
-                <li class="level-2-li"><strong>Annotazione testuale (textual annotation)</strong></li>
-            </ul>
-            <div class="voc-file"></div>
-            <h3 id="antt-title">APT - Annotation Purpose Thesaurus</h3>
-            <p>In order to represent authorial annotations on copies of his works, the Annotation Type Thesaurus was complemented by the Annotation Purpose Thesaurus, a vocabulary which extends the set of individuals belonging to the class <span class="class-or-prop">oa:Motivation</span> of the <i>Web Annotation Ontology</i>, either by further specifying already existing individuals or by introducing new ones. Individuals reused from the <i>Web Annotation Ontology</i> are preceeded by the prefix <span class="class-or-prop">oa:</span> and followed by the description provided in the ontology documentation.</p>
-            <ul id="apt-ul">
-              <li class="level-1-li"><strong>oa:bookmarking</strong></li>
-              <li class="level-1-li"><strong>oa:describing</strong></li>
-              <li class="level-1-li"><strong>oa:highlighting</strong></li>
-              <li class="level-1-li"><strong>oa:assessing</strong></li>
-                <li class="level-2-li"><strong>apt:listingAlternativeVariants</strong>: The annotation is meant to provide and assess a range of variants.</li>
-                <li class="level-2-li"><strong>apt:critiquingTextualSolutions</strong>: The annotation consists in a reflection or judgement of the author’s on his own text. Metatextual notes of this kind can include brief judgements related to specific words or sentences or more articulated explanations and justifications for a passage which, in the author’s opinion, require revision.</li>
-              <li class="level-1-li"><strong>oa:identifying</strong></li>
-                <li class="level-2-li"><strong>apt:identifyingLiterarySources</strong>: The annotation consists in a bibliographic reference identifying a portion of text quoted in the annotated copy of the work.</li>
-              <li class="level-1-li"><strong>oa:linking</strong></li>
-                <li class="level-2-li"><strong>apt:internalCrossReferencing</strong>: The annotation consists in a reference within the author’s book.</li>
-              <li class="level-1-li"><strong>oa:commenting</strong></li>
-                <li class="level-2-li"><strong>apt:self-commenting</strong>: The annotation consists of a commentary, either aimed at legitimizing stylistic usages or clarifying the meaning of certain passages.</li>
-                <li class="level-2-li"><strong>apt:addingSelfReminder</strong>: The annotation serves as a reminder for the author regarding changes to be made to the text (some examples could be: 'remove reference', 'add note', 'check meaning',…).</li>
-                <li class="level-2-li"><strong>apt:addingInstruction</strong>: The annotation consists of an indication for others.</li>
-              <li class="level-1-li"><strong>apt:modifying</strong></li>
-                <li class="level-2-li"><strong>apt:correcting</strong>: The annotation consists in the correction of an error.</li>
-                <li class="level-2-li"><strong>apt:introducingVariants</strong>: The annotation consists in the introduction of variants.</li>
-            </ul>
-            <div class="voc-file"></div>
-            <h3 id="gt-title">GT - Genre Thesaurus</h3>
-            <p>The Genre Thesaurus includes the following concepts:</p>
-            <ul id="gt-ul">
-              <li class="level-1-li"><strong>Narrativa</strong></li>
-                <li class="level-2-li"><strong>Romanzo</strong></li>
-                <li class="level-2-li"><strong>Racconto</strong></li>
-                <li class="level-2-li"><strong>Prosa</strong></li>
-              <li class="level-1-li"><strong>Saggistica</strong></li>
-                <li class="level-2-li"><strong>Saggio</strong></li>
-                <li class="level-2-li"><strong>Recensione</strong></li>
-                <li class="level-2-li"><strong>Articolo tecnico</strong></li>
-                <li class="level-2-li"><strong>Prosa argomentativa</strong></li>
-              <li class="level-1-li"><strong>Giornale</strong></li>
-              <li class="level-1-li"><strong>Favola</strong></li>
-              <li class="level-1-li"><strong>Intervista</strong></li>
-              <li class="level-1-li"><strong>Nota autobiografica</strong></li>
-              <li class="level-1-li"><strong>Didascalia</strong></li>
-              <li class="level-1-li"><strong>Traduzione</strong></li>
-              <li class="level-1-li"><strong>Lettera</strong></li>
-              <li class="level-1-li"><strong>Testo per radio</strong></li>
-                <li class="level-2-li"><strong>Copione radiofonico</strong></li>
-              <li class="level-1-li"><strong>Teatro</strong></li>
-                <li class="level-2-li"><strong>Adattamento teatrale</strong></li>
-                <li class="level-2-li"><strong>Radiodramma</strong></li>
-              <li class="level-1-li"><strong>Testo per cinema</strong></li>
-                <li class="level-2-li"><strong>Soggetto</strong></li>
-              <li class="level-1-li"><strong>Testo per televisione</strong></li>
-                <li class="level-2-li"><strong>Parlato per documentario televisivo</strong></li>
-            </ul>
-            <div class="voc-file"></div>
-            <h3 id="ptt-title">PTT - Publication Type Thesaurus</h3>
-            <ul id="ptt-ul">
-              <li class="level-1-li"><strong>Antologia</strong></li>
-              <li class="level-1-li"><strong>Capitolo</strong></li>
-              <li class="level-1-li"><strong>Contributo in volume</strong></li>
-              <li class="level-1-li"><strong>Contributo su pubblicazione periodica</strong></li>
-              <li class="level-1-li"><strong>Edizione critica</strong></li>
-              <li class="level-1-li"><strong>Edizione postuma</strong></li>
-              <li class="level-1-li"><strong>Opera in volume</strong></li>
-              <li class="level-1-li"><strong>Opera in raccolta</strong></li>
-              <li class="level-1-li"><strong>Prefazione</strong></li>
-              <li class="level-1-li"><strong>Traduzione in volume</strong></li>
-              <li class="level-1-li"><strong>Traduzione su pubblicazione periodica</strong></li>
-            </ul>
-            <div class="voc-file"></div>
             <!--references-->
             <h3 id="model-references">References</h3>
         </div>
@@ -600,7 +513,7 @@
                 <div class="col-6 d-flex justify-content-center">
                     <ul>
                         <li><a href="">Documentation</a></li>
-                        <li><a href="">Credits</a></li>
+                        <li><a href="credits.html">Credits</a></li>
                         <li><a href="">Github repository</a></li>
                     </ul>
                 </div>

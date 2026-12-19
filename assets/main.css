@@ -121,13 +121,19 @@ nav a:hover {
     height: fit-content;
     padding: 5em;
 }
-#project h1, #project h2, #main-model h1, #main-model h2 {
+#project h1, #project h2, #main-model h1, #main-model h2, #voc-item-container h1 {
     font-family: 'Georgia';
-    color: black;
+    color: darkslategray;
 }
 #project h1, #main-model h1 {
     font-size: 3.5em;
 }
+
+.title-icon {
+    height: 1.5em;
+    padding-right: 0.5em;
+}
+
 #project p, #main-model p, #main-model li {
     font-size: 1.5em;
 }
