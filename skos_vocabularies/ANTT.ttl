@@ -1,5 +1,7 @@
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix wd: <http://www.wikidata.org/entity/> .
 
 # namespace
 @prefix antt: <https://raw.githubusercontent.com/mod-bib/biblio-gad/refs/heads/main/skos_vocabularies/ANTT.ttl> .
@@ -15,6 +17,10 @@ antt:NotaPossesso skos:inScheme antt:AnnotationTypeThesaurus .
 # preferred label 
 antt:NotaPossesso skos:prefLabel "Nota di possesso"@it . # no more than one value for language tag
 antt:NotaPossesso skos:prefLabel "Ownership note"@en .
+# definition
+antt:NotaPossesso skos:definition "Annotazione che attesta il possesso del documento annotato. Può includere anche luogo e data di apposizione dell'annotazione." .
+# semantic relations
+antt:NotaPossesso skos:related wd:Q65770255 . #ownership note
 
 # concept postilla
 antt:Postilla a skos:Concept .
@@ -23,6 +29,9 @@ antt:Postilla skos:inScheme antt:AnnotationTypeThesaurus .
 # preferred label 
 antt:Postilla skos:prefLabel "Postilla"@it . # no more than one value for language tag
 antt:Postilla skos:prefLabel "Marginal note"@en .
+# definition
+antt:Postilla skos:definition "Traccia verbale o non verbale lasciata su un manoscritto o volume a stampa. Include interventi che vanno dal semplice segno di lettura, a segnali di richiamo, ad annotazioni testuali più o meno estese." .
+# relazioni semantiche
 
 # concept piegatura
 antt:Piegatura a skos:Concept .
@@ -113,3 +122,8 @@ antt:AnnotazioneTestuale skos:prefLabel "Annotazione testuale"@it . # no more th
 antt:AnnotazioneTestuale skos:prefLabel "Textual annotation"@en .
 # express semantic relation
 antt:AnnotazioneTestuale skos:broader antt:Postilla .
+# definition
+antt:AnnotazioneTestuale skos:definition "Intervento manoscritto che consiste in un'annotazione verbale. Estensione e scopo della nota possono variare, fino a includere forme estese di commento e redazioni alternative di passi nel testo a cui l'annotazione si riferisce." .
+# relazioni semantiche
+antt:AnnotazioneTestuale skos:related wd:Q1572441 . #marginalia
+antt:AnnotazioneTestuale skos:related wd:Q1849402 . #side note
