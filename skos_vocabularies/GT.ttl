@@ -87,23 +87,14 @@ gt:Recensione skos:prefLabel "Recensione"@it .
 gt:Recensione skos:broader gt:Saggistica .
 gt:Recensione skos:closeMatch nst:17805 .
 
-# concept Articolo tecnico
-gt:ArticoloTecnico a skos:Concept .
+# concept Articolo 
+gt:Articolo a skos:Concept .
 # for each concept you need to say it is part of the thesaurus
-gt:ArticoloTecnico skos:inScheme gt:GenreThesaurus .
+gt:Articolo skos:inScheme gt:GenreThesaurus .
 # preferred label
-gt:ArticoloTecnico skos:prefLabel "Articolo tecnico"@it .
+gt:Articolo skos:prefLabel "Articolo tecnico"@it .
 # semantic relation
-gt:ArticoloTecnico skos:broader gt:Saggistica .
-
-# concept Prosa argomentativa
-gt:ProsaArgomentativa a skos:Concept .
-# for each concept you need to say it is part of the thesaurus
-gt:ProsaArgomentativa skos:inScheme gt:GenreThesaurus .
-# preferred label
-gt:ProsaArgomentativa skos:prefLabel "Prosa argomentativa"@it .
-# semantic relation
-gt:ProsaArgomentativa skos:broader gt:Saggistica .
+gt:Articolo skos:closeMatch nst:61915 . # articoli di giornale
 
 # concept Giornale
 gt:Giornale a skos:Concept .
@@ -261,3 +252,12 @@ gt:ParlatoDocumentario skos:inScheme gt:GenreThesaurus .
 gt:ParlatoDocumentario skos:prefLabel "Parlato per documentario televisivo"@it .
 # semantic relation
 gt:ParlatoDocumentario skos:broader gt:TestoTelevisione .
+
+# concept Appunti
+gt:Appunti a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
+gt:Appunti skos:inScheme gt:GenreThesaurus .
+# preferred label
+gt:Appunti skos:prefLabel "Appunti"@it .
+# semantic relation
+gt:Appunti skos:broader nst:6945 .
