@@ -1,5 +1,6 @@
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix nst: <http://purl.org/bncf/tid/> .
 
 # namespace
 @prefix gt: <https://raw.githubusercontent.com/mod-bib/biblio-gad/refs/heads/main/skos_vocabularies/GT.ttl> .
@@ -14,6 +15,8 @@ gt:Narrativa a skos:Concept .
 gt:Narrativa skos:inScheme gt:GenreThesaurus .
 # preferred label
 gt:Narrativa skos:prefLabel "Narrativa"@it .
+# semantic relation
+gt:Narrativa skos:exactMatch nst:2190 .
 
 # concept Romanzo
 gt:Romanzo a skos:Concept .
@@ -23,6 +26,7 @@ gt:Romanzo skos:inScheme gt:GenreThesaurus .
 gt:Romanzo skos:prefLabel "Romanzo"@it .
 # semantic relation
 gt:Romanzo skos:broader gt:Narrativa .
+gt:Romanzo skos:exactMatch nst:3572 .
 
 # concept Racconto
 gt:Racconto a skos:Concept .
@@ -32,6 +36,8 @@ gt:Racconto skos:inScheme gt:GenreThesaurus .
 gt:Racconto skos:prefLabel "Racconto"@it .
 # semantic relation
 gt:Racconto skos:broader gt:Narrativa .
+# semantic relation
+gt:Racconto skos:closeMatch nst:7609 .
 
 # concept Prosa
 gt:Prosa a skos:Concept .
@@ -48,6 +54,8 @@ gt:Saggistica a skos:Concept .
 gt:Saggistica skos:inScheme gt:GenreThesaurus .
 # preferred label
 gt:Saggistica skos:prefLabel "Saggistica"@it .
+# semantic relation
+gt:Saggistica skos:closeMatch nst:19967 .
 
 # concept Saggio
 gt:Saggio a skos:Concept .
@@ -57,6 +65,17 @@ gt:Saggio skos:inScheme gt:GenreThesaurus .
 gt:Saggio skos:prefLabel "Saggio"@it .
 # semantic relation
 gt:Saggio skos:broader gt:Saggistica .
+gt:Saggistica skos:exact nst:23856 .
+
+# concept Raccolta saggistica
+gt:RaccoltaSaggistica a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
+gt:RaccoltaSaggistica skos:inScheme gt:GenreThesaurus .
+# preferred label
+gt:RaccoltaSaggistica skos:prefLabel "Raccolta saggistica"@it .
+# semantic relation
+gt:RaccoltaSaggistica skos:broader gt:Saggistica .
+gt:RaccoltaSaggistica skos:exact nst:33843 .
 
 # concept Recensione
 gt:Recensione a skos:Concept .
@@ -66,6 +85,7 @@ gt:Recensione skos:inScheme gt:GenreThesaurus .
 gt:Recensione skos:prefLabel "Recensione"@it .
 # semantic relation
 gt:Recensione skos:broader gt:Saggistica .
+gt:Recensione skos:closeMatch nst:17805 .
 
 # concept Articolo tecnico
 gt:ArticoloTecnico a skos:Concept .
@@ -91,6 +111,8 @@ gt:Giornale a skos:Concept .
 gt:Giornale skos:inScheme gt:GenreThesaurus .
 # preferred label
 gt:Giornale skos:prefLabel "Giornale"@it .
+# semantic relations
+gt:Giornale skos:closeMatch nst:29392 . #diari di guerra
 
 # concept Favola
 gt:Favola a skos:Concept .
@@ -112,6 +134,8 @@ gt:NotaAutobiografica a skos:Concept .
 gt:NotaAutobiografica skos:inScheme gt:GenreThesaurus .
 # preferred label
 gt:NotaAutobiografica skos:prefLabel "Nota autobiografica"@it .
+# semantic relation
+gt:NotaAutobiografica skos:broader gt:13809 . #autobiografie
 
 # concept Didascalia
 gt:Didascalia a skos:Concept .
@@ -119,6 +143,8 @@ gt:Didascalia a skos:Concept .
 gt:Didascalia skos:inScheme gt:GenreThesaurus .
 # preferred label
 gt:Didascalia skos:prefLabel "Didascalia"@it .
+# semantic relations
+gt:Didascalia skos:closeMatch nst:29402 .
 
 # concept Traduzione
 gt:Traduzione a skos:Concept .
@@ -126,6 +152,15 @@ gt:Traduzione a skos:Concept .
 gt:Traduzione skos:inScheme gt:GenreThesaurus .
 # preferred label
 gt:Traduzione skos:prefLabel "Traduzione"@it .
+# semantic relation
+gt:Traduzioni skos:exactMatch nst:10341 .
+
+# concept Corrispondenza
+gt:Corrispondenza a skos:Concept .
+gt:Corrispondenza skos:inScheme gt:GenreThesaurus .
+gt:Corrispondenza skos:prefLabel "Corrispondenza"@it .
+# semantic relations
+gt:Corrispondenza skos:exactMatch nst:6119 .
 
 # concept Lettera
 gt:Lettera a skos:Concept .
@@ -133,6 +168,19 @@ gt:Lettera a skos:Concept .
 gt:Lettera skos:inScheme gt:GenreThesaurus .
 # preferred label
 gt:Lettera skos:prefLabel "Lettera"@it .
+# semantic relations
+gt:Lettera skos:broader gt:Corrispondenza .
+gt:Lettera skos:exactMatch nst:10307 .
+
+# concept Carteggio
+gt:Carteggio a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
+gt:Carteggio skos:inScheme gt:GenreThesaurus .
+# preferred label
+gt:Carteggio skos:prefLabel "Carteggio"@it .
+# semantic relations
+gt:Carteggio skos:broader gt:Corrispondenza .
+gt:Carteggio skos:exactMatch nst:10305 .
 
 # concept Testo per radio
 gt:TestoRadio a skos:Concept .
@@ -149,6 +197,7 @@ gt:CopioneRadiofonico skos:inScheme gt:GenreThesaurus .
 gt:CopioneRadiofonico skos:prefLabel "Copione radiofonico"@it .
 # semantic relation
 gt:CopioneRadiofonico skos:broader gt:TestoRadio .
+gt:CopioneRadiofonico skos:closeMatch nst:13417 . #trasmissioni radiofoniche
 
 # concept Teatro
 gt:Teatro a skos:Concept .
@@ -156,6 +205,8 @@ gt:Teatro a skos:Concept .
 gt:Teatro skos:inScheme gt:GenreThesaurus .
 # preferred label
 gt:Teatro skos:prefLabel "Teatro"@it .
+# semantic relations
+gt:Teatro skos:exactMatch nst:1947 . # letteratura drammatica
 
 # concept Adattamento teatrale
 gt:AdattamentoTeatrale a skos:Concept .
@@ -165,15 +216,18 @@ gt:AdattamentoTeatrale skos:inScheme gt:GenreThesaurus .
 gt:AdattamentoTeatrale skos:prefLabel "Adattamento teatrale"@it .
 # semantic relation
 gt:AdattamentoTeatrale skos:broader gt:Teatro .
+gt:AdattamentoTeatrale skos:closeMatch nst:6861 . #riduzioni teatrali
 
-# concept Radiodramma
+# concept Radiodramma (in G. sarebbe gerarchicamente inferiore ad adattamento teatrale e penso sia meglio strutturarlo in modo che abbia senso per l'autore (ci sono thesauri generici a cui si può fare riferimento, la riusabilità forse si può mettere in secondo piano in questo caso))
 gt:Radiodramma a skos:Concept .
 # for each concept you need to say it is part of the thesaurus
 gt:Radiodramma skos:inScheme gt:GenreThesaurus .
 # preferred label
 gt:Radiodramma skos:prefLabel "Radiodramma"@it .
 # semantic relation
-gt:Radiodramma skos:broader gt:Teatro .
+gt:Radiodramma skos:broader gt:AdattamentoTeatrale .
+# semantic relations
+gt:Teatro skos:exactMatch nst:5876 . #radiodramma
 
 # concept Testo per cinema
 gt:TestoCinema a skos:Concept .
@@ -190,6 +244,7 @@ gt:Soggetto skos:inScheme gt:GenreThesaurus .
 gt:Soggetto skos:prefLabel "Soggetto"@it .
 # semantic relation
 gt:Soggetto skos:broader gt:TestoCinema .
+gt:Soggetto skos:closeMatch nst:28897 . #soggetti cinematografici
 
 # concept Testo per televisione
 gt:TestoTelevisione a skos:Concept .
