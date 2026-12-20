@@ -2,6 +2,7 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix wd: <http://www.wikidata.org/entity/> .
+@prefix nst: <http://purl.org/bncf/tid/> .
 
 # namespace
 @prefix antt: <https://raw.githubusercontent.com/mod-bib/biblio-gad/refs/heads/main/skos_vocabularies/ANTT.ttl> .
@@ -127,3 +128,5 @@ antt:AnnotazioneTestuale skos:definition "Intervento manoscritto che consiste in
 # relazioni semantiche
 antt:AnnotazioneTestuale skos:related wd:Q1572441 . #marginalia
 antt:AnnotazioneTestuale skos:related wd:Q1849402 . #side note
+antt:AnnotazioneTestuale skos:narrower nst:16794 . # commenti
+antt:AnnotazioneTestuale skos:closeMatch nst:28369 . # postille
