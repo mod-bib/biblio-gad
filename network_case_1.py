@@ -1,7 +1,8 @@
 from collections import defaultdict
+import bokeh
 from bokeh.models import HoverTool, Scatter, CustomJS, RadioButtonGroup
 from bokeh.plotting import figure, from_networkx, output_file, save
-from bokeh.layouts import column
+from bokeh.layouts import row, column
 import networkx as nx
 from rdflib import BNode, Graph, Literal, RDF, URIRef
 import math
@@ -124,6 +125,7 @@ ds.data["index"] = node_ids  # keep IDs strictly strings matching s_id/o_id
 
 ds.data["label"] = [G.nodes[n].get("label", short_label(n)) for n in node_ids]
 ds.data["entity_type"] = [node_types.get(n, "Other") for n in node_ids]
+ds.data["position"] = [node_types.get(n, "hasPosition") for n in node_ids]
 ds.data["fill_color"] = [
     type_colors.get(node_types.get(str(n)), default_color)
     for n in ds.data["index"]
@@ -165,6 +167,7 @@ node_hover =  HoverTool(
             ("Label", "@label"),
             ("Type", "@entity_type"),
             ("Composition date", "@composition_date"),
+            ("Position", "@position"),
             ("URI", "@index"),
     ],
 )
@@ -180,17 +183,35 @@ edge_hover = HoverTool(
 )
 
 # add radio buttons
-LABELS = ["L'Adalgisa", "Notte di luna", "Quando il Girolamo ha smesso....", "Strane dicerie contristano i Bertoloni", "Claudio disimpara a vivere", "Navi approdano al Parapagàl", "I ritagli di tempo", "Al Parco, in una sera di maggio" "Un concerto di centoventi professori", "Quattro figlie ebbe e ciascuna regina", "L'Adalgisa"]
+LABELS = ["L'Adalgisa", "Notte di luna", "Quando il Girolamo ha smesso....", "Strane dicerie contristano i Bertoloni", "Claudio disimpara a vivere", "Navi approdano al Parapagàl", "I ritagli di tempo", "Al Parco, in una sera di maggio", "Un concerto di centoventi professori", "Quattro figlie ebbe e ciascuna regina", "L'Adalgisa"]
 
-radio_button_group = RadioButtonGroup(labels=LABELS, active=0)
+radio_button_group = RadioButtonGroup(labels=LABELS,
+    active=0,
+    orientation="vertical",
+    sizing_mode="fixed",
+    width=200,
+    height=36 * len(LABELS),
+    styles={
+        "gap": "5px",
+        "font-size": "13px",
+        "border-radius": "5px",
+        "width": "fit-content"
+    })
 radio_button_group.js_on_event("button_click", CustomJS(args=dict(btn=radio_button_group), code="""
     console.log('radio_button_group: active=' + btn.active, this.toString())
 """))
 
+
+#Wrap in a fixed-width sidebar column
+sidebar = column(radio_button_group, sizing_mode="fixed", width=220, height=600)
+
+# Let the plot take all remaining space
+plot.sizing_mode = "stretch_both"
+
+layout = row(sidebar, plot, sizing_mode="stretch_both")
+
 plot.add_tools(node_hover, edge_hover)
 
-# with widgets save layout 
-layout = column(radio_button_group, plot, sizing_mode="stretch_both")
 output_file("network_case_1.html")
 save(layout) # save layout (not just plot) with widgets
 
