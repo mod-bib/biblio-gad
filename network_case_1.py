@@ -1,6 +1,6 @@
 from collections import defaultdict
 import bokeh
-from bokeh.models import HoverTool, Scatter, CustomJS, RadioButtonGroup, ColumnDataSource
+from bokeh.models import HoverTool, Scatter, CustomJS, RadioButtonGroup, Div, InlineStyleSheet
 from bokeh.plotting import figure, from_networkx, output_file, save
 from bokeh.layouts import row, column
 import networkx as nx
@@ -88,7 +88,7 @@ deg = {str(node): d for node, d in G.degree()}
 
 raw_deg = [deg.get(n, 0) for n in node_ids]
 max_d = max(raw_deg) if raw_deg else 1
-min_size, max_size = 7, 28
+min_size, max_size = 15, 50
 
 ds.data["index"] = node_ids
 ds.data["degree"] = raw_deg
@@ -135,42 +135,12 @@ edge_ds.data["predicate"] = [
 graph.edge_renderer.glyph.line_alpha = 0.35
 plot.renderers.append(graph)
 
-# Directed arrowheads aligned with edge_ds order
-layout = graph.layout_provider.graph_layout
-arrow_x, arrow_y, arrow_angle = [], [], []
-t = 0.82
-for s, e in zip(starts, ends):
-    if s not in layout or e not in layout:
-        arrow_x.append(float("nan"))
-        arrow_y.append(float("nan"))
-        arrow_angle.append(0.0)
-        continue
-    x0, y0 = layout[s]
-    x1, y1 = layout[e]
-    dx, dy = x1 - x0, y1 - y0
-    if dx == 0 and dy == 0:
-        arrow_x.append(float("nan"))
-        arrow_y.append(float("nan"))
-        arrow_angle.append(0.0)
-        continue
-    arrow_x.append(x0 + t * dx)
-    arrow_y.append(y0 + t * dy)
-    arrow_angle.append(math.atan2(dy, dx) - math.pi / 2)
+#html_tooltip_node = """
+#<div style="padding: 8px 10px; background: #00000; color: #FFFFF; border-radius: 10px; font-family: sans-serif;">
+ #   <div style="font-weight: 700;">@label</div>
+  #  <div>Type: <b>@entity_type</b>, URI: <b>@index{0.0}</b></div>
+#</div>"""
 
-arrow_source = ColumnDataSource(data={"x": arrow_x, "y": arrow_y, "angle": arrow_angle})
-plot.add_glyph(
-    arrow_source,
-    Scatter(
-        x="x",
-        y="y",
-        marker="triangle",
-        size=7,
-        angle="angle",
-        fill_color="#555555",
-        fill_alpha=0.65,
-        line_color=None,
-    ),
-)
 
 # Hover tools
 node_hover = HoverTool(
@@ -195,7 +165,7 @@ plot.add_tools(node_hover, edge_hover)
 
 # Radio buttons + work URI mapping (replace URIs with your actual graph IRIs)
 LABELS = [
-    "L'Adalgisa (raccolta)",
+    "Reset",
     "Notte di luna",
     "Quando il Girolamo ha smesso....",
     "Strane dicerie contristano i Bertoloni",
@@ -228,11 +198,6 @@ full_edges = {
     "end": list(edge_ds.data["end"]),
     "predicate": list(edge_ds.data["predicate"]),
 }
-full_arrows = {
-    "x": list(arrow_source.data["x"]),
-    "y": list(arrow_source.data["y"]),
-    "angle": list(arrow_source.data["angle"]),
-}
 
 # Default subset: centered on the first work (index 0) and its direct triples
 default_work_uri = WORK_URIS[0]
@@ -254,11 +219,11 @@ edge_ds.data = {
     "end": [full_edges["end"][i] for i in default_edge_idx],
     "predicate": [full_edges["predicate"][i] for i in default_edge_idx],
 }
-arrow_source.data = {
-    "x": [full_arrows["x"][i] for i in default_edge_idx],
-    "y": [full_arrows["y"][i] for i in default_edge_idx],
-    "angle": [full_arrows["angle"][i] for i in default_edge_idx],
-}
+
+div = Div(text="""Select a Work to see its relations or click on "Reset" to go back to the graph of the collection <i>L'Adalgisa</i>""",
+width=200, height=100)
+
+stylesheet = InlineStyleSheet(css=".bk-btn:first-child { background-color: rgba(47, 79, 79, 0.6); margin-bottom: 50px; }")
 
 radio_button_group = RadioButtonGroup(
     labels=LABELS,
@@ -273,6 +238,7 @@ radio_button_group = RadioButtonGroup(
         "border-radius": "5px",
         "width": "fit-content",
     },
+    stylesheets=[stylesheet]
 )
 
 radio_button_group.js_on_change(
@@ -283,10 +249,8 @@ radio_button_group.js_on_change(
             work_uris=WORK_URIS,
             node_ds=ds,
             edge_ds=edge_ds,
-            arrow_ds=arrow_source,
             full_nodes=full_nodes,
             full_edges=full_edges,
-            full_arrows=full_arrows,
         ),
         code="""
             const target = work_uris[radio.active];
@@ -310,9 +274,6 @@ radio_button_group.js_on_change(
                     newStart.push(fStart[i]);
                     newEnd.push(fEnd[i]);
                     newPred.push(fPred[i]);
-                    newAX.push(full_arrows["x"][i]);
-                    newAY.push(full_arrows["y"][i]);
-                    newAA.push(full_arrows["angle"][i]);
                 }
             }
 
@@ -329,16 +290,14 @@ radio_button_group.js_on_change(
 
             node_ds.data = updatedNodes;
             edge_ds.data = { start: newStart, end: newEnd, predicate: newPred };
-            arrow_ds.data = { x: newAX, y: newAY, angle: newAA };
 
             node_ds.change.emit();
             edge_ds.change.emit();
-            arrow_ds.change.emit();
         """,
     ),
 )
 
-sidebar = column(radio_button_group, sizing_mode="fixed", width=220, height=600)
+sidebar = column(div, radio_button_group, sizing_mode="fixed", width=220, height=600)
 layout = row(sidebar, plot, sizing_mode="stretch_both")
 
 output_file("network_case_1.html")
