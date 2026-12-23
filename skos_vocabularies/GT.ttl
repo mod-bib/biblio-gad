@@ -75,7 +75,7 @@ gt:RaccoltaSaggistica skos:inScheme gt:GenreThesaurus .
 gt:RaccoltaSaggistica skos:prefLabel "Raccolta saggistica"@it .
 # semantic relation
 gt:RaccoltaSaggistica skos:broader gt:Saggistica .
-gt:RaccoltaSaggistica skos:exact nst:33843 .
+gt:RaccoltaSaggistica skos:exactMatch nst:33843 .
 
 # concept Recensione
 gt:Recensione a skos:Concept .
@@ -144,7 +144,7 @@ gt:Traduzione skos:inScheme gt:GenreThesaurus .
 # preferred label
 gt:Traduzione skos:prefLabel "Traduzione"@it .
 # semantic relation
-gt:Traduzioni skos:exactMatch nst:10341 .
+gt:Traduzione skos:exactMatch nst:10341 . #traduzioni
 
 # concept Corrispondenza
 gt:Corrispondenza a skos:Concept .
@@ -218,7 +218,7 @@ gt:Radiodramma skos:prefLabel "Radiodramma"@it .
 # semantic relation
 gt:Radiodramma skos:broader gt:AdattamentoTeatrale .
 # semantic relations
-gt:Teatro skos:exactMatch nst:5876 . #radiodramma
+gt:Radiodramma skos:exactMatch nst:5876 . #radiodramma
 
 # concept Testo per cinema
 gt:TestoCinema a skos:Concept .

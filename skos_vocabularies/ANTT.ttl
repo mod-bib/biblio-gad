@@ -104,7 +104,7 @@ antt:Asterisco skos:prefLabel "Asterisk"@en .
 # express semantic relation
 antt:Asterisco skos:broader antt:Postilla .
 
-# concept asterisco
+# concept asterisco tra tonde
 antt:AsteriscoParentesi a skos:Concept .
 # state the concept is part of the thesaurus
 antt:AsteriscoParentesi skos:inScheme antt:AnnotationTypeThesaurus .
