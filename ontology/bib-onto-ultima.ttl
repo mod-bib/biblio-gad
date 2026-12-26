@@ -157,8 +157,7 @@ rdam:P30088_has_place_of_publication rdf:type owl:ObjectProperty ,
                                                    owl:unionOf ( pribibo:Periodical
                                                                  pribibo:VolumePublication
                                                                )
-                                                 ] ;
-                                     rdfs:range schema1:Place .
+                                                 ] .
 
 
 ###  http://rdaregistry.info/Elements/m/P30135_has_work_manifested
@@ -204,8 +203,7 @@ rdaw:P10310_has_related_item_of_work rdf:type owl:ObjectProperty ,
 schema1:author rdf:type owl:ObjectProperty ,
                         owl:AsymmetricProperty ,
                         owl:IrreflexiveProperty ;
-               rdfs:domain lrmoo:F1_Work ;
-               rdfs:range schema1:Person .
+               rdfs:domain lrmoo:F1_Work .
 
 
 ###  http://schema.org/birthPlace
@@ -593,10 +591,6 @@ lrmoo:F1_Work rdf:type owl:Class ;
                                 owl:someValuesFrom lrmoo:F3_Manifestation
                               ] ,
                               [ rdf:type owl:Restriction ;
-                                owl:onProperty schema1:author ;
-                                owl:someValuesFrom schema1:Person
-                              ] ,
-                              [ rdf:type owl:Restriction ;
                                 owl:onProperty schema1:genre ;
                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
                                 owl:onClass skos:Concept
@@ -783,10 +777,6 @@ pribibo:Publication rdf:type owl:Class ;
 ###  https://github.com/mod-bib/biblio-gad/ontology/PublicationComponent
 pribibo:PublicationComponent rdf:type owl:Class ;
                              rdfs:subClassOf [ rdf:type owl:Restriction ;
-                                               owl:onProperty schema1:contributor ;
-                                               owl:someValuesFrom schema1:Person
-                                             ] ,
-                                             [ rdf:type owl:Restriction ;
                                                owl:onProperty pribibo:carries ;
                                                owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
                                                owl:onClass lrmoo:F2_Expression
@@ -818,10 +808,6 @@ pribibo:VolumeItem rdf:type owl:Class ;
 ###  https://github.com/mod-bib/biblio-gad/ontology/VolumePublication
 pribibo:VolumePublication rdf:type owl:Class ;
                           rdfs:subClassOf pribibo:Publication ,
-                                          [ rdf:type owl:Restriction ;
-                                            owl:onProperty schema1:contributor ;
-                                            owl:someValuesFrom schema1:Person
-                                          ] ,
                                           [ rdf:type owl:Restriction ;
                                             owl:onProperty lrmoo:R7i_is_exemplified_by ;
                                             owl:allValuesFrom pribibo:VolumeItem
