@@ -5385,15 +5385,6 @@
     pribibo:hasWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_niccolò_ugo_e_laurea_beltade> ;
     pribibo:isIncludedIn <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_sd_1991> .
 
-<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_nuovissime_armi_1953> a pribibo:PublicationComponent ;
-    pribibo:carries <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_le_novissime_armi_ndf> ;
-    pribibo:hasIdentifier "publicationcomponent_nuovissime_armi_1953"^^xsd:string ;
-    pribibo:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_contributo_in_volume> ;
-    pribibo:hasTitle "Le novissime armi"^^xsd:string ;
-    pribibo:hasWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_le_nuovissime_armi> ;
-    pribibo:isIncludedIn <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_ndf_1953> ;
-    pribibo:isPartOfSection "1"^^xsd:string .
-
 <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_pasticciaccio_1958_1_a> a pribibo:PublicationComponent ;
     pribibo:hasIdentifier "publicationcomponent_pasticciaccio_1958_1_a"^^xsd:string ;
     pribibo:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_capitolo> ;
@@ -6333,12 +6324,6 @@
     schema1:genre <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_saggio> ;
     pribibo:hasIdentifier "work_latenze_e_non_latenze_della_erotia_normale"^^xsd:string ;
     pribibo:hasTitle "Latenze e non latenze della erotia normale"^^xsd:string .
-
-<https://github.com/mod-bib/biblio-gad/ontology/work/work_le_nuovissime_armi> a lrmoo:F1_Work ;
-    schema1:genre <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_racconto> ;
-    pribibo:hasIdentifier "work_le_nuovissime_armi"^^xsd:string ;
-    pribibo:hasPublicationComponent <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_nuovissime_armi_1953> ;
-    pribibo:hasTitle "Le nuovissime armi"^^xsd:string .
 
 <https://github.com/mod-bib/biblio-gad/ontology/work/work_lidolo_ingioiellato_del_re_sole> a lrmoo:F1_Work ;
     schema1:genre <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_testo_per_radio> ;

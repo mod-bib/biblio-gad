@@ -276,6 +276,12 @@ nav a:hover {
     font-family:Verdana, Geneva, Tahoma, sans-serif;
 }
 
+.cq-box > p:first-child {
+    color: darkslategray;
+    padding-top: 0.5em;
+    font-size: x-large;
+}
+
 .queries {
     font-size: small;
 }
