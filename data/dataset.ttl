@@ -4650,7 +4650,7 @@
     pribibo:hasTitle "Carraria"^^xsd:string ;
     pribibo:hasWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_carraria> ;
     pribibo:isIncludedIn <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_mdi_1991> ;
-    pribibo:isPartOfSection "Parte prima"^^xsd:string .
+    pribibo:isPartOfSection "Parte quarta"^^xsd:string .
 
 <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_case_ai_coloni_di_sicilia_1988> a pribibo:PublicationComponent ;
     pribibo:carries <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_case_ai_coloni_di_sicilia> ;
@@ -11903,7 +11903,7 @@
     pribibo:hasTitle "Da Buenos Aires a Resistencia"^^xsd:string ;
     pribibo:hasWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_da_buenos_aires_a_resistencia> ;
     pribibo:isIncludedIn <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_mdi-a_1964> ;
-    pribibo:isPartOfSection "Parte seconda"^^xsd:string .
+    pribibo:isPartOfSection "I"^^xsd:string .
 
 <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_da_buenos_aires_1991> a pribibo:PublicationComponent ;
     schema1:contributor <https://github.com/mod-bib/biblio-gad/ontology/person/person_orlando> ;
@@ -21561,7 +21561,7 @@
     pribibo:hasTitle "Una mattinata ai macelli"^^xsd:string ;
     pribibo:hasWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_una_mattinata_ai_macelli> ;
     pribibo:isIncludedIn <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_mdi-a_1964> ;
-    pribibo:isPartOfSection "Parte terza"^^xsd:string .
+    pribibo:isPartOfSection "IV"^^xsd:string .
 
 <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_meditazione_breve_1937> a pribibo:PublicationComponent ;
     rdam:P30011_has_date_of_publication "1937-01"^^xsd:gYearMonth ;
