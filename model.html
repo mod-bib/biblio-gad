@@ -51,24 +51,294 @@
             <figure class="onto-diagram-figure"><img class="diagram-img" src="imgs/ontology_work.png" alt="Work level diagram"/><figcaption class="diagram-figcaption">PriBibO - Work level diagram</figcaption></figure>
             <p>The following section presents a set of Competency Questions designed in order to define the representational requirements of the ontology.</p>
             <div class="cq-wrapper">
-              <div class="cq-box">
-                <p>What are the descriptive metadata for the work <i>Quando il Girolamo ha smesso....</i>?</p>
+              <div class="cq-box"><p>What are the descriptive metadata for the work <i>Quando il Girolamo ha smesso....</i>?</p>
+                <pre class="queries">
+                  PREFIX lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/>
+                  PREFIX pribibo: <https://github.com/mod-bib/biblio-gad/ontology/> 
+                  PREFIX schema1: <http://schema.org/> 
+
+                  SELECT  ?s ?title ?genre ?partof ?source
+                  WHERE {
+                    ?s a lrmoo:F1_Work .
+                    ?s pribibo:hasTitle ?title .
+                    FILTER(CONTAINS(LCASE(STR(?title)), "girolamo"))
+                    OPTIONAL { ?s schema1:genre ?genre } .
+                    OPTIONAL { ?s lrmoo:R67i_forms_part_of ?partof } .
+                    OPTIONAL { ?s pribibo:hasSourceWork ?source } .
+                  }
+                </pre>
+                <table class="table table-responsive table-hover">
+                  <thead>
+                    <tr>
+                      <th>Work</th>
+                      <th>Title</th>
+                      <th>Genre</th>
+                      <th>Part of</th>
+                      <th>Source</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/work/work_quando_il_girolamo_ha_smesso</td>
+                      <td>Quando il Girolamo ha smesso....</td>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/concept/concept_racconto</td>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/work/work_la</td>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/work/work_fulmine</td>
+                    </tr>
+                  </tbody>
+                </table>
               </div>
-              <div class="cq-box"><p>In which versions was the work <i>L'Adalgisa</i> realized?</p></div>
-              <div class="cq-box"><p>Does the work <i>I ritagli di tempo</i> reuse other works?</p></div>
-              <div class="cq-box"><p>Which are the works of genre "essay"?</p></div>
-              <div class="cq-box"><p>Which are the works of genre "fiction"?</p></div>
-              <div class="cq-box"><p>Which collections has the work <i>Anastomòsi</i> been part of?</p></div>
+              <div class="cq-box">
+                <p>In which versions was the work <i>L'Adalgisa</i> realised?</p>
+                <pre class="queries">
+                  PREFIX lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/>
+                  PREFIX pribibo: <https://github.com/mod-bib/biblio-gad/ontology/> 
+                  PREFIX schema1: <http://schema.org/> 
+
+                  SELECT ?expression ?title ?compositionFrom ?compositionTo ?note
+                  WHERE {
+                    ?s a lrmoo:F1_Work .
+                    ?s pribibo:hasTitle ?wTitle .
+                    FILTER(CONTAINS(LCASE(STR(?wTitle)), "disegni milanesi"))
+                    ?s lrmoo:R3_is_realised_in ?expression .
+                    ?expression pribibo:hasTitle ?title .
+                    ?expression pribibo:hasCompositionDateFrom ?compositionFrom .
+                    ?expression pribibo:hasCompositionDateTo ?compositionTo .
+                    ?expression pribibo:hasNote ?note
+                  }
+                </pre>
+                <table class="table table-responsive table-hover">
+                  <thead>
+                    <tr>
+                      <th>Expression</th>
+                      <th>Title</th>
+                      <th>Composition from</th>
+                      <th>Composition to</th>
+                      <th>Note</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/expression/expression_la_princeps</td>
+                      <td>L'Adalgisa - Disegni milanesi</td>
+                      <td>post 09/1941</td>
+                      <td>ante 22/12/1943</td>
+                      <td>Testo della prima edizione (Le Monnier 1944)</td>
+                    </tr>
+                    <tr>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/expression/expression_la_seconda_edizione</td>
+                      <td>L'Adalgisa - Disegni milanesi</td>
+                      <td>post 12/1952</td>
+                      <td>ante 12/1955</td>
+                      <td>Testo della seconda edizione (Le Monnier 1945). Espunzione di Notte di luna e dei racconti tratti dalla <i>Cognizione del dolore</i></td>
+                    </tr>
+                    <tr>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/expression/expression_la_sf</td>
+                      <td>L'Adalgisa - Disegni milanesi</td>
+                      <td>?</td>
+                      <td>ante 21/07/1945</td>
+                      <td>Testo dell'edizione (Einaudi 1955). Vengono reintrodotti i racconti espunti nell'edizione Le Monnier 1945</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="cq-box"><p>Does the work <i>I ritagli di tempo</i> reuse other works?</p>
+                <pre class="queries">
+                  PREFIX lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/>
+                  PREFIX pribibo: <https://github.com/mod-bib/biblio-gad/ontology/> 
+                  PREFIX schema1: <http://schema.org/> 
+
+                  SELECT ?work ?sourceWork ?sourceWorkTitle ?note
+                    WHERE {
+                      ?work a lrmoo:F1_Work .
+                      ?work pribibo:hasTitle ?title .
+                      FILTER(CONTAINS(LCASE(STR(?title)), "ritagli"))
+                      OPTIONAL {?work pribibo:hasSourceWork ?sourceWork} .
+                      OPTIONAL {?sourceWork pribibo:hasTitle ?sourceWorkTitle} .
+                      OPTIONAL {?work pribibo:hasNote ?note} .
+                    }
+                </pre>
+                <table class="table table-responsive table-hover">
+                  <thead>
+                    <tr>
+                      <th>Work</th>
+                      <th>Source work</th>
+                      <th>Source work title</th>
+                      <th>Note</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/work/work_i_ritagli_di_tempo</td>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/expression/expression_un_fulmine_sul_220</td>
+                      <td>Un fulmine sul 220</td>
+                      <td></td>
+                    </tr>
+                  </tbody>
+                  </table>
+              </div>
+              <div class="cq-box"><p>Which are the works of genre "short-story"?</p>
+                <pre class="queries">
+                  PREFIX lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/>
+                  PREFIX pribibo: <https://github.com/mod-bib/biblio-gad/ontology/> 
+                  PREFIX schema1: <http://schema.org/> 
+
+                  SELECT ?work ?workTitle
+                    WHERE {
+                      ?work a lrmoo:F1_Work .
+                      ?work pribibo:hasTitle ?workTitle .
+                      OPTIONAL {?work schema1:genre ?genre} .
+                      FILTER(CONTAINS(LCASE(STR(?genre)), "racconto"))
+                  }
+                </pre>
+                <table class="table table-responsive table-hover">
+                  <thead>
+                    <tr>
+                      <th>Work</th>
+                      <th>Work title</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/work/work_le_novissime_armi</td>
+                      <td>Le novissime armi</td>
+                    </tr>
+                    <tr>
+                      <td></td>
+                      <td>Dejanira Classis (Novella 2°)</td>
+                    </tr>
+                    <tr>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/work/work_invito_a_pranzo</td>
+                      <td>Invito a pranzo</td>
+                    </tr>
+                    <tr>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/work/work_la_casa_solitaria</td>
+                      <td>La casa solitaria (deformazione I)</td>
+                    </tr>
+                    <tr>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/work/work_larmata_se_ne_va</td>
+                      <td>L'armata se ne va</td>
+                    </tr>
+                  </tbody>
+                  </table>
+              </div>
+              <div class="cq-box"><p>Which collections has the work <i>Anastomòsi</i> been part of?</p>
+                <pre class="queries">
+                  PREFIX lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/>
+                  PREFIX pribibo: <https://github.com/mod-bib/biblio-gad/ontology/> 
+                  PREFIX schema1: <http://schema.org/> 
+
+                  SELECT ?collection ?collectionTitle
+                    WHERE {
+                      ?work a lrmoo:F1_Work .
+                      ?work pribibo:hasTitle ?workTitle .
+                      FILTER(CONTAINS(LCASE(STR(?workTitle)), "anastomòsi"))
+                      OPTIONAL {?work lrmoo:R67i_forms_part_of ?collection } .
+                      OPTIONAL {?collection pribibo:hasTitle ?collectionTitle } .
+                    }
+                </pre>
+                <table class="table table-responsive table-hover">
+                  <thead>
+                    <tr>
+                      <th>Collection</th>
+                      <th>Collection title</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/work/work_a</td>
+                      <td>Gli anni</td>
+                    </tr>
+                    <tr>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/work/work_vlc</td>
+                      <td>Verso la Certosa</td>
+                    </tr>
+                  </tbody>
+                  </table>
+              </div>
             </div>
             <h3 id="expression-level-title">Expression level</h3>
             <p>The Expression level stores all texts which correspond to a revised edition (e.g. if a text has been published in magazine, then in a revised version in volume, then in a further revised version in a second volume edition, these versions are stored as separate Expressions) or document a different authorial intention (e.g. a posthumous edition whose text is based on an autograph, a different redaction of a text published after the death of the author). Representing Expression aims also to group together editions based on the version they publish, so that, to make an example, it is possible to relate the 1955 and 1988 editions of <span class="title-of-work">Il castello di Udine</span> on the one hand, and the 1934 and 2024 editions on the other. Since, as mentioned earlier, single contributions are represented as Works, their Expressions are related, where appropriate, to the collection they are part of via LRMoo property <span class="class-or-prop">R5i is component of</span>. Additionally, for texts included in collections, their position within it and the section they are part of are described. <br> The following image shows the section of the ontology devoted to the Expression level.</p>
             <figure class="onto-diagram-figure"><img class="diagram-img" src="imgs/expression_ontology_rev_2.png" alt="Expression level diagram"/><figcaption class="diagram-figcaption">PriBibO - Expression level diagram</figcaption></figure>
             <div class="cq-wrapper">
               <div class="cq-box">
-                <p>When was the <i>titolo sd</i> composed?</p>
+                <p>When was the text of the review to <i>La congiura di don Giulio d'Este</i> by Riccardo Bacchelli composed?</p>
+                <pre class="queries">
+                  PREFIX lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/>
+                  PREFIX pribibo: <https://github.com/mod-bib/biblio-gad/ontology/> 
+                  PREFIX schema1: <http://schema.org/> 
+
+                  SELECT ?expression ?compositionFrom ?compositionTo
+                  WHERE {
+                    ?expression a lrmoo:F2_Expression .
+                    ?expression pribibo:hasTitle ?title .
+                    FILTER(CONTAINS(LCASE(STR(?title)), "congiura"))
+                    OPTIONAL {?expression pribibo:hasCompositionDateFrom ?compositionFrom } .
+                    OPTIONAL {?expression pribibo:hasCompositionDateTo ?compositionTo } .
+                  }
+                </pre>
+                <table class="table table-responsive table-hover">
+                  <thead>
+                    <tr>
+                      <th>Expression</th>
+                      <th>Composition from</th>
+                      <th>Composition to</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/expression/expression_bacchelli_congiura_periodico</td>
+                      <td>post 16/06/1931</td>
+                      <td>ante 11/1931</td>
+                    </tr>
+                  </tbody>
+                  </table>
               </div>
-              <div class="cq-box"><p>In which position do the text collected in <i>Le Meraviglie d'Italia</i> appear in the collection?</div>
-              <div class="cq-box"><p>How many texts do the versions of <i>L'Adalgisa</i> include?</div>
+              <div class="cq-box"><p>In which position do the text collected in <i>Le Meraviglie d'Italia</i> appear in the collection?</p>
+                
+              </div>
+              <div class="cq-box"><p>How many texts do the versions of <i>L'Adalgisa</i> include?</p>
+                <pre class="queries">
+                  PREFIX lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/>
+                  PREFIX pribibo: <https://github.com/mod-bib/biblio-gad/ontology/> 
+                  PREFIX schema1: <http://schema.org/> 
+
+                  SELECT ?collection ?collectionTitle (COUNT(DISTINCT?expression) AS ?expressionCount)
+                  WHERE {
+                    ?expression a lrmoo:F2_Expression ;
+                    lrmoo:R5i_is_component_of ?collection .
+                    OPTIONAL { ?collection pribibo:hasTitle ?collectionTitle } 
+                    FILTER(CONTAINS(LCASE(STR(?collectionTitle)), "disegni milanesi"))
+                  }
+                  GROUP BY ?collection ?collectionTitle
+                </pre>
+                <table class="table table-responsive table-hover">
+                  <thead>
+                    <tr>
+                      <th>Collection</th>
+                      <th>Collection title</th>
+                      <th>Count</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/expression/expression_la_princeps</td>
+                      <td>L'Adalgisa - Disegni milanesi</td>
+                      <td>10</td>
+                    </tr>
+                    <tr>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/expression/expression_la_seconda_edizione</td>
+                      <td>L'Adalgisa - Disegni milanesi</td>
+                      <td>7</td>
+                    </tr>
+                    <tr>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/expression/expression_la_sf</td>
+                      <td>L'Adalgisa - Disegni milanesi</td>
+                      <td>10</td>
+                    </tr>
+                  </tbody>
+                  </table>
+              </div>
             </div>
             <h3 id="manifestation-level-title">Manifestation level</h3>
             <p>Publications are represented at the Manifestation level through five main classes: <span class="class-or-prop">lrmoo:F3_Manifestation</span>, a custom class <span class="class-or-prop">Publication</span>, defined as subclass of <span class="class-or-prop">Manifestation</span> and used for representing volume publications, the custom class <span class="class-or-prop">PublicationComponent</span>, which represents single contributions, either included in volumes or issues, and, finally, the custom class <span class="class-or-prop">PeriodicalIssue</span> and the BIBO class <span class="class-or-prop">Periodical</span>. This modeling choice was adopted because the property <span class="class-or-prop">R71 has part</span> in LRMoo seems to refer to volumes, not to parts of them.</p> 
@@ -78,10 +348,232 @@
             <figure class="onto-diagram-figure"><img class="diagram-img" src="imgs\manifestation_onto_rev.png" alt="Manifestation level diagram"/><figcaption class="diagram-figcaption">PriBibO - Manifestation level diagram</figcaption></figure>
             <div class="cq-wrapper">
               <div class="cq-box">
-                <p>What are the descriptive metadata associated with "Il castello di Udine"?</p>
+                <p>What are the descriptive metadata associated with <i>La Madonna dei Filosofi</i>?</p>
+                <pre class="queries">
+                  PREFIX lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/>
+                  PREFIX pribibo: <https://github.com/mod-bib/biblio-gad/ontology/> 
+                  PREFIX schema1: <http://schema.org/> 
+
+                  SELECT ?volume ?volumeTitle ?collection ?publisher ?pubPlace ?pubDate
+                  WHERE {
+                    ?volume a pribibo:VolumePublication ;
+                    pribibo:hasTitle ?volumeTitle .
+                    FILTER(CONTAINS(LCASE(STR(?volumeTitle)), "filosofi"))
+                    OPTIONAL { ?volume lrmoo:R71i_is_part_of ?collection }
+                    OPTIONAL { ?volume rdam:P30088_has_place_of_publication ?pubPlace }
+                    OPTIONAL { ?volume pribibo:hasPublisher ?publisher }
+                    OPTIONAL { ?volume rdam:P30011_has_date_of_publication ?pubDate }
+                  }
+                </pre>
+                <!-- <table class="table table-hover">
+                  <thead>
+                    <tr>
+                      <th>Volume</th>
+                      <th>Volume title</th>
+                      <th>Collection</th>
+                      <th>Publisher</th>
+                      <th>Publication place</th>
+                      <th>Publication date</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                      <tr>
+                        <td>https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_mdf_1931</td>
+                        <td>La Madonna dei filosofi: racconti</td>
+                        <td></td>
+                        <td>https://github.com/mod-bib/biblio-gad/ontology/publishinghouse/publishinghouse_edizioni_di_solaria</td>
+                        <td>https://github.com/mod-bib/biblio-gad/ontology/place/place_firenze</td>
+                        <td>1931</td>
+                      </tr>
+                      <tr>
+                        <td>https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_mdf_1955</td>
+                        <td>La Madonna dei Filosofi</td>
+                        <td>https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_sf_1955</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                      </tr>
+                      <tr>
+                        <td>https://github.com/mod-bib/biblio-gad/ontology/expression/expression_mdf_1988</td>
+                        <td>L'Adalgisa - Disegni milanesi</td>
+                        <td>https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_sf_1988</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                  </tbody>
+                  </table> -->
               </div>
-              <div class="cq-box"><p></div>
-              <div class="cq-box"><p></div>
+              <div class="cq-box"><p>In which sections are the texts of <i>Il castello di Udine</i> organized?</p>
+                <pre class="queries">
+                  PREFIX lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/>
+                  PREFIX pribibo: <https://github.com/mod-bib/biblio-gad/ontology/> 
+                  PREFIX schema1: <http://schema.org/> 
+
+                  SELECT ?volume ?volumeTitle ?collection ?publisher ?pubPlace ?pubDate
+                  WHERE {
+                    ?volume a pribibo:VolumePublication ;
+                    pribibo:hasTitle ?volumeTitle .
+                    FILTER(CONTAINS(LCASE(STR(?volumeTitle)), "filosofi"))
+                    OPTIONAL { ?volume lrmoo:R71i_is_part_of ?collection }
+                    OPTIONAL { ?volume rdam:P30088_has_place_of_publication ?pubPlace }
+                    OPTIONAL { ?volume pribibo:hasPublisher ?publisher }
+                    OPTIONAL { ?volume rdam:P30011_has_date_of_publication ?pubDate }
+                  }
+                </pre>
+              </div>
+              <div class="cq-box"><p>Where was the essay <i>Apologia manzoniana</i> published for the first time?</p>
+                
+              </div>
+              <div class="cq-box"><p>Which editions have been published posthumously?</p>
+                <pre class="queries">
+                  PREFIX lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/>
+                  PREFIX pribibo: <https://github.com/mod-bib/biblio-gad/ontology/> 
+                  PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> 
+                  PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> 
+                  PREFIX rdam: <http://rdaregistry.info/Elements/m/> 
+                  PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+
+                  SELECT DISTINCT ?edition ?editionTitle ?editionDate ?compositionFrom ?compositionTo
+                  WHERE {
+                    {
+                      ?edition a pribibo:PublicationComponent ;
+                               pribibo:hasTitle ?editionTitle .
+                    }
+                    UNION
+                    {
+                      ?edition a pribibo:VolumePublication ;
+                               pribibo:hasTitle ?editionTitle ;
+                      OPTIONAL { ?edition rdam:P30011_has_date_of_publication ?editionDate } .
+                    }
+                    ?edition pribibo:hasPublicationType ?pubType .
+                    ?pubType rdfs:label|skos:prefLabel ?pubLabel .
+                    FILTER(CONTAINS(LCASE(STR(?pubLabel)), "postuma"))
+                    {
+                    ?edition lrmoo:R4_embodies ?expression .
+                    OPTIONAL { ?expression pribibo:hasCompositionDateFrom ?compositionFrom } .
+                    OPTIONAL { ?expression pribibo:hasCompositionDateTo ?compositionTo } .
+                    }
+                    UNION
+                    {
+                    ?edition pribibo:carries ?expression .
+                    OPTIONAL { ?expression pribibo:hasCompositionDateFrom ?compositionFrom } .
+                    OPTIONAL { ?expression pribibo:hasCompositionDateTo ?compositionTo } .
+                    }
+                  }
+                </pre>
+                <table class="table table-responsive table-hover">
+                  <thead>
+                    <tr>
+                      <th>Edition</th>
+                      <th>Edition title</th>
+                      <th>Edition date</th>
+                      <th>Composition from</th>
+                      <th>Composition to</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td></td>
+                      <td></td>
+                      <td></td>
+                      <td></td>
+                      <td></td>
+                    </tr>
+                    <tr>
+                      <td></td>
+                      <td></td>
+                      <td></td>
+                      <td></td>
+                      <td></td>
+                    </tr>
+                    <tr>
+                      <td></td>
+                      <td></td>
+                      <td></td>
+                      <td></td>
+                      <td></td>
+                    </tr>
+                    <tr>
+                      <td></td>
+                      <td></td>
+                      <td></td>
+                      <td></td>
+                      <td></td>
+                    </tr>
+                    <tr>
+                      <td></td>
+                      <td></td>
+                      <td></td>
+                      <td></td>
+                      <td></td>
+                    </tr>
+                  </tbody>
+                  </table>
+              </div>
+              <div class="cq-box"><p>Which titles are included in the collection <i>Il tempo e le opere</i>?</p><p>
+                
+              </div>
+              <div class="cq-box"><p>Where was the essay <i>Grandezza e biografia</i> published for the first time?</p>
+                <pre class="queries">
+                  PREFIX lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/>
+                  PREFIX pribibo: <https://github.com/mod-bib/biblio-gad/ontology/> 
+                  PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> 
+                  PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> 
+                  PREFIX rdam: <http://rdaregistry.info/Elements/m/> 
+                  PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+
+                  SELECT DISTINCT ?publication ?pubDate ?venue ?venueTitle ?note
+                    WHERE {
+                      ?publication a pribibo:PublicationComponent ;
+                                   pribibo:hasTitle ?title .
+                      FILTER(CONTAINS(LCASE(STR(?title)), "e biografia"))
+                      ?publication pribibo:isIncludedIn ?venue .
+                      ?venue rdfs:label|pribibo:hasTitle ?venueTitle .
+                      {
+                      ?publication rdam:P30011_has_date_of_publication ?pubDate .
+                      }
+                      UNION
+                      {
+                      ?venue rdam:P30011_has_date_of_publication ?pubDate .
+                      }
+                      OPTIONAL {?publication pribibo:hasNote ?note }
+                    }
+                </pre>
+                <table class="table table-responsive table-hover">
+                  <thead>
+                    <tr>
+                      <th>publication</th>
+                      <th>pubDate</th>
+                      <th>venue</th>
+                      <th>venue title</th>
+                      <th>note</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_grandezza_e_biografia_1938</td>
+                      <td>1938-10-03</td>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_3_10_1938</td>
+                      <td>L'Ambrosiano (3/10/1938)</td>
+                      <td></td>
+                    </tr>
+                    <tr>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_grandezza_e_biografia_1982</td>
+                      <td>1982</td>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_to_1982</td>
+                      <td>Il tempo e le opere - Saggi, note, divagazioni</td>
+                      <td></td>
+                    </tr>
+                    <tr>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_grandezza_e_biografia_2019</td>
+                      <td>2019</td>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_dg_2019</td>
+                      <td>Divagazioni e garbuglio	</td>
+                      <td></td>
+                    </tr>
+                  </tbody>
+                  </table>
+              </div>
             </div>
             <h3 id="item-level-title">Item level</h3>
             <p>Finally, the last layer is concerned with items, namely the copies of the author's works in his library, which includes different document typologies: specifically volumes, offprints from periodical issues and excerpts. <!--spiegare sottoclassi-->Since each of these typologies presented specific representational requirements, they were introduced in the model as subclasses of F5 Item. Specifically, the following classes have been defined as subclasses of Item:</p>
@@ -94,6 +586,174 @@
             <p>The latter class can be connected both to the item from which it is excerpted and to the related publication, which is often the only information available. Additionally, for each item, a devoted property specified whether annotations are recorded. The following image shows the section of the ontology devoted to the Item level.</p>
             <!--figura 1 item-->
             <figure class="onto-diagram-figure"><img class="diagram-img" src="imgs\item_selection_1.png" alt="Item level diagram"/><figcaption class="diagram-figcaption">PriBibO - Item level diagram</figcaption></figure>
+            <div class="cq-wrapper">
+              <div class="cq-box">
+                <p>Of which works by the author are there copies in his library?</p>
+                <pre class="queries">
+                  PREFIX lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/>
+                  PREFIX pribibo: <https://github.com/mod-bib/biblio-gad/ontology/> 
+                  PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> 
+                  PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> 
+                  PREFIX rdam: <http://rdaregistry.info/Elements/m/>
+                  PREFIX crm: <http://www.cidoc-crm.org/cidoc-crm/>
+
+                  SELECT DISTINCT ?work ?workTitle ?item ?keeperLabel ?hasAnnotations ?note
+                    WHERE {
+                      ?work a lrmoo:F1_Work ;
+                            pribibo:hasTitle ?workTitle ;
+                            rdaw:P10310_has_related_item_of_work ?item .
+                      ?item crm:P50_has_current_keeper ?keeper .
+                      ?keeper rdfs:label ?keeperLabel .
+                      FILTER(
+                        CONTAINS(LCASE(STR(?keeperLabel)), "liberati") ||
+                        CONTAINS(LCASE(STR(?keeperLabel)), "trivulziana") ||
+                        CONTAINS(LCASE(STR(?keeperLabel)), "vieusseux") ||
+                        CONTAINS(LCASE(STR(?keeperLabel)), "burcardo")
+                      )
+                      OPTIONAL { ?item pribibo:isAnnotated ?hasAnnotations }
+                      OPTIONAL { ?item pribibo:hasNote ?note }
+                    }
+                </pre>
+                <table class="table table-responsive table-hover">
+                  <thead>
+                    <tr>
+                      <th>work</th>
+                      <th>workTitle</th>
+                      <th>item</th>
+                      <th>keeperLabel</th>
+                      <th>hasAnnotations</th>
+                      <th>note</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td></td>
+                      <td></td>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_novella_seconda_1970_bal</td>
+                      <td>Biblioteca Archivio Liberati</td>
+                      <td>false</td>
+                      <td></td>
+                    </tr>
+                    <tr>
+                      <td></td>
+                      <td></td>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_impianti_vaticano_1933_bal</td>
+                      <td>Biblioteca Archivio Liberati</td>
+                      <td>false</td>
+                      <td></td>
+                    </tr>
+                    <tr>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/work/work_i_nuovi_borghi_della_sicilia_rurale</td>
+                      <td></td>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_i_nuovi_borghi_della_sicilia_rurale_bal</td>
+                      <td>Biblioteca Archivio Liberati</td>
+                      <td>false</td>
+                      <td></td>
+                    </tr>
+                    <tr>
+                      <td></td>
+                      <td></td>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_i_littoriali_del_lavoro_bal_1</td>
+                      <td>Biblioteca Archivio Liberati</td>
+                      <td>false</td>
+                      <td></td>
+                    </tr>
+                    <tr>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/work/work_la_centrale_di_cornigliano</td>
+                      <td></td>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_centrale_1953_bal</td>
+                      <td>Biblioteca Archivio Liberati</td>
+                      <td>false</td>
+                      <td>Estratto da «Civiltà delle macchine»</td>
+                    </tr>
+                  </tbody>
+                  </table>
+                  <p class="results-disc">Only 5 out of 47 results are displayed here.</p>
+              </div>
+              <div class="cq-box">
+                <p>Are there copies in the author's library for the short story <i>L'Adalgisa</i>?</p>
+                
+              </div>
+              <div class="cq-box">
+                <p>Which copies of the author's works bear annotations?</p>
+                <pre class="queries">
+                  PREFIX lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/>
+                  PREFIX pribibo: <https://github.com/mod-bib/biblio-gad/ontology/> 
+                  PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> 
+                  PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> 
+                  PREFIX rdam: <http://rdaregistry.info/Elements/m/>
+                  PREFIX crm: <http://www.cidoc-crm.org/cidoc-crm/>
+
+                  SELECT DISTINCT ?item ?itemTitle ?keeperLabel ?note
+                    WHERE {
+                      {
+                      ?item a pribibo:VolumeItem .
+                      }
+                      UNION
+                      {
+                      ?item a pribibo:OffprintItem .
+                      }
+                      ?item pribibo:isAnnotated ?boolean .
+                      FILTER(?boolean = true)
+                      ?item pribibo:hasTitle ?itemTitle ;
+                      crm:P50_has_current_keeper ?keeper .
+                      ?keeper rdfs:label ?keeperLabel .
+                      OPTIONAL {?item pribibo:hasNote ?note }
+                    }
+                </pre>
+                <table class="table table-responsive table-hover">
+                  <thead>
+                    <tr>
+                      <th>item</th>
+                      <th>itemTitle</th>
+                      <th>keeperLabel</th>
+                      <th>note</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_a_1943_btm</td>
+                      <td>Gli anni</td>
+                      <td>Biblioteca Trivulziana di Milano</td>
+                      <td>Postille</td>
+                    </tr>
+                    <tr>
+                      <td></td>
+                      <td>Il castello di Udine</td>
+                      <td>Biblioteca Archivio Liberati</td> <!--TORNARE SU KEEPER! NON TORNA CON I DATI-->
+                      <td>Nota di possesso</td>
+                    </tr>
+                    <tr>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_ggp_1955_bal_2</td>
+                      <td>Giornale di guerra e di prigionia</td>
+                      <td>Biblioteca Archivio Liberati</td>
+                      <td>Data autografa</td>
+                    </tr>
+                    <tr>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1943_bal</td>
+                      <td>L'Adalgisa - Disegni milanesi</td>
+                      <td>Biblioteca Archivio Liberati</td>
+                      <td></td>
+                    </tr>
+                    <tr>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1944_btm</td>
+                      <td>L'Adalgisa - Disegni milanesi</td>
+                      <td>Biblioteca Trivulziana di Milano</td>
+                      <td>Postille per il tipografo</td>
+                    </tr>
+                    <tr>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/work/work_la_centrale_di_cornigliano</td>
+                      <td></td>
+                      <td>https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_centrale_1953_bal</td>
+                      <td>Biblioteca Archivio Liberati</td>
+                      <td>false</td>
+                      <td>Estratto da «Civiltà delle macchine»</td>
+                    </tr>
+                  </tbody>
+                  </table>
+                  <p class="results-disc">Only 6 out of 12 results are displayed here.</p>
+              </div>
+            </div>
             <p> <!--PARAGRAFO SU ANNOTAZIONI--> </p>
             <figure class="onto-diagram-figure"><img class="diagram-img" src="imgs\item_selection_2.png" alt="Item level diagram"/><figcaption class="diagram-figcaption">PriBibO - Item level diagram</figcaption></figure>
             <!--accordion overview-->
