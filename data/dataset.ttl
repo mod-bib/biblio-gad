@@ -5658,7 +5658,8 @@
     pribibo:carries <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_il_tevere_periodico> ;
     pribibo:hasIdentifier "publicationcomponent_telegaddavisione_1976"^^xsd:string ;
     pribibo:hasNote "Con una nota (pp. 37-39) di Giacinto Spagnoletti."^^xsd:string ;
-    pribibo:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_contributo_in_rivista> ;
+    pribibo:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_contributo_in_rivista> ,
+    <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> ;
     pribibo:hasTitle "Tele-Gadda-Visione - \"Il Tevere\" che non fu mai televisto da C.E.G."^^xsd:string ;
     pribibo:hasWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_il_tevere> ;
     pribibo:isIncludedIn <https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_carte_segrete_A10_N33> .
