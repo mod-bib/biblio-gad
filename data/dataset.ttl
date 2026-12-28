@@ -26302,7 +26302,7 @@
     lrmoo:R5i_is_component_of <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_mdi> ;
     pribibo:hasIdentifier "expression_casi_ed_uomini_mdi"^^xsd:string ;
     pribibo:hasNote "Testo della princeps (Parenti 1939)"^^xsd:string ;
-    pribibo:hasPosition "9"^^xsd:string ;
+    pribibo:hasPosition "8"^^xsd:string ;
     pribibo:hasTitle "Casi ed uomini in un mondo che dura quindici giorni"^^xsd:string ;
     pribibo:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_casi_ed_uomini_1939>,
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_casi_ed_uomini_1991> .
@@ -26458,7 +26458,7 @@
     lrmoo:R5i_is_component_of <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_mdi> ;
     pribibo:hasIdentifier "expression_cronaca_della_serata_mdi"^^xsd:string ;
     pribibo:hasNote "Testo della princeps (Parenti 1939)"^^xsd:string ;
-    pribibo:hasPosition "8"^^xsd:string ;
+    pribibo:hasPosition "7"^^xsd:string ;
     pribibo:hasTitle "Cronaca della serata"^^xsd:string ;
     pribibo:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_cronaca_della_serata_1939>,
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_cronaca_della_serata_1991> .
@@ -29484,7 +29484,7 @@
     lrmoo:R5i_is_component_of <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_mdi> ;
     pribibo:hasIdentifier "expression_nella_notte_mdi"^^xsd:string ;
     pribibo:hasNote "Testo della princeps (Parenti 1939)"^^xsd:string ;
-    pribibo:hasPosition "7"^^xsd:string ;
+    pribibo:hasPosition "6"^^xsd:string ;
     pribibo:hasTitle "Nella notte"^^xsd:string ;
     pribibo:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_nella_notte_1939>,
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_nella_notte_1991> .
@@ -29659,7 +29659,7 @@
     lrmoo:R5i_is_component_of <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_mdi> ;
     pribibo:hasIdentifier "expression_pianta_di_milano_mdi"^^xsd:string ;
     pribibo:hasNote "Testo della princeps (Parenti 1939)"^^xsd:string ;
-    pribibo:hasPosition "6"^^xsd:string ;
+    pribibo:hasPosition "5"^^xsd:string ;
     pribibo:hasTitle "Pianta di Milano – Decoro dei palazzi"^^xsd:string ;
     pribibo:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_pianta_di_milano_1939>,
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_pianta_di_milano_1991> .
@@ -30072,7 +30072,7 @@
     lrmoo:R5i_is_component_of <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_mdi> ;
     pribibo:hasIdentifier "expression_una_tigre_al_parco_mdi"^^xsd:string ;
     pribibo:hasNote "Testo della princeps (Parenti 1939)"^^xsd:string ;
-    pribibo:hasPosition "10"^^xsd:string ;
+    pribibo:hasPosition "9"^^xsd:string ;
     pribibo:hasTitle "Una tigre nel parco"^^xsd:string ;
     pribibo:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_una_tigre_al_parco_1939>,
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_una_tigre_al_parco_1991> .
@@ -30112,7 +30112,7 @@
     lrmoo:R5i_is_component_of <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_mdi> ;
     pribibo:hasIdentifier "expression_ville_verso_l'adda_mdi"^^xsd:string ;
     pribibo:hasNote "Testo della princeps (Parenti 1939)"^^xsd:string ;
-    pribibo:hasPosition "5"^^xsd:string ;
+    pribibo:hasPosition "4"^^xsd:string ;
     pribibo:hasTitle "Ville verso l'Adda"^^xsd:string ;
     pribibo:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_ville_verso_ladda_1939>,
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_ville_verso_ladda_1991> .
