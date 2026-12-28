@@ -253,6 +253,15 @@ gt:ParlatoDocumentario skos:prefLabel "Parlato per documentario televisivo"@it .
 # semantic relation
 gt:ParlatoDocumentario skos:broader gt:TestoTelevisione .
 
+# concept Sceneggiatura documentario
+gt:SceneggiaturaDocumentario a skos:Concept .
+# for each concept you need to say it is part of the thesaurus
+gt:SceneggiaturaDocumentario skos:inScheme gt:GenreThesaurus .
+# preferred label
+gt:SceneggiaturaDocumentario skos:prefLabel "Sceneggiatura per documentario televisivo"@it .
+# semantic relation
+gt:SceneggiaturaDocumentario skos:broader gt:TestoTelevisione .
+
 # concept Appunti
 gt:Appunti a skos:Concept .
 # for each concept you need to say it is part of the thesaurus
