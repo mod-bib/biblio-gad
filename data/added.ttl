@@ -1,0 +1,916 @@
+@prefix ns1: <https://github.com/mod-bib/biblio-gad/ontology/> .
+@prefix ns2: <http://iflastandards.info/ns/lrm/lrmoo/> .
+@prefix ns3: <http://rdaregistry.info/Elements/m/> .
+@prefix ns4: <http://schema.org/> .
+@prefix ns5: <http://rdaregistry.info/Elements/w/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/concept/concept_atti_di_convegno> a skos:Concept ;
+    rdfs:label "Atti di convegno"^^xsd:string ;
+    ns1:hasIdentifier "concept_atti_di_convegno"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/concept/concept_opera_in_raccolta> a skos:Concept ;
+    rdfs:label "Opera in raccolta"^^xsd:string ;
+    ns1:hasIdentifier "concept_opera_in_raccolta"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_accoppiamenti_giudiziosi_princeps> ns2:R5i_is_component_of <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_ag> ;
+    ns1:hasPosition "19"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_acqua_nascosta> ns1:hasCompositionDateFrom "1919-04-06 00:00:00"^^xsd:string ;
+    ns1:hasCompositionDateTo "1919-04-06 00:00:00"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_adriana_pincherle> ns1:hasCompositionDateFrom "?"^^xsd:string ;
+    ns1:hasCompositionDateTo "ante 14/05/1947"^^xsd:string ;
+    ns1:hasNote "Testo ricostruito sul manoscritto autografo"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_alla_montagna> ns1:hasCompositionDateFrom "1919-04-05 00:00:00"^^xsd:string ;
+    ns1:hasCompositionDateTo "1919-04-05 00:00:00"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_appunti_autobiografici> ns1:hasCompositionDateFrom "1925-01-05 00:00:00"^^xsd:string ;
+    ns1:hasCompositionDateTo "1925-01-05 00:00:00"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_autoritratto_cavalli_e_muli_facciata_e_retro_2004> a ns2:F2_Expression ;
+    ns1:hasIdentifier "expression_autoritratto_cavalli_e_muli_facciata_e_retro_2004"^^xsd:string ;
+    ns1:hasTitle "Autoritratto - Cavalli e muli - Facciata e retro nell'architettura neolatina"^^xsd:string ;
+    ns1:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_autoritratto_cavalli_e_muli_facciata_e_retro_2004> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_brano_inedito_1972> a ns2:F2_Expression ;
+    ns1:hasIdentifier "expression_brano_inedito_1972"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_chiara_serenità_della_terra> ns1:hasCompositionDateFrom "[20 aprile] 1919"^^xsd:string ;
+    ns1:hasCompositionDateTo "[20 aprile] 1919"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_cugino_barbiere_princeps> ns2:R5i_is_component_of <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_ag> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_due_antelettere_1974> a ns2:F2_Expression ;
+    ns1:hasIdentifier "expression_due_antelettere_1974"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_ep_versione_originale> ns1:hasCompositionDateFrom "1944-09-01 00:00:00"^^xsd:string ;
+    ns1:hasCompositionDateTo "1945-09-01 00:00:00"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_favola_delle_pasque_1> ns1:hasNote "Prima redazione"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_frammento_sostando_mdi> ns1:hasPosition "13"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_gli_amici_taciturni> ns1:hasCompositionDateFrom "1919"^^xsd:string ;
+    ns1:hasCompositionDateTo "1919"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_guarda_il_soldato> ns1:hasCompositionDateFrom "1919"^^xsd:string ;
+    ns1:hasCompositionDateTo "1921"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_il_quaderno_di_buenos_aires> ns1:hasCompositionDateFrom "1923"^^xsd:string ;
+    ns1:hasCompositionDateTo "1924"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_il_tevere> ns2:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_il_tevere> ;
+    ns1:hasCompositionDateFrom "post 24/07/1955"^^xsd:string ;
+    ns1:hasCompositionDateTo "ante 1956"^^xsd:string ;
+    ns1:hasNote "Edizione costituita sui materiali superstiti"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_incendio_ag> ns2:R5i_is_component_of <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_ag> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_incendio_ndf> ns2:R5i_is_component_of <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_ndf> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_la_casa_dei_ricchi> ns2:R4i_is_embodied_in <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_la_casa_dei_ricchi_2020> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_la_cenere_delle_battaglie_ag> ns2:R5i_is_component_of <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_ag> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_la_sala_di_basalte> ns1:hasCompositionDateFrom "1919"^^xsd:string ;
+    ns1:hasCompositionDateTo "1919"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_le_genti> ns1:hasCompositionDateFrom "1944-09-01 00:00:00"^^xsd:string ;
+    ns1:hasCompositionDateTo "1945-09-01 00:00:00"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_le_marie_luise> ns1:hasCompositionDateFrom "1944-09-01 00:00:00"^^xsd:string ;
+    ns1:hasCompositionDateTo "1945-09-01 00:00:00"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_le_novissime_armi_ag> ns2:R5i_is_component_of <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_ag> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_matematica_e_prosa> ns1:hasCompositionDateFrom "1954"^^xsd:string ;
+    ns1:hasCompositionDateTo "1954"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_mds> ns2:R4i_is_embodied_in <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_mds_1988>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_mds_1993>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_mds_2016> ;
+    ns1:hasCompositionDateFrom "1944-09-01 00:00:00"^^xsd:string ;
+    ns1:hasCompositionDateTo "1944-12-01 00:00:00"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_mm_garzanti> a ns2:F2_Expression ;
+    ns2:R4i_is_embodied_in <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_mm_1993> ;
+    ns1:hasCompositionDateFrom "post 01/03/1928"^^xsd:string ;
+    ns1:hasCompositionDateTo "ante 28/08/1928"^^xsd:string ;
+    ns1:hasIdentifier "expression_mm_garzanti"^^xsd:string ;
+    ns1:hasTitle "Meditazione milanese"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_mm_prima_edizione> ns2:R4i_is_embodied_in <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_mm_1974> ;
+    ns1:hasCompositionDateFrom "post 01/03/1928"^^xsd:string ;
+    ns1:hasCompositionDateTo "ante 28/08/1928"^^xsd:string ;
+    ns1:hasNote "Testo della prima edizione, a cura di G.C. Roscioni"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_ne_con_giove_ne_con_benito> ns1:hasTitle "[Né con Giove né con Benito]"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_nelle_24_battute_1958> a ns2:F2_Expression ;
+    ns1:hasIdentifier "expression_nelle_24_battute_1958"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_o_impreveduto_folletto> ns1:hasCompositionDateFrom "1963"^^xsd:string ;
+    ns1:hasCompositionDateTo "1963"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_o_mio_buon_genio> ns1:hasCompositionDateFrom "1915-02-26 00:00:00"^^xsd:string ;
+    ns1:hasCompositionDateTo "1915-02-26 00:00:00"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_papà_e_mamma_ag> ns2:R5i_is_component_of <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_ag> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_papà_e_mamma_ndf> ns2:R5i_is_component_of <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_ndf> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_pdo> ns2:R4i_is_embodied_in <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_pdo_1983> ;
+    ns1:hasCompositionDateFrom "1947"^^xsd:string ;
+    ns1:hasCompositionDateTo "ante 24/04/1948"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_per_filippo_de_pisis> ns1:hasCompositionDateFrom "?"^^xsd:string ;
+    ns1:hasCompositionDateTo "ante 03/1952"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_piani_di_sole> ns1:hasCompositionDateFrom "primavera 1919"^^xsd:string ;
+    ns1:hasCompositionDateTo "primavera 1919"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_poi_che_le_nuvole> ns1:hasCompositionDateFrom "1919"^^xsd:string ;
+    ns1:hasCompositionDateTo "1921"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_poi_che_sfuggendo> ns1:hasCompositionDateFrom "[1910 o 1912]"^^xsd:string ;
+    ns1:hasCompositionDateTo "[1910 o 1912]"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_prima_divisione_nella_notte_ag> ns2:R5i_is_component_of <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_ag> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_prima_divisione_nella_notte_ndf> ns2:R5i_is_component_of <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_ndf> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_ri> ns1:hasCompositionDateFrom "post 24/07/1924"^^xsd:string ;
+    ns1:hasCompositionDateTo "ante 08/1924"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_saggezza_e_follia_ndf> ns2:R5i_is_component_of <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_ndf> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_san_giorgio_ag> ns2:R5i_is_component_of <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_ag> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_sbarchi_in_inghilterra> ns1:hasCompositionDateFrom "1940-06-01 00:00:00"^^xsd:string ;
+    ns1:hasCompositionDateTo "ante 15/07/1940"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_silente_locomotore> ns1:hasCompositionDateFrom "[27-31 dicembre] 1921"^^xsd:string ;
+    ns1:hasCompositionDateTo "[27-31 dicembre] 1921"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_so_che_vè_un_lago> ns1:hasCompositionDateFrom "1919-04-09 00:00:00"^^xsd:string ;
+    ns1:hasCompositionDateTo "1919-04-09 00:00:00"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_socer_generque_ag> ns2:R5i_is_component_of <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_ag> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_socer_generque_ndf> ns2:R5i_is_component_of <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_ndf> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_sul_san_michele> ns1:hasCompositionDateFrom "1917-07-04 00:00:00"^^xsd:string ;
+    ns1:hasCompositionDateTo "1917-07-04 00:00:00"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_tevere_periodico> ns1:hasTitle "Il Tevere"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_un_fulmine_sul_220> ns2:R4i_is_embodied_in <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_un_fulmine_sul_220_2000> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_una_visita_medica> ns2:R5i_is_component_of <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_ag> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_viaggiatori_meravigliosi> ns1:hasCompositionDateFrom "[1921-1922]"^^xsd:string ;
+    ns1:hasCompositionDateTo "[1921-1922]"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_alfabeto> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_roma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_almanacco_bompiani> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_milano> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_approdo_letterario> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_torino> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_arena> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_verona> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_ariel> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_roma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_arte_sacra> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_roma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_belfagor> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_firenze> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_beltempo> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_roma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_botteghe_oscure> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_roma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_ca_balà> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_compiobbi> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_campo_di_marte> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_firenze> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_cinema> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_roma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_corrente_di_vita_giovanile> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_milano> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_corriere_della_sera> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_milano> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_corriere_dinformazione> a ns1:Periodical ;
+    rdfs:label "Corriere d'informazione"^^xsd:string ;
+    ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_milano> ;
+    ns1:hasIdentifier "periodical_corriere_dinformazione"^^xsd:string ;
+    ns1:hasPeriodicalIssue <https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_corriere_dinformazione_14_12_1957> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_corriere_maestre> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_milano> ;
+    ns1:hasPublisher <https://github.com/mod-bib/biblio-gad/ontology/publishinghouse/publishinghouse_vallardi> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_epoca> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_milano> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_erba_darno> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_fucecchio> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_fiera_letteraria> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_roma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_gazzetta_del_popolo> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_torino> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_giornale_ditalia> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_torino> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_giornale_nuovo> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_milano> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_il_caffè> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_roma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_il_cavallo_di_troia> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_roma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_il_giorno> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_milano> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_il_giorno_supplemento> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_milano> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_il_mattino_di_roma> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_roma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_il_menabò> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_torino> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_il_meridiano_di_roma> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_roma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_il_messaggero> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_milano> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_il_mondo> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_firenze> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_il_ponte> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_firenze> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_il_popolo> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_roma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_il_risorgimento_liberale> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_roma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_il_tevere> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_roma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_illustrazione_italiana> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_milano> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_inventario> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_firenze> ;
+    ns1:hasPublisher <https://github.com/mod-bib/biblio-gad/ontology/publishinghouse/publishinghouse_parenti> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_italia_letteraria> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_roma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_la_lettura> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_milano> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_la_nazione> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_firenze> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_la_patria> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_firenze> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_la_perseveranza> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_milano> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_la_provincia> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_como> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_la_rassegna_ditalia> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_milano> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_la_repubblica_cultura> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_roma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_la_ruota> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_roma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_la_sicilia_del_popolo> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_palermo> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_la_stampa_sera> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_torino> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_la_voce_del_popolo> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_taranto> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_lambrosiano> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_milano> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_le_vie_ditalia> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_milano> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_lespresso> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_roma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_letteratura> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_firenze> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_letteratura_arte_contemporanea> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_roma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_lo_smeraldo> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_milano> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_mak> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_roma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_movimento_comunità> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_ivrea> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_nuova_antologia> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_roma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_nuovi_argomenti> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_roma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_officina> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_roma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_osservatore_politico_letterario> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_citta_del_vaticano> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_paese_sera> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_roma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_palatina> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_parma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_panorama> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_milano> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_patria_degli_italiani> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_buenos_aires> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_pesci_rossi> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_milano> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_poesia> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_roma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_popolo_ditalia> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_milano> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_primato> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_roma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_quaderni_dellingegnere> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_milano> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_quaderni_dellingegnere_ns> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_milano> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_quaderni_di_teatro> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_firenze> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_quadrivio> a ns1:Periodical ;
+    rdfs:label "Quadrivio"^^xsd:string ;
+    ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_roma> ;
+    ns1:hasIdentifier "periodical_quadrivio"^^xsd:string ;
+    ns1:hasPeriodicalIssue <https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_quadrivio_A5_N12> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_radiocorriere> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_roma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_rivista_di_cultura_marinara> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_roma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_settimo_giorno> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_milano> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_solaria> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_firenze> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_strumenti_critici> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_torino> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_teatro_doggi> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_firenze> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_tesoretto> ns3:P30088_has_place_of_publication <https://github.com/mod-bib/biblio-gad/ontology/place/place_milano> ;
+    ns1:hasPublisher <https://github.com/mod-bib/biblio-gad/ontology/publishinghouse/publishinghouse_primi_piani> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_nuovi_argomenti_50> ns1:hasIssueDetails "N.S., n. 50 (aprile-giugno 1976)"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_nuovi_argomenti_N2> ns1:hasIssueDetails "N.S., n. 2 (aprile-giugno 1966)"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/person/person_bertone> a ns4:Person ;
+    ns1:hasIdentifier "person_bertone"^^xsd:string ;
+    ns1:hasName "Manuela Bertone"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/person/person_carluccio> a ns4:Person ;
+    ns1:hasIdentifier "person_carluccio"^^xsd:string ;
+    ns1:hasName "Luigi Carluccio"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/person/person_dellarco> a ns4:Person ;
+    ns1:hasIdentifier "person_dell'arco"^^xsd:string ;
+    ns1:hasName "Mario Dell'Arco"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/person/person_piccioni> a ns4:Person ;
+    ns1:hasIdentifier "person_piccioni"^^xsd:string ;
+    ns1:hasName "Leone Piccioni"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/person/person_ramat> a ns4:Person ;
+    ns1:hasIdentifier "person_ramat"^^xsd:string ;
+    ns1:hasName "S. Ramat"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/person/person_roscioni> a ns4:Person ;
+    ns1:hasIdentifier "person_roscioni"^^xsd:string ;
+    ns1:hasName "Gian Carlo Roscioni"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/person/person_saviane> a ns4:Person ;
+    ns1:hasIdentifier "person_saviane"^^xsd:string ;
+    ns1:hasName "Giorgio Saviane"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_abbozzi_per_tesi_2006> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_acqua_nascosta_1993> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_alla_montagna_1993> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_appunti_autobiografici_2004> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_appunti_leopardiani_2013> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_appunti_leopardiani_2014> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_cdd_2004> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_chiara_serenità_della_terra_1993> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_con_linati_2010> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_da_buenos_aires_1964> ns1:isPartOfSection "II"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_e_nel_viso_1993> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola_delle_pasque_1990_1> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola_delle_pasque_1990_2> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_gadda_o_il_decoro_1984> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_grumi_di_pensiero_silvano_2001> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_guarda_il_soldato_1993> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_gutierrez_1990> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_quaderno_di_buenos_aires_2011> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_secondo_libro_della_poetica_2003> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_invito_a_pranzo_2012> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_io_gadda_ingegnere_della_parola_1992> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_casa_solitaria_2010> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_sala_di_basalte_1993> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_lavori_maremma_2013> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_le_genti_2003> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_le_marie_luise_2003> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_materiali_cdd_1987_2> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_materiali_mostra_leonardesca_2014> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_non_da_le_rive_1993> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_né_con_giove_né_con_benito_1988> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_paragrafo_della_verginità_1997> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_per_filippo_de_pisis_1988> ns1:hasNote "Scritto per la mostra di F. De Pisis, Firenze, Palazzo Strozzi, marzo 1952 (il catalogo non è mai stato stampato e il testo è rimasto inedito fino al 1988)"^^xsd:string ;
+    ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_per_filippo_de_pisis_1993> ns1:hasNote "Scritto per la mostra di F. De Pisis, Firenze, Palazzo Strozzi, marzo 1952 (il catalogo non è mai stato stampato e il testo è rimasto inedito fino al 1988)"^^xsd:string ;
+    ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_per_filippo_de_pisis_2019> ns1:hasNote "Scritto per la mostra di F. De Pisis, Firenze, Palazzo Strozzi, marzo 1952 (il catalogo non è mai stato stampato e il testo è rimasto inedito fino al 1988)"^^xsd:string ;
+    ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_per_il_pittore_dario_neri_2010> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_poi_che_le_nuvole_1993> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_ragazza_di_abissola_2007> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_sbarchi_in_inghilterra_2011> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_silente_locomotore_1993> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_so_che_vè_un_lago_1993> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_sul_san_michele_1993> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_telegaddavisione_1987> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_temi_di_lavoro_2007> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_teoria_della_conoscenza_2006> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_vb_2001> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_vengon_di_lecco_1993> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_viaggi_del_gaddus_2012> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_viaggiatori_meravigliosi_1993> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_poesie_1993> ns2:R4_embodies <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_un_angelo_mi_porto_autografo> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_vb_2007> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_diario_di_guerra_1992> a ns2:F2_Expression ;
+    ns2:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_ggp> ;
+    ns1:hasIdentifier "expression_diario_di_guerra_1992"^^xsd:string ;
+    ns1:hasTitle "Diario di guerra per l'anno 1917. 5 ottobre – 31 dicembre 1917"^^xsd:string ;
+    ns1:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_diario_di_guerra_1992> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_diario_di_prigionia_a_1992> a ns2:F2_Expression ;
+    ns2:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_ggp> ;
+    ns1:hasIdentifier "expression_diario_di_prigionia_a_1992"^^xsd:string ;
+    ns1:hasTitle "Diario di prigionia. 1 gennaio – 30 aprile 1918"^^xsd:string ;
+    ns1:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_diario_di_prigionia_a_1992> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_diario_di_prigionia_b_1992> a ns2:F2_Expression ;
+    ns2:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_ggp> ;
+    ns1:hasIdentifier "expression_diario_di_prigionia_b_1992"^^xsd:string ;
+    ns1:hasTitle "Diario di prigionia. 2 maggio 1918 – 4 novembre 1918"^^xsd:string ;
+    ns1:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_diario_di_prigionia_b_1992> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_falso_prete_nella_fontana> a ns2:F2_Expression ;
+    ns2:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_falso_prete_nella_fontana> ;
+    ns1:hasIdentifier "expression_falso_prete_nella_fontana"^^xsd:string ;
+    ns1:hasNote "Testo della prima pubblicazione, su «Almanacco letterario Bompiani»"^^xsd:string ;
+    ns1:hasTitle "Falso prete nella fontana"^^xsd:string ;
+    ns1:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_falso_prete_nella_fontana_1958> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_favola4_plf> a ns2:F2_Expression ;
+    ns2:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_favola4> ;
+    ns2:R5i_is_component_of <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_plf> ;
+    ns1:hasIdentifier "expression_favola4_plf"^^xsd:string ;
+    ns1:hasNote "Testo della prima edizione (Neri Pozza 1952)"^^xsd:string ;
+    ns1:hasPosition "4"^^xsd:string ;
+    ns1:hasTitle "4 [Un botanista apprese]"^^xsd:string ;
+    ns1:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola4_1952>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola4_1990>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola4_1992> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_favola_delle_pasque_2> ns2:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_favola_delle_pasque_e_del_toro_e_di_chiacchiere_inutili> ;
+    ns1:hasNote "Seconda redazione"^^xsd:string ;
+    ns1:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola_delle_pasque_1993> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_gadda_come_va_la_vita_autografo> a ns2:F2_Expression ;
+    ns2:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_gadda_come_va_la_vita> ;
+    ns1:hasCompositionDateFrom "?"^^xsd:string ;
+    ns1:hasCompositionDateTo "?"^^xsd:string ;
+    ns1:hasIdentifier "expression_gadda_come_va_la_vita_autografo"^^xsd:string ;
+    ns1:hasNote "Testo dell'edizione curata da G. Zampa, ricostruito sull'autografo"^^xsd:string ;
+    ns1:hasTitle "Come va la vita?"^^xsd:string ;
+    ns1:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_gadda_come_va_la_vita_1982> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_il_tevere_parlato> a ns2:F2_Expression ;
+    ns2:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_il_tevere> ;
+    ns1:hasCompositionDateFrom "post 24/07/1955"^^xsd:string ;
+    ns1:hasCompositionDateTo "ante 1956"^^xsd:string ;
+    ns1:hasIdentifier "expression_il_tevere_parlato"^^xsd:string ;
+    ns1:hasTitle "Parlato del documentario \"Il Tevere\""^^xsd:string ;
+    ns1:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_tevere_1993> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_il_tevere_sceneggiatura> a ns2:F2_Expression ;
+    ns2:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_il_tevere> ;
+    ns1:hasCompositionDateFrom "post 24/07/1955"^^xsd:string ;
+    ns1:hasCompositionDateTo "ante 1956"^^xsd:string ;
+    ns1:hasIdentifier "expression_il_tevere_sceneggiatura"^^xsd:string ;
+    ns1:hasTitle "Elenco delle riprese per cortometraggio televisivo"^^xsd:string ;
+    ns1:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_tevere_1993> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_io_gadda_ingegnere_della_parola> ns2:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_matematica_e_prosa> ;
+    ns1:hasCompositionDateFrom "1954"^^xsd:string ;
+    ns1:hasCompositionDateTo "1954"^^xsd:string ;
+    ns1:hasNote "Testo ricostruito sul manoscritto autografo. Anticipazione del testo pubblicato in AS 1993 con il titolo \"Matematica e prosa\""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_je_meurs_vm> a ns2:F2_Expression ;
+    ns2:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_je_meurs_de_seuf_au_près_de_la_fontaine> ;
+    ns2:R5i_is_component_of <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_vm> ;
+    ns1:hasIdentifier "expression_je_meurs_vm"^^xsd:string ;
+    ns1:hasNote "Testo dell'edizione I viaggi la morte (Garzanti 1958)"^^xsd:string ;
+    ns1:hasPosition "11"^^xsd:string ;
+    ns1:hasTitle "Je meurs de seuf au près de la fontaine"^^xsd:string ;
+    ns1:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_je_meurs_1958>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_je_meurs_1991>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_je_meurs_2023> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_la_casa> ns2:R4i_is_embodied_in <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_ns_1971>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_ns_1989> ;
+    ns1:hasCompositionDateFrom "inizio 1935"^^xsd:string ;
+    ns1:hasCompositionDateTo "inizio 1936"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_larmata_se_ne_va_ndf> a ns2:F2_Expression ;
+    ns2:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_larmata_se_ne_va> ;
+    ns2:R5i_is_component_of <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_ndf> ;
+    ns1:hasIdentifier "expression_l'armata_se_ne_va_ndf"^^xsd:string ;
+    ns1:hasPosition "3"^^xsd:string ;
+    ns1:hasTitle "L'armata se ne va"^^xsd:string ;
+    ns1:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_larmata_se_ne_va_1953> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_luigi_xiii_approdo> a ns2:F2_Expression ;
+    ns2:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_luigi_xiii> ;
+    ns1:hasIdentifier "expression_luigi_xiii_approdo"^^xsd:string ;
+    ns1:hasNote "Testo della pubblicazione su «L'Approdo»"^^xsd:string ;
+    ns1:hasTitle "Luigi XIII"^^xsd:string ;
+    ns1:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_luigi_xiii_2_1952> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_luigi_xiii_ldf> a ns2:F2_Expression ;
+    ns2:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_luigi_xiii> ;
+    ns2:R5i_is_component_of <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_ldf> ;
+    ns1:hasIdentifier "expression_luigi_xiii_ldf"^^xsd:string ;
+    ns1:hasNote "Testo della prima edizione de I Luigi di Francia (Garzanti 1964)"^^xsd:string ;
+    ns1:hasTitle "Luigi XIII"^^xsd:string ;
+    ns1:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_luigi_xiii_1964>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_luigi_xiii_1988>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_luigi_xiii_1992>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_luigi_xiii_2021> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_memoriale_1992> a ns2:F2_Expression ;
+    ns2:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_ggp> ;
+    ns1:hasIdentifier "expression_memoriale_1992"^^xsd:string ;
+    ns1:hasTitle "La battaglia dell’Isonzo – Memoriale"^^xsd:string ;
+    ns1:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_memoriale_1992> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_niccolò_ugo_1958> a ns2:F2_Expression ;
+    ns2:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_niccolò_ugo_e_laurea_beltade> ;
+    ns1:hasIdentifier "expression_niccolò_ugo_1958"^^xsd:string ;
+    ns1:hasNote "Testo della prima pubblicazione, su «Radiocorriere»"^^xsd:string ;
+    ns1:hasTitle "Niccolò Ugo e l'\"aurea\" beltade"^^xsd:string ;
+    ns1:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_niccolò_ugo_1958> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_notte_di_luna_incompiuti> ns2:R4i_is_embodied_in <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_ns_1971>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_ns_1989> ;
+    ns1:hasCompositionDateFrom "1930"^^xsd:string ;
+    ns1:hasCompositionDateTo "1931"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_un_angelo_mi_porto_mds> a ns2:F2_Expression ;
+    ns2:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_un_angelo_mi_portò_in_un_deserto> ;
+    ns2:R4i_is_embodied_in <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_mds_1988>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_mds_1993>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_mds_2016> ;
+    ns1:hasCompositionDateFrom "1944"^^xsd:string ;
+    ns1:hasCompositionDateTo "1944"^^xsd:string ;
+    ns1:hasIdentifier "expression_un_angelo_mi_porto_mds"^^xsd:string ;
+    ns1:hasTitle "[Un angelo mi portò in un deserto]"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_un_romanzo_giallo_nella_geologia_mdi> a ns2:F2_Expression ;
+    ns2:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_un_romanzo_giallo_nella_geologia> ;
+    ns2:R5i_is_component_of <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_mdi> ;
+    ns1:hasIdentifier "expression_un_romanzo_giallo_nella_geologia_mdi"^^xsd:string ;
+    ns1:hasNote "Testo della princeps (Parenti 1939)"^^xsd:string ;
+    ns1:hasPosition "20"^^xsd:string ;
+    ns1:hasTitle "Un romanzo giallo nella geologia"^^xsd:string ;
+    ns1:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_romanzo_giallo_nella_geologia_1939>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_romanzo_giallo_nella_geologia_1991> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_un_romanzo_giallo_nella_geologia_mdi-a> a ns2:F2_Expression ;
+    ns2:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_un_romanzo_giallo_nella_geologia> ;
+    ns2:R5i_is_component_of <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_mdi-a> ;
+    ns1:hasIdentifier "expression_un_romanzo_giallo_nella_geologia_mdi-a"^^xsd:string ;
+    ns1:hasNote "Testo di Le meraviglie d'Italia-Gli anni"^^xsd:string ;
+    ns1:hasPosition "9"^^xsd:string ;
+    ns1:hasTitle "Un romanzo giallo nella geologia"^^xsd:string ;
+    ns1:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_romanzo_giallo_nella_geologia_1964> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_un_romanzo_giallo_nella_geologia_periodico> a ns2:F2_Expression ;
+    ns2:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_un_romanzo_giallo_nella_geologia> ;
+    ns1:hasIdentifier "expression_un_romanzo_giallo_nella_geologia_periodico"^^xsd:string ;
+    ns1:hasNote "Testo dell'edizione pubblicata su «Gazzetta del Popolo»"^^xsd:string ;
+    ns1:hasTitle "Un romanzo giallo nella geologia"^^xsd:string ;
+    ns1:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_romanzo_giallo_nella_geologia_1934> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_vita_notata_1992> a ns2:F2_Expression ;
+    ns2:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_ggp> ;
+    ns1:hasIdentifier "expression_vita_notata_1992"^^xsd:string ;
+    ns1:hasTitle "Vita notata. Storia. 18 dicembre 1918 – 31 dicembre 1919"^^xsd:string ;
+    ns1:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_vita_notata_1992> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_vocabolarietto_dellitaliano_1958> a ns2:F2_Expression ;
+    ns2:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_furberia> ;
+    ns1:hasIdentifier "expression_vocabolarietto_dell'italiano_1958"^^xsd:string ;
+    ns1:hasNote "Testo della prima pubblicazione, su «La Fiera letteraria»"^^xsd:string ;
+    ns1:hasTitle "Vocabolarietto dell'Italiano: Furberia"^^xsd:string ;
+    ns1:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_furberia_1958>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_vocabolarietto_dellitaliano_1958>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_vocabolarietto_dellitaliano_1991> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/place/place_buenos_aires> a ns4:Place ;
+    rdfs:label "Buenos Aires"^^xsd:string ;
+    ns1:hasIdentifier "place_buenos_aires"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/place/place_citta_del_vaticano> a ns4:Place ;
+    rdfs:label "Città del Vaticano"^^xsd:string ;
+    ns1:hasIdentifier "place_citta_del_vaticano"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/place/place_como> a ns4:Place ;
+    rdfs:label "Como"^^xsd:string ;
+    ns1:hasIdentifier "place_como"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/place/place_compiobbi> a ns4:Place ;
+    rdfs:label "Compiobbi"^^xsd:string ;
+    ns1:hasIdentifier "place_compiobbi"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/place/place_fucecchio> a ns4:Place ;
+    rdfs:label "Fucecchio"^^xsd:string ;
+    ns1:hasIdentifier "place_fucecchio"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/place/place_ivrea> a ns4:Place ;
+    rdfs:label "Ivrea"^^xsd:string ;
+    ns1:hasIdentifier "place_ivrea"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/place/place_taranto> a ns4:Place ;
+    rdfs:label "Taranto"^^xsd:string ;
+    ns1:hasIdentifier "place_taranto"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/place/place_verona> a ns4:Place ;
+    rdfs:label "Verona"^^xsd:string ;
+    ns1:hasIdentifier "place_verona"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_autoritratto_cavalli_e_muli_facciata_e_retro_2004> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_bugiardone_2016> ns1:carries <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_il_bugiardone> ;
+    ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1956_d> ns1:carries <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_il_libro_delle_furie> ;
+    ns1:hasWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_il_libro_delle_furie> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_2016> a ns1:PublicationComponent ;
+    ns1:carries <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_il_libro_delle_furie> ;
+    ns1:hasIdentifier "publicationcomponent_il_libro_delle_furie_2016"^^xsd:string ;
+    ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_capitolo> ;
+    ns1:hasTitle "Il libro delle furie"^^xsd:string ;
+    ns1:hasWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_il_libro_delle_furie> ;
+    ns1:isIncludedIn <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_ep_2016> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_angelo_mi_portò_1993> ns1:carries <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_un_angelo_mi_portò_autografo> ;
+    ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publishinghouse/publishinghouse_primi_piani> a ns1:PublishingHouse ;
+    rdfs:label "Primi Piani"^^xsd:string ;
+    ns1:hasIdentifier "publishinghouse_primi_piani"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publishinghouse/publishinghouse_vallardi> a ns1:PublishingHouse ;
+    rdfs:label "Editore Antonio Vallardi"^^xsd:string ;
+    ns1:hasIdentifier "publishinghouse_vallardi"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_il_tevere_1991> ns3:P30135_has_work_manifested <https://github.com/mod-bib/biblio-gad/ontology/work/work_tevere> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_ep> ns2:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_il_bugiardone> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_falso_prete_nella_fontana> ns2:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_falso_prete_nella_fontana> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_favola4> ns2:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_favola4_plf> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_favola_delle_pasque_e_del_toro_e_di_chiacchiere_inutili> ns2:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_favola_delle_pasque_2> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_furberia> ns2:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_vocabolarietto_dellitaliano_1958> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_gadda_come_va_la_vita> ns2:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_gadda_come_va_la_vita_autografo> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_je_meurs_de_seuf_au_près_de_la_fontaine> ns2:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_je_meurs_vm> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_larmata_se_ne_va> ns2:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_larmata_se_ne_va_ndf> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_matematica_e_prosa> ns2:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_io_gadda_ingegnere_della_parola> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_niccolò_ugo_e_laurea_beltade> ns2:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_niccolò_ugo_1958> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_tevere> a ns2:F1_Work ;
+    ns5:P10072_has_manifestation_of_work <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_il_tevere_1991> ;
+    ns4:genre <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_parlato_per_documentario_televisivo> ;
+    ns1:hasIdentifier "work_tevere"^^xsd:string ;
+    ns1:hasTitle "Il Tevere"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_dejanira_classis_novella_seconda> ns2:R4i_is_embodied_in <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_ns_1971>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_ns_1989> ;
+    ns1:hasCompositionDateFrom "1928-03-28 00:00:00"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_fulmine_primo_getto> a ns2:F2_Expression ;
+    ns2:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_fulmine> ;
+    ns2:R4i_is_embodied_in <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_un_fulmine_sul_220_2000> ;
+    ns1:hasCompositionDateFrom "post 12/1931"^^xsd:string ;
+    ns1:hasCompositionDateTo "ante 06/1932"^^xsd:string ;
+    ns1:hasIdentifier "expression_fulmine_primo_getto"^^xsd:string ;
+    ns1:hasNote "Prima stesura del romanzo inedito Un fulmine sul 220"^^xsd:string ;
+    ns1:hasTitle "Un fulmine sul 220"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_fulmine_secondo_getto> a ns2:F2_Expression ;
+    ns2:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_fulmine> ;
+    ns2:R4i_is_embodied_in <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_un_fulmine_sul_220_2000> ;
+    ns1:hasCompositionDateFrom "1933"^^xsd:string ;
+    ns1:hasCompositionDateTo "1935"^^xsd:string ;
+    ns1:hasIdentifier "expression_fulmine_secondo_getto"^^xsd:string ;
+    ns1:hasNote "Seconda stesura del romanzo inedito Un fulmine sul 220"^^xsd:string ;
+    ns1:hasTitle "Un fulmine sul 220"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_fulmine_vita_difficile> a ns2:F2_Expression ;
+    ns2:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_fulmine> ;
+    ns2:R4i_is_embodied_in <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_un_fulmine_sul_220_2000> ;
+    ns1:hasCompositionDateFrom "1936"^^xsd:string ;
+    ns1:hasCompositionDateTo "1936"^^xsd:string ;
+    ns1:hasIdentifier "expression_fulmine_vita_difficile"^^xsd:string ;
+    ns1:hasNote "Nuova narrazione del primo capitolo"^^xsd:string ;
+    ns1:hasTitle "Vita difficile nei prati di San Colombano"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_il_bugiardone> a ns2:F2_Expression ;
+    ns2:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_ep> ;
+    ns2:R4i_is_embodied_in <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_ep_2016> ;
+    ns1:hasCompositionDateFrom "1946-04-01 00:00:00"^^xsd:string ;
+    ns1:hasCompositionDateTo "1946-06-01 00:00:00"^^xsd:string ;
+    ns1:hasIdentifier "expression_il_bugiardone"^^xsd:string ;
+    ns1:hasNote "Riscrittura del capitolo I di Eros e Priapo per la pubblicazione su «Prosa» (rifiutato)"^^xsd:string ;
+    ns1:hasTitle "Il bugiardone"^^xsd:string ;
+    ns1:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_bugiardone_2016> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_moglie_cavicchio> a ns2:F2_Expression ;
+    ns2:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_fulmine> ;
+    ns2:R4i_is_embodied_in <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_un_fulmine_sul_220_2000> ;
+    ns1:hasIdentifier "expression_moglie_cavicchio"^^xsd:string ;
+    ns1:hasNote "Prima stesura del capitolo I (secondo getto)"^^xsd:string ;
+    ns1:hasTitle "La moglie del Cavicchio"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_retica> a ns2:F2_Expression ;
+    ns2:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_retica> ;
+    ns1:hasCompositionDateFrom "1918"^^xsd:string ;
+    ns1:hasCompositionDateTo "1918"^^xsd:string ;
+    ns1:hasIdentifier "expression_retica"^^xsd:string ;
+    ns1:hasTitle "Retica"^^xsd:string ;
+    ns1:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_retica_2003> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_un_angelo_mi_porto_autografo> a ns2:F2_Expression ;
+    ns2:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_un_angelo_mi_portò_in_un_deserto> ;
+    ns1:hasCompositionDateFrom "1944"^^xsd:string ;
+    ns1:hasCompositionDateTo "1944"^^xsd:string ;
+    ns1:hasIdentifier "expression_un_angelo_mi_porto_autografo"^^xsd:string ;
+    ns1:hasNote "Testo ricostruito sul manoscritto autografo"^^xsd:string ;
+    ns1:hasTitle "Un angelo mi portò in un deserto"^^xsd:string ;
+    ns1:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_angelo_mi_portò_1993> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1955_a> ns1:carries <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_il_libro_delle_furie> ;
+    ns1:hasWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_il_libro_delle_furie> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1955_b> ns1:carries <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_il_libro_delle_furie> ;
+    ns1:hasWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_il_libro_delle_furie> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1955_c> ns1:carries <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_il_libro_delle_furie> ;
+    ns1:hasWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_il_libro_delle_furie> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_tevere_1993> ns1:carries <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_il_tevere_parlato>,
+        <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_il_tevere_sceneggiatura> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_retica_2003> a ns1:PublicationComponent ;
+    ns4:contributor <https://github.com/mod-bib/biblio-gad/ontology/person/person_italia> ;
+    ns4:pagination "295-311"^^xsd:string ;
+    ns1:carries <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_retica> ;
+    ns1:hasIdentifier "publicationcomponent_retica_2003"^^xsd:string ;
+    ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> ;
+    ns1:hasTitle "Le carte di Retica"^^xsd:string ;
+    ns1:hasWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_retica> ;
+    ns1:isIncludedIn <https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_quaderni_dellingegnere_2> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_ep_2016> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_mds_1988> ns2:R4_embodies <https://github.com/mod-bib/biblio-gad/ontology/work/work_mds> ;
+    ns1:hasNote "Titolo redazionale"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_mds_1993> ns2:R4_embodies <https://github.com/mod-bib/biblio-gad/ontology/work/work_mds> ;
+    ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_mds_2016> ns2:R4_embodies <https://github.com/mod-bib/biblio-gad/ontology/work/work_mds> ;
+    ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_ns_1971> ns2:R4_embodies <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_dejanira_classis_novella_seconda> ;
+    ns3:P30135_has_work_manifested <https://github.com/mod-bib/biblio-gad/ontology/work/work_dejanira_classis_novella_seconda>,
+        <https://github.com/mod-bib/biblio-gad/ontology/work/work_la_casa>,
+        <https://github.com/mod-bib/biblio-gad/ontology/work/work_notte_di_luna_2> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_ns_1989> a ns1:VolumePublication ;
+    ns2:R4_embodies <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_dejanira_classis_novella_seconda>,
+        <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_la_casa>,
+        <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_notte_di_luna_incompiuti> ;
+    ns3:P30011_has_date_of_publication "1989"^^xsd:gYear ;
+    ns3:P30135_has_work_manifested <https://github.com/mod-bib/biblio-gad/ontology/work/work_dejanira_classis_novella_seconda>,
+        <https://github.com/mod-bib/biblio-gad/ontology/work/work_la_casa>,
+        <https://github.com/mod-bib/biblio-gad/ontology/work/work_notte_di_luna_2> ;
+    ns1:hasIdentifier "volumepublication_ns_1989"^^xsd:string ;
+    ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_opera_in_volume> ;
+    ns1:hasTitle "Novella seconda"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_luigi_xiii> ns2:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_luigi_xiii_approdo>,
+        <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_luigi_xiii_ldf> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_retica> a ns2:F1_Work ;
+    ns2:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_retica> ;
+    ns4:genre <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_romanzo> ;
+    ns1:hasIdentifier "work_retica"^^xsd:string ;
+    ns1:hasPublicationComponent <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_retica_2003> ;
+    ns1:hasTitle "Retica"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_un_angelo_mi_portò_in_un_deserto> ns2:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_un_angelo_mi_porto_autografo>,
+        <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_un_angelo_mi_porto_mds> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_un_romanzo_giallo_nella_geologia> ns2:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_un_romanzo_giallo_nella_geologia_mdi>,
+        <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_un_romanzo_giallo_nella_geologia_mdi-a>,
+        <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_un_romanzo_giallo_nella_geologia_periodico> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_fulmine> ns2:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_fulmine_primo_getto>,
+        <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_fulmine_secondo_getto>,
+        <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_fulmine_vita_difficile>,
+        <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_moglie_cavicchio> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_un_fulmine_sul_220_2000> ns2:R4_embodies <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_fulmine_primo_getto>,
+        <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_fulmine_secondo_getto>,
+        <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_fulmine_vita_difficile>,
+        <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_moglie_cavicchio> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_ggp> ns2:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_diario_di_guerra_1992>,
+        <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_diario_di_prigionia_a_1992>,
+        <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_diario_di_prigionia_b_1992>,
+        <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_memoriale_1992>,
+        <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_vita_notata_1992> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_il_libro_delle_furie> a ns2:F2_Expression ;
+    ns2:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_il_libro_delle_furie> ;
+    ns1:hasIdentifier "expression_il_libro_delle_furie"^^xsd:string ;
+    ns1:hasNote "Riscrittura del capitolo III di Eros e Priapo. Pubblicato per la prima volta su «Officina»"^^xsd:string ;
+    ns1:hasTitle "Il libro delle furie"^^xsd:string ;
+    ns1:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1955_a>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1955_b>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1955_c>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1955_d> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_il_libro_delle_furie> ns2:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_il_libro_delle_furie> ;
+    ns1:hasPublicationComponent <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1955_a>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1955_b>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1955_c>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1956_d>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_2016> .
+

@@ -1,0 +1,1875 @@
+@prefix ns1: <https://github.com/mod-bib/biblio-gad/ontology/> .
+@prefix ns2: <http://rdaregistry.info/Elements/w/> .
+@prefix ns3: <http://rdaregistry.info/Elements/u/> .
+@prefix ns4: <http://iflastandards.info/ns/lrm/lrmoo/> .
+@prefix ns5: <http://schema.org/> .
+@prefix ns6: <http://rdaregistry.info/Elements/m/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_adriana_pincherle> ns1:hasNote "Testo della prima pubblicazione (Altri scritti)"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_cugino_barbiere_princeps> ns4:R5i_is_component_of <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_ag_princeps> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_dejanira_classis_novella_seconda> ns1:hasCompositionDateFrom "1928-10-22 00:00:00"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_il_libro_delle_furie_prima_parte> a ns4:F2_Expression ;
+    ns1:hasIdentifier "expression_il_libro_delle_furie_prima_parte"^^xsd:string ;
+    ns1:hasNote "Testo della prima pubblicazione, su «Officina»"^^xsd:string ;
+    ns1:hasTitle "Il libro delle furie (I)"^^xsd:string ;
+    ns1:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1955_a> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_il_libro_delle_furie_quarta_parte> a ns4:F2_Expression ;
+    ns1:hasIdentifier "expression_il_libro_delle_furie_quarta_parte"^^xsd:string ;
+    ns1:hasNote "Testo della prima pubblicazione, su «Officina»"^^xsd:string ;
+    ns1:hasTitle "Il libro delle furie (IV)"^^xsd:string ;
+    ns1:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1956_d> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_il_libro_delle_furie_seconda_parte> a ns4:F2_Expression ;
+    ns1:hasIdentifier "expression_il_libro_delle_furie_seconda_parte"^^xsd:string ;
+    ns1:hasNote "Testo della prima pubblicazione, su «Officina»"^^xsd:string ;
+    ns1:hasTitle "Il libro delle furie (II)"^^xsd:string ;
+    ns1:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1955_b> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_il_libro_delle_furie_terza_parte> a ns4:F2_Expression ;
+    ns1:hasIdentifier "expression_il_libro_delle_furie_terza_parte"^^xsd:string ;
+    ns1:hasNote "Testo della prima pubblicazione, su «Officina»"^^xsd:string ;
+    ns1:hasTitle "Il libro delle furie (III)"^^xsd:string ;
+    ns1:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1955_c> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_la_casa_dei_ricchi> ns4:R4i_is_embodied_in <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_casa_dei_ricchi_2020> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_le_novissime_armi_ag> ns4:R5i_is_component_of <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_ag_princeps> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_lettera_a_bompiani> ns4:R4i_is_embodied_in <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_mm_1974> ;
+    ns1:hasNote "Testo della prima edizione, a cura di G.C. Roscioni"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_mm_prima_edizione> ns4:R4i_is_embodied_in <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_mm_1993> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_notte_di_luna_incompiuti> ns1:hasNote "Testo della prima pubblicazione (in Novella seconda, Garzanti 1971)"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_pdo> ns4:R4i_is_embodied_in <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_pdo_1983> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_per_filippo_de_pisis> ns1:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_per_filippo_de_pisis_1991> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_san_giorgio_ag> ns4:R5i_is_component_of <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_ag_princeps> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_tevere_periodico> ns4:R4i_is_embodied_in <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_il_tevere_1991> ;
+    ns1:hasTitle "Tele-Gadda-Visione - \"Il Tevere\" che non fu mai televisto da C.E.G."^^xsd:string ;
+    ns1:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_tevere_1993> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_un_fulmine_sul_220> ns4:R4i_is_embodied_in <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_fulmine_sul_220_2000> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_alfabeto> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_almanacco_bompiani> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_approdo_letterario> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_arena> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_ariel> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_arte_sacra> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_belfagor> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_beltempo> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_botteghe_oscure> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_ca_balà> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_campo_di_marte> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_carte_segrete> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_cinema> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_civiltà_delle_macchine> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_corrente_di_vita_giovanile> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_corriere_della_sera> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_corriere_maestre> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_critica_darte> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_epoca> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_erba_darno> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_fiera_letteraria> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_gazzetta_del_popolo> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_giornale_ditalia_della_domenica> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_giornale_nuovo> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_giovedì> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_il_caffè> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_il_cavallo_di_troia> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_il_gatto_selvatico> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_il_giornale> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_il_giorno> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_il_giorno_supplemento> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_il_mattino_di_roma> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_il_menabò> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_il_meridiano_di_roma> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_il_messaggero> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_il_mondo> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_il_ponte> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_il_popolo> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_il_risorgimento_liberale> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_il_tempo> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_il_tevere> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_illustrazione_italiana> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_inventario> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_italia_letteraria> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_la_lettura> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_la_nazione> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_la_patria> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_la_perseveranza> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_la_provincia> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_la_rassegna_ditalia> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_la_repubblica_cultura> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_la_ruota> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_la_sicilia_del_popolo> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_la_stampa_sera> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_la_voce_del_popolo> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_lambrosiano> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_lapprodo> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_le_carte_parlanti> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_le_vie_ditalia> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_lennemi> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_leonardo> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_lepoca> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_lespresso> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_letteratura> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_letteratura_arte_contemporanea> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_linea_dombra> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_lo_smeraldo> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_lunità> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_mak> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_micromega> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_minerva> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_movimento_comunità> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_nuova_antologia> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_nuovi_argomenti> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_officina> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_osservatore_politico_letterario> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_paese_sera> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_palatina> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_panorama> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_paragone> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_patria_degli_italiani> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_pesci_rossi> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_pirelli> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_poesia> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_popolo_ditalia> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_primato> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_quaderni_dellingegnere> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_quaderni_dellingegnere_ns> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_quaderni_di_teatro> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_radiocorriere> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_radiocorriere_tv> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_rivista_di_cultura_marinara> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_scenario> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_settimo_giorno> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_solaria> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_strumenti_critici> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_successo> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_teatro_doggi> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_tesoretto> ns3:P60281 ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_almanacco_letterario_bompiani_1934> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_almanacco_letterario_bompiani_1938> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_almanacco_letterario_bompiani_1940> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_almanacco_letterario_bompiani_1959> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_almanacco_letterario_bompiani_1977> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_arena_1_7_1930> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_ariel_A2_N1> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_arte_sacra_3_1934> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_belfagor_A16_N6> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_beltempo_1940> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_beltempo_1941> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_botteghe_oscure_1954> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_ca_bala_A1_N1> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_ca_bala_A1_N2> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_ca_bala_A1_N3-4> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_carte_parlanti_1947> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_carte_parlanti_A2_N6> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_carte_segrete_A10_N33> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_carte_segrete_A8_N24> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_cinema_N42> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_civiltà_delle_macchine_A1_N2> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_civiltà_delle_macchine_A1_N5> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_civiltà_delle_macchine_A3_N6> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_corriere_della_sera_22_9_1970> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_critica_darte_A53_N17> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_epoca_A3_N69> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_epoca_A3_N74> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_epoca_A3_N76> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_epoca_A3_N79> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_epoca_A3_N88> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_epoca_A4_N119> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_epoca_A5_N206> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_epoca_A5_N212> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_epoca_A6_N230> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_epoca_A6_N268> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_epoca_A7_N281> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_erba_darno_N18> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_gatto_selvatico_A1_N10> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_gatto_selvatico_A1_N6> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_gatto_selvatico_A5_N10> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_gazzetta_del_popolo_10_10_1939> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_gazzetta_del_popolo_12_5_1937> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_gazzetta_del_popolo_13_11_1934> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_gazzetta_del_popolo_13_4_1937> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_gazzetta_del_popolo_17_7_1936> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_gazzetta_del_popolo_19_2_1935> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_gazzetta_del_popolo_19_7_1936> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_gazzetta_del_popolo_1_1_1935> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_gazzetta_del_popolo_20_10_1934> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_gazzetta_del_popolo_22_11_1934> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_gazzetta_del_popolo_23_12_1934> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_gazzetta_del_popolo_24_7_1936> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_gazzetta_del_popolo_25_10_1934> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_gazzetta_del_popolo_27_4_1937> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_gazzetta_del_popolo_27_7_1937> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_gazzetta_del_popolo_28_10_1934> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_gazzetta_del_popolo_28_3_1935> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_gazzetta_del_popolo_29_9_1934> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_gazzetta_del_popolo_29_9_1939> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_gazzetta_del_popolo_2_10_1934> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_gazzetta_del_popolo_3_11_1937> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_gazzetta_del_popolo_4_12_1934> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_giornale_ditalia_22_01_1926> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_giornale_ditalia_22_1_1966> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_giornale_ditalia_28_2_1954> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_giornale_ditalia_4_4_1954> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_giornale_ditalia_della_domenica_18_4_1954> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_giornale_nuovo_1_5_1982> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_giovedì_A1_N1> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_giovedì_A1_N2> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_giovedì_A2_N1> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_il_caffè_A16_N1> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_il_caffè_A20_N2-3> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_il_giornale_8_4_1984> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_il_giorno_18_6_1961> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_il_giorno_23_5_1973> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_il_giorno_24_10_1961> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_il_giorno_26_7_1960> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_il_giorno_27_8_1961> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_il_giorno_30_11_1963> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_il_giorno_31_1_1961> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_il_giorno_5_5_1963> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_il_giorno_supplemento_23_5_1965> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_il_mattino_di_roma_15_2_1948> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_il_mattino_di_roma_22_1_1948> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_il_messaggero_3_4_1940> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_il_popolo_23_11_1950> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_il_popolo_29_8_1950> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_il_tempo_7_3_1949> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_illustrazione_italiana_12_1953> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_illustrazione_italiana_84_N10> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_illustrazione_italiana_84_N8> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_illustrazione_italiana_A76_N30> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_illustrazione_italiana_A86_N11> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_illustrazione_italiana_A86_N5> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_illustrazione_italiana_A87_N10> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_illustrazione_italiana_A87_N5> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_indice_almanacco_critico_1932> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_inventario_N3-4> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_la_nazione_14_3_1941> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_la_nazione_19_2_1941> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_la_nazione_2-3_3_1941> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_la_sicilia_del_popolo_19_9_1948> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_la_voce_del_popolo_13_1_1951> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_10_5_1932> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_10_7_1934> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_11_9_1931> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_12_2_1932> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_12_4_1932> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_13_1_1936> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_13_3_1940> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_13_6_1936> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_13_8_1931> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_15_10_1935> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_15_1_1932> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_15_1_1936> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_15_9_1931> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_17_11_1931> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_18_10_1934> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_18_11_1935> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_18_12_1931> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_1_11_1935> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_1_1_1936> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_1_6_1936> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_1_8_1931> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_21_10_1931> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_21_3_1932> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_21_3_1939> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_21_8_1931> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_23_2_1939> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_23_4_1932> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_23_6_1936> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_24_10_1935> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_24_11_1931> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_24_4_1936> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_24_8_1931> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_25_10_1935> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_26_12_1935> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_26_8_1931> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_27_11_1931> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_27_4_1932> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_28_10_1938> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_28_3_1932> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_28_5_1936> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_28_8_1934> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_29_4_1932> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_2_9_1931> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_30_10_1935> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_30_8_1934> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_3_10_1938> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_6_7_1931> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_6_8_1931> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_7_12_1931> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_7_1_1936> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_7_9_1931> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_7_9_1938> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_8_8_1934> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lambrosiano_9_8_1932> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_le_vie_ditalia_A47_N3> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lennemi_1981> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lepoca_7_5_1945> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lespresso_A18_N19> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lespresso_A19_N22> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_letteratura_9_A3_N1> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lettura_A42_N5> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_linea_dombra_A6_N29> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lo_smeraldo_A13_N2> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_lunità_29_11_1979> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_mak_1954> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_minerva_A52_N15> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_mondo_A1_N11> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_mondo_A1_N13> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_mondo_A1_N15> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_mondo_A1_N2> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_mondo_A1_N3> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_mondo_A1_N4> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_mondo_A1_N5> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_mondo_A1_N6> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_mondo_A1_N7> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_mondo_A1_N8> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_mondo_A1_N9> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_mondo_A2_N30> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_mondo_A2_N32> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_mondo_A2_N34> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_movimento_comunità_15_11_1948> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_nazione_12_7_1932> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_nazione_14_12_1940> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_nazione_26_6_1966> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_nuova_antologia_A75_F1637> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_nuova_antologia_A76_F1653> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_nuova_antologia_A76_F1658> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_nuovi_argomenti_50> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_nuovi_argomenti_N2> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_nuovi_argomenti_N26> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_officina_A4_N1> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_officina_A4_N2> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_officina_A4_N3> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_officina_A4_N4> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_officina_A5_N5> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_osservatore_politico_letterario_A20_N10> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_paese_sera_A14_N197> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_palatina_A1_N1> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_palatina_A1_N2> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_palatina_A1_N3> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_palatina_A2_N5> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_palatina_A2_N6> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_paragone_A19_N224> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_paragone_A1_N2> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_paragone_A1_N6> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_paragone_A22_N252> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_paragone_A23_N266> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_paragone_A24_N276> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_paragone_A2_N22> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_paragone_A9_N116> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_patria_13_7_1945> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_patria_degli_italiani_20_04_1923> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_perseveranza_20_12_1921> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_pesci_rossi_A15_N1-2> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_pesci_rossi_A1_N10> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_pirelli_A16_N5> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_poesia_1> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_ponte_A3_N11-12> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_popolo_ditalia_22_5_1915> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_provincia_10_12_1950> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_quaderni_dellingegnere_ns_A1_N1> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_quaderni_dellingegnere_ns_A2_N2> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_quaderni_dellingegnere_ns_A3_N3> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_quaderni_di_teatro_A5_N18> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_radiocorriere_A28_N15> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_radiocorriere_A28_N18> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_radiocorriere_A28_N41> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_radiocorriere_A29_N13> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_radiocorriere_A29_N30> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_radiocorriere_A29_N36> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_radiocorriere_A29_N50> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_radiocorriere_A30_N18> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_radiocorriere_A30_N2> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_radiocorriere_A30_N7> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_radiocorriere_A31_N20> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_radiocorriere_A31_N27> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_radiocorriere_A31_N28> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_radiocorriere_A31_N5> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_radiocorriere_A31_N52> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_radiocorriere_A31_N7> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_radiocorriere_A32_N9> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_radiocorriere_A35_N48> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_radiocorriere_tv_A36_N13> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_rassegna_ditalia_A4_N4> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_repubblica_21_10_1987> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_risorgimento_liberale_21_3_1948> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_risorgimento_liberale_8_4_1948> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_rivista_di_cultura_marinara_A26_N3-4> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_ruota_S3_A3_N3-4> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_ruota_S3_A4_N2> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_ruota_S3_A4_N3> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_scenario_A15_N19> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_solaria_12_1931> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_strumenti_critici_1990> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_strumenti_critici_A1_N3> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_studi_urbinati_1971> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_successo_A3_N6> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_teatro_doggi_A1_N3> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_teatro_doggi_A2_N1> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_tempo_11_4_1948> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_tempo_22_7_1948> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_tempo_A7_N196> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_tesoretto_1940> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_tesoretto_1941> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_tevere_10_10_1932> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_tevere_5_2_1932> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_tevere_6_6_1931> ns1:hasIssueDetails ""^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_accoppiamenti_giudiziosi_1963> ns1:isPartOfSection "19"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_accoppiamenti_giudiziosi_1989> ns1:isPartOfSection "19"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_acqua_nascosta_1993> ns1:isPartOfSection "8"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_al_parco_in_una_sera_di_maggio_1944> ns1:isPartOfSection "9"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_alla_borsa_di_milano_1961> ns1:isPartOfSection "5"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_alla_fiera_di_milano_1961> ns1:isPartOfSection "13"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_alla_montagna_1993> ns1:isPartOfSection "7"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_anastomosi_1961> ns1:isPartOfSection "11"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_carabattole_a_porta_ludovica_1961> ns1:isPartOfSection "6"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_chiara_serenità_della_terra_1993> ns1:isPartOfSection "10"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_cinema_1931> ns1:isPartOfSection "4"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_cinema_1955> ns1:isPartOfSection "4"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_cinema_1988> ns1:isPartOfSection "4"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_claudio_disimpara_a_vivere_1944> ns1:isPartOfSection "3"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_cugino_barbiere_1963> ns1:isPartOfSection "1"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_cugino_barbiere_1989> ns1:isPartOfSection "1"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_cugino_barbiere_2011> ns1:isPartOfSection "1"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_da_buenos_aires_1964> ns1:isPartOfSection "I"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_dalle_specchiere_dei_laghi_1961> ns1:isPartOfSection "4"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_dopo_il_silenzio_1953> ns1:isPartOfSection "9"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_dopo_il_silenzio_1963> ns1:isPartOfSection "4"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_dopo_il_silenzio_1989> ns1:isPartOfSection "4"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_e_nel_viso_1993> ns1:isPartOfSection "18"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola100_1952> ns1:isPartOfSection "100"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola101_1952> ns1:isPartOfSection "101"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola102_1952> ns1:isPartOfSection "102"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola103_1952> ns1:isPartOfSection "103"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola104_1952> ns1:isPartOfSection "104"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola105_1952> ns1:isPartOfSection "105"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola106_1952> ns1:isPartOfSection "106"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola107_1952> ns1:isPartOfSection "107"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola108_1952> ns1:isPartOfSection "108"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola109_1952> ns1:isPartOfSection "109"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola10_1952> ns1:isPartOfSection "10"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola10_campo> ns1:isPartOfSection "10"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola10_corrente> ns1:isPartOfSection "10"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola10_tesoretto> ns1:isPartOfSection "10"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola110_1952> ns1:isPartOfSection "110"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola111_1952> ns1:isPartOfSection "111"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola112_1952> ns1:isPartOfSection "112"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola113_1952> ns1:isPartOfSection "113"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola114_1952> ns1:isPartOfSection "114"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola115_1952> ns1:isPartOfSection "115"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola116_1952> ns1:isPartOfSection "116"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola117_1952> ns1:isPartOfSection "117"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola118_1952> ns1:isPartOfSection "118"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola119_1952> ns1:isPartOfSection "119"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola11_1952> ns1:isPartOfSection "11"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola11_campo> ns1:isPartOfSection "11"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola11_corrente> ns1:isPartOfSection "11"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola11_tesoretto> ns1:isPartOfSection "11"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola120_1952> ns1:isPartOfSection "120"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola121_1952> ns1:isPartOfSection "121"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola122_1952> ns1:isPartOfSection "122"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola123_1952> ns1:isPartOfSection "123"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola124_1952> ns1:isPartOfSection "124"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola125_1952> ns1:isPartOfSection "125"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola126_1952> ns1:isPartOfSection "126"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola127_1952> ns1:isPartOfSection "127"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola128_1952> ns1:isPartOfSection "128"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola129_1952> ns1:isPartOfSection "129"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola12_1952> ns1:isPartOfSection "12"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola12_campo> ns1:isPartOfSection "12"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola12_corrente> ns1:isPartOfSection "12"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola12_tesoretto> ns1:isPartOfSection "12"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola130_1952> ns1:isPartOfSection "130"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola131_1952> ns1:isPartOfSection "131"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola132_1952> ns1:isPartOfSection "132"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola133_1952> ns1:isPartOfSection "133"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola134_1952> ns1:isPartOfSection "134"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola135_1952> ns1:isPartOfSection "135"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola136_1952> ns1:isPartOfSection "136"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola137_1952> ns1:isPartOfSection "137"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola138_1952> ns1:isPartOfSection "138"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola139_1952> ns1:isPartOfSection "139"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola13_1952> ns1:isPartOfSection "13"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola13_campo> ns1:isPartOfSection "13"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola13_corrente> ns1:isPartOfSection "13"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola13_tesoretto> ns1:isPartOfSection "13"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola140_1952> ns1:isPartOfSection "140"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola141_1952> ns1:isPartOfSection "141"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola142_1952> ns1:isPartOfSection "142"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola143_1952> ns1:isPartOfSection "143"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola144_1952> ns1:isPartOfSection "144"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola145_1952> ns1:isPartOfSection "145"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola146_1952> ns1:isPartOfSection "146"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola147_1952> ns1:isPartOfSection "147"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola148_1952> ns1:isPartOfSection "148"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola149_1952> ns1:isPartOfSection "149"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola14_1952> ns1:isPartOfSection "14"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola14_campo> ns1:isPartOfSection "14"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola14_corrente> ns1:isPartOfSection "14"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola14_tesoretto> ns1:isPartOfSection "14"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola150_1952> ns1:isPartOfSection "150"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola151_1952> ns1:isPartOfSection "151"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola152_1952> ns1:isPartOfSection "152"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola153_1952> ns1:isPartOfSection "153"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola154_1952> ns1:isPartOfSection "154"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola155_1952> ns1:isPartOfSection "155"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola156_1952> ns1:isPartOfSection "156"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola157_1952> ns1:isPartOfSection "157"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola158_1952> ns1:isPartOfSection "158"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola159_1952> ns1:isPartOfSection "159"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola15_1952> ns1:isPartOfSection "15"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola15_campo> ns1:isPartOfSection "15"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola15_corrente> ns1:isPartOfSection "15"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola15_tesoretto> ns1:isPartOfSection "15"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola160_1952> ns1:isPartOfSection "160"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola161_1952> ns1:isPartOfSection "161"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola162_1952> ns1:isPartOfSection "162"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola163_1952> ns1:isPartOfSection "163"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola164_1952> ns1:isPartOfSection "164"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola165_1952> ns1:isPartOfSection "165"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola166_1952> ns1:isPartOfSection "166"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola167_1952> ns1:isPartOfSection "167"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola168_1952> ns1:isPartOfSection "168"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola169_1952> ns1:isPartOfSection "169"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola16_1952> ns1:isPartOfSection "16"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola16_corrente> ns1:isPartOfSection "16"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola16_tesoretto> ns1:isPartOfSection "16"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola170_1952> ns1:isPartOfSection "170"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola171_1952> ns1:isPartOfSection "171"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola172_1952> ns1:isPartOfSection "172"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola173_1952> ns1:isPartOfSection "173"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola175_1952> ns1:isPartOfSection "175"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola176_1952> ns1:isPartOfSection "176"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola177_1952> ns1:isPartOfSection "177"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola178_1952> ns1:isPartOfSection "178"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola179_1952> ns1:isPartOfSection "179"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola17_1952> ns1:isPartOfSection "17"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola17_corrente> ns1:isPartOfSection "17"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola17_tesoretto> ns1:isPartOfSection "17"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola180_1952> ns1:isPartOfSection "180"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola181_1952> ns1:isPartOfSection "181"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola182_1952> ns1:isPartOfSection "182"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola183_1952> ns1:isPartOfSection "183"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola184_1952> ns1:isPartOfSection "184"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola185_1952> ns1:isPartOfSection "185"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola186_1952> ns1:isPartOfSection "186"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola18_1952> ns1:isPartOfSection "18"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola18_corrente> ns1:isPartOfSection "18"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola18_tesoretto> ns1:isPartOfSection "18"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola19_1952> ns1:isPartOfSection "19"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola19_corrente> ns1:isPartOfSection "19"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola19_tesoretto> ns1:isPartOfSection "19"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola1_1952> ns1:isPartOfSection "1"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola1_campo> ns1:isPartOfSection "1"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola1_corrente> ns1:isPartOfSection "1"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola1_mondo> ns1:isPartOfSection "[1]"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola1_tesoretto> ns1:isPartOfSection "1"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola20_1952> ns1:isPartOfSection "20"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola20_corrente> ns1:isPartOfSection "20"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola20_tesoretto> ns1:isPartOfSection "20"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola21_1952> ns1:isPartOfSection "21"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola21_corrente> ns1:isPartOfSection "21"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola21_tesoretto> ns1:isPartOfSection "21"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola22_1952> ns1:isPartOfSection "22"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola22_corrente> ns1:isPartOfSection "22"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola22_tesoretto> ns1:isPartOfSection "22"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola23_1952> ns1:isPartOfSection "23"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola23_corrente> ns1:isPartOfSection "23"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola23_tesoretto> ns1:isPartOfSection "23"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola24_1952> ns1:isPartOfSection "24"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola24_corrente> ns1:isPartOfSection "24"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola24_tesoretto> ns1:isPartOfSection "24"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola25_1952> ns1:isPartOfSection "25"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola25_corrente> ns1:isPartOfSection "25"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola25_tesoretto> ns1:isPartOfSection "25"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola26_1952> ns1:isPartOfSection "26"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola26_corrente> ns1:isPartOfSection "26"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola26_tesoretto> ns1:isPartOfSection "26"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola27_1952> ns1:isPartOfSection "27"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola27_corrente> ns1:isPartOfSection "27"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola27_tesoretto> ns1:isPartOfSection "27"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola28_1952> ns1:isPartOfSection "28"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola28_corrente> ns1:isPartOfSection "28"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola28_tesoretto> ns1:isPartOfSection "28"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola29_1952> ns1:isPartOfSection "29"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola29_corrente> ns1:isPartOfSection "29"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola29_tesoretto> ns1:isPartOfSection "29"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola2_1952> ns1:isPartOfSection "2"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola2_campo> ns1:isPartOfSection "2"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola2_corrente> ns1:isPartOfSection "2"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola2_mondo> ns1:isPartOfSection "[2]"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola2_tesoretto> ns1:isPartOfSection "2"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola30_1952> ns1:isPartOfSection "30"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola30_corrente> ns1:isPartOfSection "30"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola30_tesoretto> ns1:isPartOfSection "30"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola31_1952> ns1:isPartOfSection "31"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola31_corrente> ns1:isPartOfSection "31"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola31_tesoretto> ns1:isPartOfSection "31"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola32_1952> ns1:isPartOfSection "32"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola32_corrente> ns1:isPartOfSection "32"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola32_tesoretto> ns1:isPartOfSection "32"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola33_1952> ns1:isPartOfSection "33"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola33_corrente> ns1:isPartOfSection "33"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola33_tesoretto> ns1:isPartOfSection "33"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola34_1952> ns1:isPartOfSection "34"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola34_corrente> ns1:isPartOfSection "34"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola34_tesoretto> ns1:isPartOfSection "34"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola35_1952> ns1:isPartOfSection "35"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola35_corrente> ns1:isPartOfSection "35"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola35_tesoretto> ns1:isPartOfSection "35"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola36_1952> ns1:isPartOfSection "36"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola36_tesoretto> ns1:isPartOfSection "36"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola37_1952> ns1:isPartOfSection "37"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola37_tesoretto> ns1:isPartOfSection "37"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola38_1952> ns1:isPartOfSection "38"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola38_tesoretto> ns1:isPartOfSection "38"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola39_1952> ns1:isPartOfSection "39"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola39_tesoretto> ns1:isPartOfSection "39"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola3_1952> ns1:isPartOfSection "3"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola3_campo> ns1:isPartOfSection "3"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola3_corrente> ns1:isPartOfSection "3"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola3_mondo> ns1:isPartOfSection "[3]"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola3_tesoretto> ns1:isPartOfSection "3"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola40_1952> ns1:isPartOfSection "40"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola40_tesoretto> ns1:isPartOfSection "40"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola41_1952> ns1:isPartOfSection "41"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola41_tesoretto> ns1:isPartOfSection "41"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola42_1952> ns1:isPartOfSection "42"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola42_tesoretto> ns1:isPartOfSection "42"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola43_1952> ns1:isPartOfSection "43"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola43_tesoretto> ns1:isPartOfSection "43"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola44_1952> ns1:isPartOfSection "44"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola44_tesoretto> ns1:isPartOfSection "44"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola45_1952> ns1:isPartOfSection "45"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola45_tesoretto> ns1:isPartOfSection "45"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola46_1952> ns1:isPartOfSection "46"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola46_tesoretto> ns1:isPartOfSection "46"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola47_1952> ns1:isPartOfSection "47"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola48_1952> ns1:isPartOfSection "48"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola49_1952> ns1:isPartOfSection "49"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola4_1952> ns1:isPartOfSection "4"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola4_campo> ns1:isPartOfSection "4"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola4_corrente> ns1:isPartOfSection "4"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola4_mondo> ns1:isPartOfSection "[4]"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola4_tesoretto> ns1:isPartOfSection "4"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola50_1952> ns1:isPartOfSection "50"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola51_1952> ns1:isPartOfSection "51"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola52_1952> ns1:isPartOfSection "52"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola53_1952> ns1:isPartOfSection "53"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola54_1952> ns1:isPartOfSection "54"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola55_1952> ns1:isPartOfSection "55"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola56_1952> ns1:isPartOfSection "56"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola57_1952> ns1:isPartOfSection "57"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola58_1952> ns1:isPartOfSection "58"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola59_1952> ns1:isPartOfSection "59"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola5_1952> ns1:isPartOfSection "5"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola5_campo> ns1:isPartOfSection "5"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola5_corrente> ns1:isPartOfSection "5"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola5_mondo> ns1:isPartOfSection "[5]"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola5_tesoretto> ns1:isPartOfSection "5"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola60_1952> ns1:isPartOfSection "60"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola61_1952> ns1:isPartOfSection "61"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola62_1952> ns1:isPartOfSection "62"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola63_1952> ns1:isPartOfSection "63"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola64_1952> ns1:isPartOfSection "64"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola65_1952> ns1:isPartOfSection "65"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola66_1952> ns1:isPartOfSection "66"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola67_1952> ns1:isPartOfSection "67"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola68_1952> ns1:isPartOfSection "68"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola69_1952> ns1:isPartOfSection "69"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola6_1952> ns1:isPartOfSection "6"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola6_campo> ns1:isPartOfSection "6"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola6_corrente> ns1:isPartOfSection "6"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola6_mondo> ns1:isPartOfSection "[6]"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola6_tesoretto> ns1:isPartOfSection "6"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola70_1952> ns1:isPartOfSection "70"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola71_1952> ns1:isPartOfSection "71"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola72_1952> ns1:isPartOfSection "72"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola73_1952> ns1:isPartOfSection "73"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola74_1952> ns1:isPartOfSection "74"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola75_1952> ns1:isPartOfSection "75"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola76_1952> ns1:isPartOfSection "76"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola77_1952> ns1:isPartOfSection "77"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola78_1952> ns1:isPartOfSection "78"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola79_1952> ns1:isPartOfSection "79"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola7_1952> ns1:isPartOfSection "7"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola7_campo> ns1:isPartOfSection "7"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola7_corrente> ns1:isPartOfSection "7"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola7_tesoretto> ns1:isPartOfSection "7"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola80_1952> ns1:isPartOfSection "80"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola81_1952> ns1:isPartOfSection "81"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola82_1952> ns1:isPartOfSection "82"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola83_1952> ns1:isPartOfSection "83"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola84_1952> ns1:isPartOfSection "84"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola85_1952> ns1:isPartOfSection "85"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola86_1952> ns1:isPartOfSection "86"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola87_1952> ns1:isPartOfSection "87"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola88_1952> ns1:isPartOfSection "88"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola89_1952> ns1:isPartOfSection "89"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola8_1952> ns1:isPartOfSection "8"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola8_campo> ns1:isPartOfSection "8"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola8_corrente> ns1:isPartOfSection "8"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola8_tesoretto> ns1:isPartOfSection "8"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola90_1952> ns1:isPartOfSection "90"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola91_1952> ns1:isPartOfSection "91"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola92_1952> ns1:isPartOfSection "92"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola93_1952> ns1:isPartOfSection "93"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola94_1952> ns1:isPartOfSection "94"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola95_1952> ns1:isPartOfSection "95"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola96_1952> ns1:isPartOfSection "96"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola97_1952> ns1:isPartOfSection "97"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola98_1952> ns1:isPartOfSection "98"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola99_1952> ns1:isPartOfSection "99"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola9_1952> ns1:isPartOfSection "9"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola9_campo> ns1:isPartOfSection "9"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola9_corrente> ns1:isPartOfSection "9"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola9_tesoretto> ns1:isPartOfSection "9"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola_74_1952> ns1:isPartOfSection "174"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_guarda_il_soldato_1993> ns1:isPartOfSection "15"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_i_ritagli_di_tempo_1944> ns1:isPartOfSection "6"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_bar_1953> ns1:isPartOfSection "7"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_bar_1963> ns1:isPartOfSection "15"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_bar_1989> ns1:isPartOfSection "15"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_club_delle_ombre_1963> ns1:isPartOfSection "15"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_club_delle_ombre_1989> ns1:isPartOfSection "15"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_petrarca_a_milano_1961> ns1:isPartOfSection "19"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_viaggio_delle_acque_1961> ns1:isPartOfSection "2"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_incendio_1953> ns1:isPartOfSection "13"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_incendio_1963> ns1:isPartOfSection "6"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_incendio_1989> ns1:isPartOfSection "6"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_cenere_delle_battaglie_1963> ns1:isPartOfSection "16"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_cenere_delle_battaglie_1989> ns1:isPartOfSection "16"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_domenica_1953> ns1:isPartOfSection "5"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_domenica_1963> ns1:isPartOfSection "10"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_domenica_1989> ns1:isPartOfSection "10"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_gazza_ladra_1963> ns1:isPartOfSection "14"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_gazza_ladra_1989> ns1:isPartOfSection "14"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_madonna_dei_filosofi_1931> ns1:isPartOfSection "5"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_madonna_dei_filosofi_1955> ns1:isPartOfSection "5"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_madonna_dei_filosofi_1988> ns1:isPartOfSection "5"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_mamma_1953> ns1:isPartOfSection "12"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_mamma_1963> ns1:isPartOfSection "8"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_mamma_1989> ns1:isPartOfSection "8"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_mamma_2011> ns1:isPartOfSection "8"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_nostra_casa_si_trasforma_1961> ns1:isPartOfSection "17"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_sala_di_basalte_1993> ns1:isPartOfSection "13"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_sposa_di_campagna_1963> ns1:isPartOfSection "13"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_sposa_di_campagna_1989> ns1:isPartOfSection "13"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_ladalgisa_1944> ns1:isPartOfSection "10"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_le_novissime_armi_1963> ns1:isPartOfSection "3"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_le_novissime_armi_1989> ns1:isPartOfSection "3"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_le_novissime_armi_2011> ns1:isPartOfSection "3"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_le_tre_rose_di_collemaggio_1961> ns1:isPartOfSection "8"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_manovre_1931> ns1:isPartOfSection "2"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_manovre_1955> ns1:isPartOfSection "2"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_manovre_1988> ns1:isPartOfSection "2"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_navi_approdano_al_parapagal_1944> ns1:isPartOfSection "7"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_navi_approdano_al_parapagal_1955> ns1:isPartOfSection "7"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_non_da_le_rive_1993> ns1:isPartOfSection "3"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_notte_di_luna_1944> ns1:isPartOfSection "1"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_papà_e_mamma_1953> ns1:isPartOfSection "2"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_papà_e_mamma_1963> ns1:isPartOfSection "2"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_papà_e_mamma_1989> ns1:isPartOfSection "2"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_papà_e_mamma_2011> ns1:isPartOfSection "2"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_per_filippo_de_pisis_1988> ns1:hasNote "Scritto per la mostra di F. De Pisis, Firenze, Palazzo Strozzi, marzo 1952"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_per_un_barbiere_1961> ns1:isPartOfSection "18"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_poi_che_le_nuvole_1993> ns1:isPartOfSection "14"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_prima_divisione_nella_notte_1953> ns1:isPartOfSection "14"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_prima_divisione_nella_notte_1963> ns1:isPartOfSection "18"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_prima_divisione_nella_notte_1989> ns1:isPartOfSection "18"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_quando_il_girolamo_ha_smesso_1944> ns1:isPartOfSection "2"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_quattro_figlie_1944> ns1:isPartOfSection "4"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_risotto_patrio_1961> ns1:isPartOfSection "16"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_saggezza_e_follia_1953> ns1:isPartOfSection "8"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_san_giorgio_1953> ns1:isPartOfSection "10"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_san_giorgio_1963> ns1:isPartOfSection "5"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_san_giorgio_1989> ns1:isPartOfSection "5"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_silente_locomotore_1993> ns1:isPartOfSection "16"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_so_che_vè_un_lago_1993> ns1:isPartOfSection "9"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_socer_generque_1953> ns1:isPartOfSection "11"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_socer_generque_1963> ns1:isPartOfSection "11"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_socer_generque_1989> ns1:isPartOfSection "11"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_spume_1961> ns1:isPartOfSection "7"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_strane_dicerie_1944> ns1:isPartOfSection "5"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_sul_neptunia_1961> ns1:isPartOfSection "14"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_sul_neptunia_1991_2> ns1:isPartOfSection "10"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_sul_neptunia_2013> ns1:isPartOfSection "10"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_sul_san_michele_1993> ns1:isPartOfSection "6"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_teatro_1931> ns1:isPartOfSection "1"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_teatro_1955> ns1:isPartOfSection "1"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_teatro_1988> ns1:isPartOfSection "1"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_terra_lombarda_1961> ns1:isPartOfSection "3"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_concerto_di_120_professori_1944> ns1:isPartOfSection "8"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_inchino_rispettoso_1953> ns1:isPartOfSection "6"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_inchino_rispettoso_1963> ns1:isPartOfSection "12"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_inchino_rispettoso_1989> ns1:isPartOfSection "12"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_una_buona_nutrizione_1963> ns1:isPartOfSection "9"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_una_buona_nutrizione_1989> ns1:isPartOfSection "9"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_una_visita_medica_1963> ns1:isPartOfSection "7"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_una_visita_medica_1989> ns1:isPartOfSection "7"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_vengon_di_lecco_1993> ns1:isPartOfSection "2"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_versilia_1961> ns1:isPartOfSection "15"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_verso_teramo_1961> ns1:isPartOfSection "9"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_viaggiatori_meravigliosi_1993> ns1:isPartOfSection "17"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_littoriali_2005> ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_edizione_postuma> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_mds_1988> ns4:R4_embodies <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_mds> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_mds_1993> ns4:R4_embodies <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_mds> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_mds_2016> ns4:R4_embodies <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_mds> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_a> ns2:P10310_has_related_item_of_work <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_a_1943_bal_1>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_a_1943_bal_2>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_a_1943_btm> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_cdu> ns2:P10310_has_related_item_of_work <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_cdu_1934_bal_1>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_cdu_1934_bal_2>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_cdu_1934_bal_3>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_cdu_1934_btm> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_ep> ns2:P10310_has_related_item_of_work <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_ep_1967_bal> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_falso_prete_nella_fontana> ns4:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_falso_prete_nella_fontana_1958> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_favola4> ns4:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola4_plf> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_furberia> ns4:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_vocabolarietto_dellitaliano_1958> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_gadda_come_va_la_vita> ns4:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_gadda_come_va_la_vita_autografo> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_gasp> ns2:P10310_has_related_item_of_work <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_gasp_1967_bal> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_ggp> ns2:P10310_has_related_item_of_work <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_ggp_1955_bal_1>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_ggp_1955_bal_2>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_ggp_1955_btm>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_ggp_1965_bal_1>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_ggp_1965_bal_2> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_gli_impianti_termoelettrici_della_città_del_vaticano> ns2:P10310_has_related_item_of_work <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_impianti_vaticano_1933_bal> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_i_littoriali_del_lavoro> ns2:P10310_has_related_item_of_work <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_i_littoriali_del_lavoro_bal_1>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_i_littoriali_del_lavoro_bal_2> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_i_nuovi_borghi_della_sicilia_rurale> ns2:P10310_has_related_item_of_work <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_i_nuovi_borghi_della_sicilia_rurale_bal> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_je_meurs_de_seuf_au_près_de_la_fontaine> ns4:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_je_meurs_vm> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_la> ns2:P10310_has_related_item_of_work <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1943_bal>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1944_btm>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1945_bal>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1945_btm> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_la_centrale_di_cornigliano> ns2:P10310_has_related_item_of_work <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_centrale_1953_bal> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_la_mostra_leonardesca> ns2:P10310_has_related_item_of_work <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_mostra_leonardesca_1939> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_luigi_xiii> ns4:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_luigi_xiii_approdo>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_luigi_xiii_ldf> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_mdf> ns2:P10310_has_related_item_of_work <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_mdf_1931_bal_1>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_mdf_1931_bal_2>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_mdf_1931_btm> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi> ns2:P10310_has_related_item_of_work <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_mdi_1939_bal_1>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_mdi_1939_bal_2>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_mdi_1939_btm>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_mdi_1964_bal> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_ndf> ns2:P10310_has_related_item_of_work <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_ndf_1953_bal> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_niccolò_ugo_e_laurea_beltade> ns4:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_niccolò_ugo_1958> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_norme> ns2:P10310_has_related_item_of_work <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_norme_1953_bal> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_o_impreveduto_folletto> ns2:P10310_has_related_item_of_work <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_una_poesia_1963_bal_1>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_una_poesia_1963_bal_2> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_plf> ns2:P10310_has_related_item_of_work <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_plf_1952_bal_1>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_plf_1952_bal_2>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_plf_1952_bal_3> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_un_romanzo_giallo_nella_geologia> ns4:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_romanzo_giallo_nella_geologia_mdi>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_romanzo_giallo_nella_geologia_mdi-a>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_romanzo_giallo_nella_geologia_periodico> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_viaggi_di_gulliver> ns2:P10310_has_related_item_of_work <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_viaggi_di_gulliver_1970_bal_1>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_viaggi_di_gulliver_1970_bal_2>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_viaggi_di_gulliver_1970_bal_3>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_viaggi_di_gulliver_1970_bal_4>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_viaggi_di_gulliver_1970_bal_5> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_vlc> ns2:P10310_has_related_item_of_work <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_vlc_1961_bal_1>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_vlc_1961_bal_2>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_vlc_1961_bal_3> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_vm> ns2:P10310_has_related_item_of_work <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_vm_1958_bal> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_dejanira_classis> a ns4:F2_Expression ;
+    ns4:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_dejanira_classis_novella> ;
+    ns4:R4i_is_embodied_in <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_ns_1971>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_ns_1989> ;
+    ns1:hasIdentifier "expression_dejanira_classis"^^xsd:string ;
+    ns1:hasTitle "Dejanira Classis (Novella seconda)"^^xsd:string ;
+    ns1:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_dejanira_classis_1971>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_dejanira_classis_1989> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_il_tevere> ns4:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_tv> ;
+    ns1:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_tevere_1993> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_io_gadda_ingegnere_della_parola> ns4:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_io_gadda_ingegnere_della_parola> ;
+    ns1:hasNote "Testo della prima pubblicazione, su «La Repubblica»"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_mm_edizione_garzanti> a ns4:F2_Expression ;
+    ns4:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_il_savonarola_di_roberto_ridolfi> ;
+    ns1:hasIdentifier "expression_mm_edizione_garzanti"^^xsd:string ;
+    ns1:hasNote "Testo della prima pubblicazione, su «L'Osservatore politico-letterario»"^^xsd:string ;
+    ns1:hasTitle "Meditazione milanese"^^xsd:string ;
+    ns1:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_savonarola_1974>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_savonarola_1991>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_savonarola_2019> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_favola4_plf> a ns1:PublicationComponent .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_fulmine_primo_getto_2000> a ns1:PublicationComponent ;
+    ns1:hasIdentifier "publicationcomponent_fulmine_primo_getto_2000"^^xsd:string ;
+    ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_capitolo> ;
+    ns1:hasTitle "I. (1932) - Primo getto"^^xsd:string ;
+    ns1:hasWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_fulmine> ;
+    ns1:isIncludedIn <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_fulmine_2000> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_gadda_come_va_la_vita_autografo> a ns1:PublicationComponent .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1967_a> a ns1:PublicationComponent ;
+    ns5:pagination "141-144"^^xsd:string ;
+    ns1:hasIdentifier "publicationcomponent_il_libro_delle_furie_1967_a"^^xsd:string ;
+    ns1:hasNote "rielaborato"^^xsd:string ;
+    ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_capitolo> ;
+    ns1:hasTitle "##titolo"^^xsd:string ;
+    ns1:hasWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_lf> ;
+    ns1:isIncludedIn <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_ep_1967> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1967_b> a ns1:PublicationComponent ;
+    ns5:pagination "144-148"^^xsd:string ;
+    ns1:hasIdentifier "publicationcomponent_il_libro_delle_furie_1967_b"^^xsd:string ;
+    ns1:hasNote "rielaborato"^^xsd:string ;
+    ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_capitolo> ;
+    ns1:hasTitle "##titolo"^^xsd:string ;
+    ns1:hasWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_lf> ;
+    ns1:isIncludedIn <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_ep_1967> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1967_d> a ns1:PublicationComponent ;
+    ns5:pagination "154-160"^^xsd:string ;
+    ns1:hasIdentifier "publicationcomponent_il_libro_delle_furie_1967_d"^^xsd:string ;
+    ns1:hasNote "rielaborato"^^xsd:string ;
+    ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_capitolo> ;
+    ns1:hasTitle "##titolo"^^xsd:string ;
+    ns1:hasWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_lf> ;
+    ns1:isIncludedIn <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_ep_1967> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1992_a> a ns1:PublicationComponent ;
+    ns1:hasIdentifier "publicationcomponent_il_libro_delle_furie_1992_a"^^xsd:string ;
+    ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_capitolo> ;
+    ns1:hasTitle "##titolo"^^xsd:string ;
+    ns1:hasWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_lf> ;
+    ns1:isIncludedIn <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_ep_1992> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1992_b> a ns1:PublicationComponent ;
+    ns1:hasIdentifier "publicationcomponent_il_libro_delle_furie_1992_b"^^xsd:string ;
+    ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_capitolo> ;
+    ns1:hasTitle "##titolo"^^xsd:string ;
+    ns1:hasWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_lf> ;
+    ns1:isIncludedIn <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_ep_1992> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1992_d> a ns1:PublicationComponent ;
+    ns1:hasIdentifier "publicationcomponent_il_libro_delle_furie_1992_d"^^xsd:string ;
+    ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_capitolo> ;
+    ns1:hasTitle "##titolo"^^xsd:string ;
+    ns1:hasWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_lf> ;
+    ns1:isIncludedIn <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_ep_1992> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_2016_a> a ns1:PublicationComponent ;
+    ns1:hasIdentifier "publicationcomponent_il_libro_delle_furie_2016_a"^^xsd:string ;
+    ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_capitolo> ;
+    ns1:hasTitle "##titolo"^^xsd:string ;
+    ns1:hasWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_lf> ;
+    ns1:isIncludedIn <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_ep_2016> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_2016_b> a ns1:PublicationComponent ;
+    ns1:hasIdentifier "publicationcomponent_il_libro_delle_furie_2016_b"^^xsd:string ;
+    ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_capitolo> ;
+    ns1:hasTitle "##titolo"^^xsd:string ;
+    ns1:hasWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_lf> ;
+    ns1:isIncludedIn <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_ep_2016> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_2016_d> a ns1:PublicationComponent ;
+    ns1:hasIdentifier "publicationcomponent_il_libro_delle_furie_2016_d"^^xsd:string ;
+    ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_capitolo> ;
+    ns1:hasTitle "##titolo"^^xsd:string ;
+    ns1:hasWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_lf> ;
+    ns1:isIncludedIn <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_ep_2016> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_je_meurs_vm> a ns1:PublicationComponent .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_luigi_xiii_approdo> a ns1:PublicationComponent .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_luigi_xiii_ldf> a ns1:PublicationComponent .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_angelo_mi_portò_1993> ns1:carries <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_un_angelo_mi_portò> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_romanzo_giallo_nella_geologia_mdi> a ns1:PublicationComponent .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_romanzo_giallo_nella_geologia_mdi-a> a ns1:PublicationComponent .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_romanzo_giallo_nella_geologia_periodico> a ns1:PublicationComponent .
+
+<https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_ns_1971> ns4:R4_embodies <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_dejanira_classis> ;
+    ns6:P30135_has_work_manifested <https://github.com/mod-bib/biblio-gad/ontology/work/work_ns> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_fulmine> ns1:hasPublicationComponent <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_fulmine_primo_getto_2000> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_il_savonarola_di_roberto_ridolfi> ns4:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_mm_edizione_garzanti> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_io_gadda_ingegnere_della_parola> ns4:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_io_gadda_ingegnere_della_parola> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_ns> a ns4:F1_Work ;
+    ns2:P10072_has_manifestation_of_work <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_ns_1971> ;
+    ns2:P10310_has_related_item_of_work <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_novella_seconda_1970_bal> ;
+    ns5:genre <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_racconto> ;
+    ns1:hasIdentifier "work_ns"^^xsd:string ;
+    ns1:hasTitle "Novella seconda"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_un_angelo_mi_portò_in_un_deserto> ns4:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_un_angelo_mi_portò> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_un_angelo_mi_portò> a ns4:F2_Expression ;
+    ns4:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_un_angelo_mi_portò_in_un_deserto> ;
+    ns1:hasIdentifier "expression_un_angelo_mi_portò"^^xsd:string ;
+    ns1:hasNote "Testo della prima pubblicazione, in Poesie, a cura di M.T. Terzioli (1993)"^^xsd:string ;
+    ns1:hasTitle "Un angelo mi portò in un deserto"^^xsd:string ;
+    ns1:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_angelo_mi_portò_1993> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1955_a> ns1:hasWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_lf> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1955_b> ns1:hasWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_lf> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1955_c> ns5:pagination "148-153"^^xsd:string ;
+    ns1:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_capitolo> ;
+    ns1:hasTitle "##titolo"^^xsd:string ;
+    ns1:hasWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_lf> ;
+    ns1:isIncludedIn <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_ep_1967>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_ep_1992>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_ep_2016> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1956_d> ns1:hasWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_lf> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_tevere_1993> ns1:carries <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_il_tevere_periodico> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_il_tevere_1991> ns6:P30135_has_work_manifested <https://github.com/mod-bib/biblio-gad/ontology/work/work_tv> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_tv> a ns4:F1_Work ;
+    ns4:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_il_tevere> ;
+    ns2:P10072_has_manifestation_of_work <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_il_tevere_1991> ;
+    ns5:genre <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_parlato_per_documentario_televisivo> ;
+    ns1:hasIdentifier "work_tv"^^xsd:string ;
+    ns1:hasTitle "Il Tevere"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/expression/expression_mds> ns4:R4i_is_embodied_in <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_mds_1988> ;
+    ns1:isCarriedBy <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_mds_1993>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_mds_2016> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/work/work_lf> ns1:hasPublicationComponent <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1955_a>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1955_b>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1955_c>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1956_d>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1967_a>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1967_b>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1967_d>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1992_a>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1992_b>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1992_d>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_2016_a>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_2016_b>,
+        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_2016_d> .
+
