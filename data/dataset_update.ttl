@@ -19450,7 +19450,8 @@
     pribibo:hasPublicationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_contributo_in_rivista> ;
     pribibo:hasTitle "L'Adalgisa (Disegno su tre fogli espunto dal romanzo inedito «Un fulmine sul 220»)"^^xsd:string ;
     pribibo:hasWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_ladalgisa> ;
-    pribibo:isIncludedIn <https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_tesoretto_1941> .
+    pribibo:isIncludedIn <https://github.com/mod-bib/biblio-gad/ontology/periodicalissue/periodicalissue_tesoretto_1941> ;
+    pribibo:isRepresentedBy <https://github.com/mod-bib/biblio-gad/ontology/issueitem/issueitem_tesoretto_1941_19_btm> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_ladalgisa_1942_a> a pribibo:PublicationComponent ;
     rdam:P30011_has_date_of_publication "1942-09-15"^^xsd:date ;
@@ -39289,3 +39290,12 @@
 <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_contributo_in_volume> a skos:Concept ;
     rdfs:label "Contributo in volume"^^xsd:string ;
     pribibo:hasIdentifier "concept_contributo_in_volume"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/issueitem/issueitem_tesoretto_1941_19_btm> a pribibo:IssueItem ;
+    rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/work/work_ladalgisa> ;
+    crm:P50_has_current_keeper <https://github.com/mod-bib/biblio-gad/ontology/actor/actor_btm> ;
+    pribibo:hasIdentifier "issueitem_tesoretto_1941_19_btm"^^xsd:string ;
+    pribibo:hasNote "Correzioni"^^xsd:string ;
+    pribibo:hasTitle "Il Tesoretto. Almanacco dello \"Specchio\""^^xsd:string ;
+    pribibo:isAnnotated true ;
+    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_ladalgisa_1941> .
