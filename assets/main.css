@@ -273,7 +273,7 @@ nav a:hover {
   text-align: center;
 }
 
-#work-level-title, #expression-level-title, #manifestation-level-title, #item-level-title, #antt-title, #gt-title, #ptt-title {
+#work-level-title, #expression-level-title, #manifestation-level-title, #item-level-title {
     background-color: darkslategray;
     color: white;
     border-radius: 5px;
@@ -324,6 +324,7 @@ nav a:hover {
 
 #antt-ul, #apt-ul, #gt-ul, #ptt-ul {
     list-style-type: none;
+    font-size: small;
 }
 
 .level-2-li {
@@ -332,6 +333,27 @@ nav a:hover {
 
 .level-3-li {
     padding-left: 60px;
+}
+
+.voc-file {
+    padding: 0.5em;
+    margin-top: 1em;
+    background-color: rgba(47, 69, 69, 0.4);
+    border-radius: 5px;
+    color: rgb(47, 79, 79);
+    font-weight: bold;
+    font-size: larger;
+}
+
+#antt-title, #gt-title, #ptt-title {
+    color: darkslategray;
+    padding-top: 2em;
+    font-weight: bold;
+}
+
+.rel-terms {
+    color:rgb(20, 59, 138);
+    font-weight: bold;
 }
 
 .cq-wrapper {

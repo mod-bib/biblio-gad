@@ -65,7 +65,7 @@ gt:Saggio skos:inScheme gt:GenreThesaurus .
 gt:Saggio skos:prefLabel "Saggio"@it .
 # semantic relation
 gt:Saggio skos:broader gt:Saggistica .
-gt:Saggistica skos:exact nst:23856 .
+gt:Saggistica skos:exactMatch nst:23856 .
 
 # concept Raccolta saggistica
 gt:RaccoltaSaggistica a skos:Concept .
@@ -126,7 +126,7 @@ gt:NotaAutobiografica skos:inScheme gt:GenreThesaurus .
 # preferred label
 gt:NotaAutobiografica skos:prefLabel "Nota autobiografica"@it .
 # semantic relation
-gt:NotaAutobiografica skos:broader gt:13809 . #autobiografie
+gt:NotaAutobiografica skos:broader nst:13809 . #autobiografie
 
 # concept Didascalia
 gt:Didascalia a skos:Concept .
