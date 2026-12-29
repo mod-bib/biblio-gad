@@ -63,7 +63,7 @@
     pribibo:hasNote "Estratto da «Civiltà delle macchine»"^^xsd:string ;
     pribibo:hasTitle "La centrale di Cornigliano"^^xsd:string ;
     pribibo:isAnnotated false ;
-    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/cp/cp_la_centrale_di_cornigliano_1953> .
+    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_centrale_di_cornigliano_1953> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/offprintitem/offprintitem_i_nuovi_borghi_della_sicilia_rurale_bal> a pribibo:OffprintItem ;
     rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/work/work_i_nuovi_borghi_della_sicilia_rurale> ;
@@ -72,7 +72,7 @@
     pribibo:hasNote "Estratto da «Nuova Antologia»"^^xsd:string ;
     pribibo:hasTitle "I nuovi borghi della Sicilia rurale"^^xsd:string ;
     pribibo:isAnnotated false ;
-    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/cp/cp_nuovi_borghi_della_sicilia_rurale_1941> .
+    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_nuovi_borghi_della_sicilia_rurale_1941> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/offprintitem/offprintitem_mostra_leonardesca_1939> a pribibo:OffprintItem ;
     rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/work/work_la_mostra_leonardesca> ;
@@ -81,7 +81,7 @@
     pribibo:hasNote "Estratto da «Nuova Antologia»"^^xsd:string ;
     pribibo:hasTitle "La «Mostra leonardesca» di Milano"^^xsd:string ;
     pribibo:isAnnotated false ;
-    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/cp/cp_la_mostra_leonardesca_di_milano_1939> .
+    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_mostra_leonardesca_di_milano_1939> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/offprintitem/offprintitem_una_poesia_1963_bal_1> a pribibo:OffprintItem ;
     rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/work/work_o_impreveduto_folletto> ;
@@ -90,7 +90,7 @@
     pribibo:hasNote "Estratto da «Il Menabò»"^^xsd:string ;
     pribibo:hasTitle "Una poesia"^^xsd:string ;
     pribibo:isAnnotated false ;
-    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/cp/cp_una_poesia_1963> .
+    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_una_poesia_1963> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/offprintitem/offprintitem_una_poesia_1963_bal_2> a pribibo:OffprintItem ;
     rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/work/work_o_impreveduto_folletto> ;
@@ -99,7 +99,7 @@
     pribibo:hasNote "Estratto da «Il Menabò»"^^xsd:string ;
     pribibo:hasTitle "Una poesia"^^xsd:string ;
     pribibo:isAnnotated false ;
-    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/cp/cp_una_poesia_1963> .
+    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_una_poesia_1963> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/offprintitem/offprintitem_viaggi_di_gulliver_1970_bal_1> a pribibo:OffprintItem ;
     rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/work/work_viaggi_di_gulliver> ;
@@ -108,7 +108,7 @@
     pribibo:hasNote "Estratto da Un augurio a Raffaele Mattioli"^^xsd:string ;
     pribibo:hasTitle "Viaggi di Gulliver cioè del Gaddus alcune battute per il progettato libro"^^xsd:string ;
     pribibo:isAnnotated false ;
-    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/cp/cp_viaggi_di_gulliver_1970> .
+    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_viaggi_di_gulliver_1970> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/offprintitem/offprintitem_viaggi_di_gulliver_1970_bal_2> a pribibo:OffprintItem ;
     rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/work/work_viaggi_di_gulliver> ;
@@ -117,7 +117,7 @@
     pribibo:hasNote "Estratto da Un augurio a Raffaele Mattioli"^^xsd:string ;
     pribibo:hasTitle "Viaggi di Gulliver cioè del Gaddus alcune battute per il progettato libro"^^xsd:string ;
     pribibo:isAnnotated false ;
-    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/cp/cp_viaggi_di_gulliver_1970> .
+    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_viaggi_di_gulliver_1970> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/offprintitem/offprintitem_viaggi_di_gulliver_1970_bal_3> a pribibo:OffprintItem ;
     rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/work/work_viaggi_di_gulliver> ;
@@ -126,7 +126,7 @@
     pribibo:hasNote "Estratto da Un augurio a Raffaele Mattioli"^^xsd:string ;
     pribibo:hasTitle "Viaggi di Gulliver cioè del Gaddus alcune battute per il progettato libro"^^xsd:string ;
     pribibo:isAnnotated false ;
-    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/cp/cp_viaggi_di_gulliver_1970> .
+    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_viaggi_di_gulliver_1970> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/offprintitem/offprintitem_viaggi_di_gulliver_1970_bal_4> a pribibo:OffprintItem ;
     rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/work/work_viaggi_di_gulliver> ;
@@ -135,7 +135,7 @@
     pribibo:hasNote "Estratto da Un augurio a Raffaele Mattioli"^^xsd:string ;
     pribibo:hasTitle "Viaggi di Gulliver cioè del Gaddus alcune battute per il progettato libro"^^xsd:string ;
     pribibo:isAnnotated false ;
-    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/cp/cp_viaggi_di_gulliver_1970> .
+    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_viaggi_di_gulliver_1970> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/offprintitem/offprintitem_viaggi_di_gulliver_1970_bal_5> a pribibo:OffprintItem ;
     rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/work/work_viaggi_di_gulliver> ;
@@ -144,7 +144,7 @@
     pribibo:hasNote "Estratto da Un augurio a Raffaele Mattioli"^^xsd:string ;
     pribibo:hasTitle "Viaggi di Gulliver cioè del Gaddus alcune battute per il progettato libro"^^xsd:string ;
     pribibo:isAnnotated false ;
-    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/cp/cp_viaggi_di_gulliver_1970> .
+    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_viaggi_di_gulliver_1970> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_la_repubblica_cultura> a pribibo:Periodical ;
     rdfs:label "La Repubblica - Cultura"^^xsd:string ;
@@ -358,7 +358,17 @@
     crm:P50_has_current_keeper <https://github.com/mod-bib/biblio-gad/ontology/actor/actor_bal> ;
     pribibo:hasIdentifier "volumeitem_a_1943_bal_1"^^xsd:string ;
     pribibo:hasTitle "Gli anni"^^xsd:string ;
-    pribibo:isAnnotated false .
+    pribibo:isAnnotated false ;
+    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_viaggio_delle_acque_1943>, 
+    <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_terra_lombarda_1943>, 
+    <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_spume_1943>, 
+    <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_del_duomo_di_como_1943>, 
+    <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_dalle_specchiere_dei_laghi_1943>, 
+    <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_carabattole_a_porta_ludovica_1943>,
+    <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_verso_teramo_1943>, 
+    <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_tecnica_e_poesia_1943>, 
+    <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_luomo_e_la_macchina_1943>, 
+    <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_anastomosi_1943> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_a_1943_bal_2> a pribibo:VolumeItem ;
     lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/ceg/ceg_a_1943> ;
@@ -366,7 +376,8 @@
     crm:P50_has_current_keeper <https://github.com/mod-bib/biblio-gad/ontology/actor/actor_bal> ;
     pribibo:hasIdentifier "volumeitem_a_1943_bal_2"^^xsd:string ;
     pribibo:hasTitle "Gli anni"^^xsd:string ;
-    pribibo:isAnnotated false .
+    pribibo:isAnnotated false ;
+    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_viaggio_delle_acque_1943>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_terra_lombarda_1943>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_spume_1943>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_del_duomo_di_como_1943>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_dalle_specchiere_dei_laghi_1943>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_carabattole_a_porta_ludovica_1943>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_verso_teramo_1943>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_tecnica_e_poesia_1943>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_luomo_e_la_macchina_1943>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_anastomosi_1943> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_a_1943_btm> a pribibo:VolumeItem ;
     lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/ceg/ceg_a_1943> ;
@@ -375,7 +386,8 @@
     pribibo:hasIdentifier "volumeitem_a_1943_btm"^^xsd:string ;
     pribibo:hasNote "Postille"^^xsd:string ;
     pribibo:hasTitle "Gli anni"^^xsd:string ;
-    pribibo:isAnnotated true .
+    pribibo:isAnnotated true ;
+    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_viaggio_delle_acque_1943>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_terra_lombarda_1943>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_spume_1943>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_del_duomo_di_como_1943>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_dalle_specchiere_dei_laghi_1943>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_carabattole_a_porta_ludovica_1943>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_verso_teramo_1943>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_tecnica_e_poesia_1943>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_luomo_e_la_macchina_1943>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_anastomosi_1943> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_cdu_1934_bal_1> a pribibo:VolumeItem ;
     lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/ceg/ceg_cdu_1934> ;
@@ -384,7 +396,8 @@
     pribibo:hasIdentifier "volumeitem_cdu_1934_bal_1"^^xsd:string ;
     pribibo:hasNote "Nota di possesso"^^xsd:string ;
     pribibo:hasTitle "Il castello di Udine"^^xsd:string ;
-    pribibo:isAnnotated true .
+    pribibo:isAnnotated true ;
+    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_tendo_al_mio_fine_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_elogio_di_alcuni_valentuomini_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_impossibilità_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_dal_castello_di_udine_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_compagni_di_prigionia_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_imagine_di_calvi_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_tirreno_in_crociera_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_dal_golfo_alletna_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_tripolitania_in_torpedone_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_sabbia_di_tripoli_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_approdo_alle_zattere_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_della_musica_milanese_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_fidanzata_di_elio_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_festa_delluva_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_chiesa_antica_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_fontanone_a_montorio_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_sibili_dentro_le_valli_1934> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_cdu_1934_bal_2> a pribibo:VolumeItem ;
     lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/ceg/ceg_cdu_1934> ;
@@ -392,7 +405,8 @@
     crm:P50_has_current_keeper <https://github.com/mod-bib/biblio-gad/ontology/actor/actor_bal> ;
     pribibo:hasIdentifier "volumeitem_cdu_1934_bal_2"^^xsd:string ;
     pribibo:hasTitle "Il castello di Udine"^^xsd:string ;
-    pribibo:isAnnotated false .
+    pribibo:isAnnotated false ;
+    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_tendo_al_mio_fine_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_elogio_di_alcuni_valentuomini_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_impossibilità_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_dal_castello_di_udine_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_compagni_di_prigionia_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_imagine_di_calvi_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_tirreno_in_crociera_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_dal_golfo_alletna_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_tripolitania_in_torpedone_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_sabbia_di_tripoli_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_approdo_alle_zattere_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_della_musica_milanese_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_fidanzata_di_elio_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_festa_delluva_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_chiesa_antica_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_fontanone_a_montorio_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_sibili_dentro_le_valli_1934> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_cdu_1934_bal_3> a pribibo:VolumeItem ;
     lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/ceg/ceg_cdu_1934> ;
@@ -400,7 +414,8 @@
     crm:P50_has_current_keeper <https://github.com/mod-bib/biblio-gad/ontology/actor/actor_bal> ;
     pribibo:hasIdentifier "volumeitem_cdu_1934_bal_3"^^xsd:string ;
     pribibo:hasTitle "Il castello di Udine"^^xsd:string ;
-    pribibo:isAnnotated false .
+    pribibo:isAnnotated false ;
+    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_tendo_al_mio_fine_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_elogio_di_alcuni_valentuomini_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_impossibilità_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_dal_castello_di_udine_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_compagni_di_prigionia_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_imagine_di_calvi_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_tirreno_in_crociera_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_dal_golfo_alletna_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_tripolitania_in_torpedone_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_sabbia_di_tripoli_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_approdo_alle_zattere_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_della_musica_milanese_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_fidanzata_di_elio_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_festa_delluva_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_chiesa_antica_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_fontanone_a_montorio_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_sibili_dentro_le_valli_1934> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_cdu_1934_btm> a pribibo:VolumeItem ;
     lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/ceg/ceg_cdu_1934> ;
@@ -408,16 +423,8 @@
     crm:P50_has_current_keeper <https://github.com/mod-bib/biblio-gad/ontology/actor/actor_btm> ;
     pribibo:hasIdentifier "volumeitem_cdu_1934_btm"^^xsd:string ;
     pribibo:hasTitle "Il castello di Udine"^^xsd:string ;
-    pribibo:isAnnotated false .
-
-<https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_centrale_1953_bal> a pribibo:VolumeItem ;
-    lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/ceg/ceg_la_centrale_di_cornigliano_1953> ;
-    rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/work/work_la_centrale_di_cornigliano> ;
-    crm:P50_has_current_keeper <https://github.com/mod-bib/biblio-gad/ontology/actor/actor_bal> ;
-    pribibo:hasIdentifier "volumeitem_centrale_1953_bal"^^xsd:string ;
-    pribibo:hasNote "Estratto da «Civiltà delle macchine»"^^xsd:string ;
-    pribibo:hasTitle "La centrale di Cornigliano"^^xsd:string ;
-    pribibo:isAnnotated false .
+    pribibo:isAnnotated false ;
+    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_tendo_al_mio_fine_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_elogio_di_alcuni_valentuomini_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_impossibilità_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_dal_castello_di_udine_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_compagni_di_prigionia_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_imagine_di_calvi_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_tirreno_in_crociera_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_dal_golfo_alletna_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_tripolitania_in_torpedone_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_sabbia_di_tripoli_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_approdo_alle_zattere_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_della_musica_milanese_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_fidanzata_di_elio_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_festa_delluva_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_chiesa_antica_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_fontanone_a_montorio_1934>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_sibili_dentro_le_valli_1934> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_ep_1967_bal> a pribibo:VolumeItem ;
     lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/ceg/ceg_ep_1967> ;
@@ -493,15 +500,6 @@
     pribibo:hasTitle "I littoriali del lavoro"^^xsd:string ;
     pribibo:isAnnotated false .
 
-<https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_i_nuovi_borghi_della_sicilia_rurale_bal> a pribibo:VolumeItem ;
-    lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/ceg/ceg_nuovi_borghi_della_sicilia_rurale_1941> ;
-    rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/work/work_i_nuovi_borghi_della_sicilia_rurale> ;
-    crm:P50_has_current_keeper <https://github.com/mod-bib/biblio-gad/ontology/actor/actor_bal> ;
-    pribibo:hasIdentifier "volumeitem_i_nuovi_borghi_della_sicilia_rurale_bal"^^xsd:string ;
-    pribibo:hasNote "Estratto da «Nuova Antologia»"^^xsd:string ;
-    pribibo:hasTitle "I nuovi borghi della Sicilia rurale"^^xsd:string ;
-    pribibo:isAnnotated false .
-
 <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_impianti_vaticano_1933_bal> a pribibo:VolumeItem ;
     lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/ceg/ceg_gli_impianti_termoelettrici_1933> ;
     rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/work/work_gli_impianti_termoelettrici_della_città_del_vaticano> ;
@@ -516,7 +514,8 @@
     crm:P50_has_current_keeper <https://github.com/mod-bib/biblio-gad/ontology/actor/actor_bal> ;
     pribibo:hasIdentifier "volumeitem_l'a_1943_bal"^^xsd:string ;
     pribibo:hasTitle "L'Adalgisa - Disegni milanesi"^^xsd:string ;
-    pribibo:isAnnotated true .
+    pribibo:isAnnotated true ;
+    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_notte_di_luna_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_quando_il_girolamo_ha_smesso_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_claudio_disimpara_a_vivere_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_quattro_figlie_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_strane_dicerie_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_i_ritagli_di_tempo_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_navi_approdano_al_parapagal_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_concerto_di_120_professori_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_al_parco_in_una_sera_di_maggio_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_ladalgisa_1944> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1944_btm> a pribibo:VolumeItem ;
     lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/ceg/ceg_la_1944> ;
@@ -525,7 +524,8 @@
     pribibo:hasIdentifier "volumeitem_l'a_1944_btm"^^xsd:string ;
     pribibo:hasNote "Postille per il tipografo"^^xsd:string ;
     pribibo:hasTitle "L'Adalgisa - Disegni milanesi"^^xsd:string ;
-    pribibo:isAnnotated true .
+    pribibo:isAnnotated true ;
+    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_notte_di_luna_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_quando_il_girolamo_ha_smesso_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_claudio_disimpara_a_vivere_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_quattro_figlie_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_strane_dicerie_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_i_ritagli_di_tempo_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_navi_approdano_al_parapagal_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_concerto_di_120_professori_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_al_parco_in_una_sera_di_maggio_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_ladalgisa_1944> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1945_bal> a pribibo:VolumeItem ;
     lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/ceg/ceg_la_1945> ;
@@ -533,7 +533,8 @@
     crm:P50_has_current_keeper <https://github.com/mod-bib/biblio-gad/ontology/actor/actor_bal> ;
     pribibo:hasIdentifier "volumeitem_l'a_1945_bal"^^xsd:string ;
     pribibo:hasTitle "L'Adalgisa - Disegni milanesi"^^xsd:string ;
-    pribibo:isAnnotated true .
+    pribibo:isAnnotated true ;
+    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_notte_di_luna_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_quando_il_girolamo_ha_smesso_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_claudio_disimpara_a_vivere_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_quattro_figlie_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_strane_dicerie_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_i_ritagli_di_tempo_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_navi_approdano_al_parapagal_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_concerto_di_120_professori_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_al_parco_in_una_sera_di_maggio_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_ladalgisa_1944> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1945_btm> a pribibo:VolumeItem ;
     lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/ceg/ceg_la_1945> ;
@@ -541,7 +542,8 @@
     crm:P50_has_current_keeper <https://github.com/mod-bib/biblio-gad/ontology/actor/actor_btm> ;
     pribibo:hasIdentifier "volumeitem_l'a_1945_btm"^^xsd:string ;
     pribibo:hasTitle "L'Adalgisa - Disegni milanesi"^^xsd:string ;
-    pribibo:isAnnotated false .
+    pribibo:isAnnotated false ;
+    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_notte_di_luna_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_quando_il_girolamo_ha_smesso_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_claudio_disimpara_a_vivere_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_quattro_figlie_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_strane_dicerie_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_i_ritagli_di_tempo_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_navi_approdano_al_parapagal_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_concerto_di_120_professori_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_al_parco_in_una_sera_di_maggio_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_ladalgisa_1944> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_mdf_1931_bal_1> a pribibo:VolumeItem ;
     lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/ceg/ceg_mdf_1931> ;
@@ -550,7 +552,8 @@
     pribibo:hasIdentifier "volumeitem_mdf_1931_bal_1"^^xsd:string ;
     pribibo:hasNote "Nota di possesso"^^xsd:string ;
     pribibo:hasTitle "La Madonna dei filosofi"^^xsd:string ;
-    pribibo:isAnnotated true .
+    pribibo:isAnnotated true ;
+    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_teatro_1931>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_manovre_1931>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_lortolano_di_rapallo_1931>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_preghiera_1931>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_certezza_1931>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_treno_celere_nellitalia_centrale_1931>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_lantica_basilica_1931>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_morte_di_puk_1931>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_sogno_ligure_1931>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_diario_di_bordo_1931>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_cinema_1931>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_madonna_dei_filosofi_1931> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_mdf_1931_bal_2> a pribibo:VolumeItem ;
     lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/ceg/ceg_mdf_1931> ;
@@ -559,7 +562,8 @@
     pribibo:hasIdentifier "volumeitem_mdf_1931_bal_2"^^xsd:string ;
     pribibo:hasNote "Nota di possesso"^^xsd:string ;
     pribibo:hasTitle "La Madonna dei filosofi"^^xsd:string ;
-    pribibo:isAnnotated true .
+    pribibo:isAnnotated true ;
+    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_teatro_1931>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_manovre_1931>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_lortolano_di_rapallo_1931>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_preghiera_1931>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_certezza_1931>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_treno_celere_nellitalia_centrale_1931>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_lantica_basilica_1931>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_morte_di_puk_1931>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_sogno_ligure_1931>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_diario_di_bordo_1931>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_cinema_1931>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_madonna_dei_filosofi_1931> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_mdf_1931_btm> a pribibo:VolumeItem ;
     lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/ceg/ceg_mdf_1931> ;
@@ -567,7 +571,8 @@
     crm:P50_has_current_keeper <https://github.com/mod-bib/biblio-gad/ontology/actor/actor_btm> ;
     pribibo:hasIdentifier "volumeitem_mdf_1931_btm"^^xsd:string ;
     pribibo:hasTitle "La Madonna dei filosofi"^^xsd:string ;
-    pribibo:isAnnotated false .
+    pribibo:isAnnotated false ;
+    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_teatro_1931>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_manovre_1931>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_lortolano_di_rapallo_1931>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_preghiera_1931>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_certezza_1931>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_treno_celere_nellitalia_centrale_1931>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_lantica_basilica_1931>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_morte_di_puk_1931>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_sogno_ligure_1931>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_diario_di_bordo_1931>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_cinema_1931>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_madonna_dei_filosofi_1931> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_mdi_1939_bal_1> a pribibo:VolumeItem ;
     lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/ceg/ceg_mdi_1939> ;
@@ -575,7 +580,8 @@
     crm:P50_has_current_keeper <https://github.com/mod-bib/biblio-gad/ontology/actor/actor_bal> ;
     pribibo:hasIdentifier "volumeitem_mdi_1939_bal_1"^^xsd:string ;
     pribibo:hasTitle "Le meraviglie d'Italia"^^xsd:string ;
-    pribibo:isAnnotated false .
+    pribibo:isAnnotated false ;
+    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_mattinata_ai_macelli_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_pianta_di_milano_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_mercato_di_frutta_e_verdura_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_ville_verso_ladda_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_alla_borsa_di_milano_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_nella_notte_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_cronaca_della_serata_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_casi_ed_uomini_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_una_tigre_nel_parco_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_sul_neptunia_1939_2>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_libello_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_ronda_al_castello_1939_2>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_frammento_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_da_buenos_aires_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_cantiere_nelle_solitudini_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_pozzo_numero_quattordici_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_funivia_della_neve_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_apologo_del_gran_sasso_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_fatti_e_miti_della_marsica_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_romanzo_giallo_nella_geologia_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_genti_e_terre_dabruzzo_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_le_tre_rose_di_collemaggio_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_dalle_mondine_in_risaia_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_carraria_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_carbone_dellarsa_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_arsia_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_sullalpe_di_marmo_1939> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_mdi_1939_bal_2> a pribibo:VolumeItem ;
     lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/ceg/ceg_mdi_1939> ;
@@ -583,7 +589,8 @@
     crm:P50_has_current_keeper <https://github.com/mod-bib/biblio-gad/ontology/actor/actor_bal> ;
     pribibo:hasIdentifier "volumeitem_mdi_1939_bal_2"^^xsd:string ;
     pribibo:hasTitle "Le meraviglie d'Italia"^^xsd:string ;
-    pribibo:isAnnotated false .
+    pribibo:isAnnotated false ;
+    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_mattinata_ai_macelli_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_pianta_di_milano_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_mercato_di_frutta_e_verdura_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_ville_verso_ladda_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_alla_borsa_di_milano_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_nella_notte_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_cronaca_della_serata_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_casi_ed_uomini_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_una_tigre_nel_parco_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_sul_neptunia_1939_2>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_libello_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_ronda_al_castello_1939_2>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_frammento_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_da_buenos_aires_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_cantiere_nelle_solitudini_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_pozzo_numero_quattordici_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_funivia_della_neve_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_apologo_del_gran_sasso_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_fatti_e_miti_della_marsica_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_romanzo_giallo_nella_geologia_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_genti_e_terre_dabruzzo_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_le_tre_rose_di_collemaggio_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_dalle_mondine_in_risaia_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_carraria_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_carbone_dellarsa_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_arsia_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_sullalpe_di_marmo_1939> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_mdi_1939_btm> a pribibo:VolumeItem ;
     lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/ceg/ceg_mdi_1939> ;
@@ -591,7 +598,8 @@
     crm:P50_has_current_keeper <https://github.com/mod-bib/biblio-gad/ontology/actor/actor_bal> ;
     pribibo:hasIdentifier "volumeitem_mdi_1939_btm"^^xsd:string ;
     pribibo:hasTitle "Le meraviglie d'Italia"^^xsd:string ;
-    pribibo:isAnnotated false .
+    pribibo:isAnnotated false ;
+    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_mattinata_ai_macelli_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_pianta_di_milano_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_mercato_di_frutta_e_verdura_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_ville_verso_ladda_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_alla_borsa_di_milano_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_nella_notte_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_cronaca_della_serata_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_casi_ed_uomini_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_una_tigre_nel_parco_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_sul_neptunia_1939_2>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_libello_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_ronda_al_castello_1939_2>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_frammento_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_da_buenos_aires_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_cantiere_nelle_solitudini_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_pozzo_numero_quattordici_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_funivia_della_neve_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_apologo_del_gran_sasso_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_fatti_e_miti_della_marsica_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_romanzo_giallo_nella_geologia_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_genti_e_terre_dabruzzo_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_le_tre_rose_di_collemaggio_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_dalle_mondine_in_risaia_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_carraria_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_carbone_dellarsa_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_arsia_1939>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_sullalpe_di_marmo_1939> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_mdi_1964_bal> a pribibo:VolumeItem ;
     lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/ceg/ceg_mdi-a_1964> ;
@@ -599,16 +607,8 @@
     crm:P50_has_current_keeper <https://github.com/mod-bib/biblio-gad/ontology/actor/actor_bal> ;
     pribibo:hasIdentifier "volumeitem_mdi_1964_bal"^^xsd:string ;
     pribibo:hasTitle "Le meraviglie d'Italia"^^xsd:string ;
-    pribibo:isAnnotated false .
-
-<https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_mostra_leonardesca_1939> a pribibo:VolumeItem ;
-    lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/ceg/ceg_la_mostra_leonardesca_di_milano_1939> ;
-    rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/work/work_la_mostra_leonardesca> ;
-    crm:P50_has_current_keeper <https://github.com/mod-bib/biblio-gad/ontology/actor/actor_bal> ;
-    pribibo:hasIdentifier "volumeitem_mostra_leonardesca_1939"^^xsd:string ;
-    pribibo:hasNote "Estratto da «Nuova Antologia»"^^xsd:string ;
-    pribibo:hasTitle "La «Mostra leonardesca» di Milano"^^xsd:string ;
-    pribibo:isAnnotated false .
+    pribibo:isAnnotated false ;
+    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_una_tigre_nel_parco_1964>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_dalle_specchiere_dei_laghi_1964>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_da_buenos_aires_1964>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_cantiere_nelle_solitudini_1964>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_pozzo_numero_quattordici_1964>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_genti_e_terre_dabruzzo_1964>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_verso_teramo_1964>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_le_tre_rose_di_collemaggio_1964>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_romanzo_giallo_nella_geologia_1964>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_viaggio_delle_acque_1964>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_spume_1964>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_terra_lombarda_1964>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_ronda_al_castello_1964>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_nella_notte_1964>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_frammento_1964>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_del_duomo_di_como_1964>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_petrarca_a_milano_1964>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_libello_1964>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_nostra_casa_si_trasforma_1964>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_mattinata_ai_macelli_1964>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_alla_borsa_di_milano_1964>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_luomo_e_la_macchina_1964>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_alla_fiera_di_milano_1964>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_carabattole_a_porta_ludovica_1964>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_mercato_di_frutta_e_verdura_1964>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_risotto_patrio_1964>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_mostra_leonardesca_di_milano_1964>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_per_un_barbiere_1964>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_petrarca_a_milano_1964>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_anastomosi_1964> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_ndf_1953_bal> a pribibo:VolumeItem ;
     lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/ceg/ceg_ndf_1953> ;
@@ -632,7 +632,8 @@
     crm:P50_has_current_keeper <https://github.com/mod-bib/biblio-gad/ontology/actor/actor_bal> ;
     pribibo:hasIdentifier "volumeitem_novella_seconda_1970_bal"^^xsd:string ;
     pribibo:hasTitle "Novella seconda"^^xsd:string ;
-    pribibo:isAnnotated false .
+    pribibo:isAnnotated false ;
+    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_dejanira_classis_1971>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_casa_1971>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_notte_di_luna_1971> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_plf_1952_bal_1> a pribibo:VolumeItem ;
     lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/ceg/ceg_plf_1952> ;
@@ -667,69 +668,6 @@
     pribibo:hasNote "Data autografa"^^xsd:string ;
     pribibo:hasTitle "I sogni e la folgore"^^xsd:string ;
     pribibo:isAnnotated true .
-
-<https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_una_poesia_1963_bal_1> a pribibo:VolumeItem ;
-    lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/ceg/ceg_una_poesia_1963> ;
-    rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/work/work_o_impreveduto_folletto> ;
-    crm:P50_has_current_keeper <https://github.com/mod-bib/biblio-gad/ontology/actor/actor_bal> ;
-    pribibo:hasIdentifier "volumeitem_una_poesia_1963_bal_1"^^xsd:string ;
-    pribibo:hasNote "Estratto da «Il Menabò»"^^xsd:string ;
-    pribibo:hasTitle "Una poesia"^^xsd:string ;
-    pribibo:isAnnotated false .
-
-<https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_una_poesia_1963_bal_2> a pribibo:VolumeItem ;
-    lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/ceg/ceg_una_poesia_1963> ;
-    rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/work/work_o_impreveduto_folletto> ;
-    crm:P50_has_current_keeper <https://github.com/mod-bib/biblio-gad/ontology/actor/actor_bal> ;
-    pribibo:hasIdentifier "volumeitem_una_poesia_1963_bal_2"^^xsd:string ;
-    pribibo:hasNote "Estratto da «Il Menabò»"^^xsd:string ;
-    pribibo:hasTitle "Una poesia"^^xsd:string ;
-    pribibo:isAnnotated false .
-
-<https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_viaggi_di_gulliver_1970_bal_1> a pribibo:VolumeItem ;
-    lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/ceg/ceg_viaggi_di_gulliver_1970> ;
-    rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/work/work_viaggi_di_gulliver> ;
-    crm:P50_has_current_keeper <https://github.com/mod-bib/biblio-gad/ontology/actor/actor_bal> ;
-    pribibo:hasIdentifier "volumeitem_viaggi_di_gulliver_1970_bal_1"^^xsd:string ;
-    pribibo:hasNote "Estratto da Un augurio a Raffaele Mattioli"^^xsd:string ;
-    pribibo:hasTitle "Viaggi di Gulliver cioè del Gaddus alcune battute per il progettato libro"^^xsd:string ;
-    pribibo:isAnnotated false .
-
-<https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_viaggi_di_gulliver_1970_bal_2> a pribibo:VolumeItem ;
-    lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/ceg/ceg_viaggi_di_gulliver_1970> ;
-    rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/work/work_viaggi_di_gulliver> ;
-    crm:P50_has_current_keeper <https://github.com/mod-bib/biblio-gad/ontology/actor/actor_bal> ;
-    pribibo:hasIdentifier "volumeitem_viaggi_di_gulliver_1970_bal_2"^^xsd:string ;
-    pribibo:hasNote "Estratto da Un augurio a Raffaele Mattioli"^^xsd:string ;
-    pribibo:hasTitle "Viaggi di Gulliver cioè del Gaddus alcune battute per il progettato libro"^^xsd:string ;
-    pribibo:isAnnotated false .
-
-<https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_viaggi_di_gulliver_1970_bal_3> a pribibo:VolumeItem ;
-    lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/ceg/ceg_viaggi_di_gulliver_1970> ;
-    rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/work/work_viaggi_di_gulliver> ;
-    crm:P50_has_current_keeper <https://github.com/mod-bib/biblio-gad/ontology/actor/actor_bal> ;
-    pribibo:hasIdentifier "volumeitem_viaggi_di_gulliver_1970_bal_3"^^xsd:string ;
-    pribibo:hasNote "Estratto da Un augurio a Raffaele Mattioli"^^xsd:string ;
-    pribibo:hasTitle "Viaggi di Gulliver cioè del Gaddus alcune battute per il progettato libro"^^xsd:string ;
-    pribibo:isAnnotated false .
-
-<https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_viaggi_di_gulliver_1970_bal_4> a pribibo:VolumeItem ;
-    lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/ceg/ceg_viaggi_di_gulliver_1970> ;
-    rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/work/work_viaggi_di_gulliver> ;
-    crm:P50_has_current_keeper <https://github.com/mod-bib/biblio-gad/ontology/actor/actor_bal> ;
-    pribibo:hasIdentifier "volumeitem_viaggi_di_gulliver_1970_bal_4"^^xsd:string ;
-    pribibo:hasNote "Estratto da Un augurio a Raffaele Mattioli"^^xsd:string ;
-    pribibo:hasTitle "Viaggi di Gulliver cioè del Gaddus alcune battute per il progettato libro"^^xsd:string ;
-    pribibo:isAnnotated false .
-
-<https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_viaggi_di_gulliver_1970_bal_5> a pribibo:VolumeItem ;
-    lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/ceg/ceg_viaggi_di_gulliver_1970> ;
-    rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/work/work_viaggi_di_gulliver> ;
-    crm:P50_has_current_keeper <https://github.com/mod-bib/biblio-gad/ontology/actor/actor_bal> ;
-    pribibo:hasIdentifier "volumeitem_viaggi_di_gulliver_1970_bal_5"^^xsd:string ;
-    pribibo:hasNote "Estratto da Un augurio a Raffaele Mattioli"^^xsd:string ;
-    pribibo:hasTitle "Viaggi di Gulliver cioè del Gaddus alcune battute per il progettato libro"^^xsd:string ;
-    pribibo:isAnnotated false .
 
 <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_vlc_1961_bal_1> a pribibo:VolumeItem ;
     lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/ceg/ceg_vlc_1961> ;
