@@ -36,13 +36,13 @@ body {
 }
 a {
     cursor: pointer;
-    color: var(--body-complementary-light);
+    color: #426f6f;
     /* text-decoration: underline; */
 }
 a:hover {
     text-decoration: none;
     font-weight: bold;
-    color: var(--body-complementary-light);
+    color: #426f6f;
 }
 p {
     text-align: justify;
@@ -327,6 +327,10 @@ nav a:hover {
     font-size: small;
 }
 
+.level-1-li, .level-2-li, .level-3-li {
+    margin-top: 0.8em;
+}
+
 .level-2-li {
     padding-left: 30px;
 }
@@ -352,7 +356,7 @@ nav a:hover {
 }
 
 .rel-terms {
-    color:rgb(20, 59, 138);
+    color: #4f2f4f;
     font-weight: bold;
 }
 
@@ -371,7 +375,7 @@ nav a:hover {
 }
 
 .cq-box > p:first-child {
-    color: darkslategray;
+    color: #2f4f4f;
     padding-top: 0.5em;
     font-size: x-large;
 }
