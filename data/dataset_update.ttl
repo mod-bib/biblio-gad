@@ -36918,7 +36918,8 @@
     pribibo:hasCompositionDateTo "ante 21/07/1945"^^xsd:string ;
     pribibo:hasIdentifier "expression_l'a_seconda_edizione"^^xsd:string ;
     pribibo:hasNote "Testo della seconda edizione (Le Monnier 1945). Espunzione di Notte di luna e dei racconti tratti dalla Cognizione del dolore"^^xsd:string ;
-    pribibo:hasTitle "L'Adalgisa - Disegni milanesi"^^xsd:string .
+    pribibo:hasTitle "L'Adalgisa - Disegni milanesi"^^xsd:string ;
+    lrmoo:R5_has_component <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_quando_il_girolamo_ha_smesso_seconda_edizione>, <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_claudio_disimpara_a_vivere_seconda_edizione>, <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_quattro_figlie_seconda_edizione>, <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_i_ritagli_di_tempo_seconda_edizione>, <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_un_concerto_di_120_professori_seconda_edizione>, <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_ladalgisa_seconda_edizione> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_illustrazione_italiana> a pribibo:Periodical ;
     rdfs:label "L'Illustrazione italiana"^^xsd:string ;
@@ -37134,7 +37135,8 @@
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_al_parco_in_una_sera_di_maggio_1988>,
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_al_parco_in_una_sera_di_maggio_2012>,
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_benignità_1943> ;
-    pribibo:hasTitle "Al Parco, in una sera di maggio"^^xsd:string .
+    pribibo:hasTitle "Al Parco, in una sera di maggio"^^xsd:string ;
+    pribibo:hasSourceWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_fulmine> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/work/work_arte_del_belli> a lrmoo:F1_Work ;
     lrmoo:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_arte_del_belli_periodico>,
@@ -37271,7 +37273,8 @@
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_concerto_di_120_professori_1955>,
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_concerto_di_120_professori_1988>,
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_concerto_di_120_professori_2012> ;
-    pribibo:hasTitle "Un «concerto» di centoventi professori"^^xsd:string .
+    pribibo:hasTitle "Un «concerto» di centoventi professori"^^xsd:string ;
+    pribibo:hasSourceWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_fulmine> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/work/work_un_inchino_rispettoso> a lrmoo:F1_Work ;
     lrmoo:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_un_inchino_rispettoso_ag>,
@@ -37883,7 +37886,8 @@
     pribibo:hasCompositionDateTo "ante 22/12/1943"^^xsd:string ;
     pribibo:hasIdentifier "expression_l'a_princeps"^^xsd:string ;
     pribibo:hasNote "Testo della prima edizione (Le Monnier 1944)"^^xsd:string ;
-    pribibo:hasTitle "L'Adalgisa - Disegni milanesi"^^xsd:string .
+    pribibo:hasTitle "L'Adalgisa - Disegni milanesi"^^xsd:string ;
+    lrmoo:R5_has_component <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_notte_di_luna_princeps>, <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_quando_il_girolamo_ha_smesso_princeps>, <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_claudio_disimpara_a_vivere_princeps>, <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_quattro_figlie_princeps>, <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_strane_dicerie_princeps>, <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_i_ritagli_di_tempo_princeps>, <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_navi_approdano_al_parapagal_princeps>, <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_un_concerto_di_120_professori_princeps>, <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_al_parco_in_una_sera_di_maggio_princeps>, <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_ladalgisa_princeps> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/publishinghouse/publishinghouse_garzanti> a pribibo:PublishingHouse ;
     rdfs:label "Garzanti"^^xsd:string ;
@@ -37995,7 +37999,8 @@
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_ladalgisa_1955>,
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_ladalgisa_1988>,
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_ladalgisa_2012> ;
-    pribibo:hasTitle "L'Adalgisa"^^xsd:string .
+    pribibo:hasTitle "L'Adalgisa"^^xsd:string ;
+    pribibo:hasSourceWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_fulmine> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_a> a lrmoo:F2_Expression ;
     lrmoo:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_a> ;
@@ -38111,7 +38116,8 @@
     pribibo:hasCompositionDateTo "ante 12/1955"^^xsd:string ;
     pribibo:hasIdentifier "expression_l'a_sf"^^xsd:string ;
     pribibo:hasNote "Testo dell'edizione (Einaudi 1955). Vengono reintrodotti i racconti espunti nell'edizione Le Monnier 1945"^^xsd:string ;
-    pribibo:hasTitle "L'Adalgisa - Disegni milanesi"^^xsd:string .
+    pribibo:hasTitle "L'Adalgisa - Disegni milanesi"^^xsd:string ;
+    lrmoo:R5_has_component <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_notte_di_luna_sf>, <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_quando_il_girolamo_ha_smesso_sf>, <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_claudio_disimpara_a_vivere_sf>, <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_quattro_figlie_sf>, <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_strane_dicerie_sf>, <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_i_ritagli_di_tempo_sf>, <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_navi_approdano_al_parapagal_sf>, <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_un_concerto_di_120_professori_sf>, <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_al_parco_in_una_sera_di_maggio_sf>, <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_ladalgisa_sf> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/periodical/periodical_fiera_letteraria> a pribibo:Periodical ;
     rdfs:label "La fiera letteraria"^^xsd:string ;
