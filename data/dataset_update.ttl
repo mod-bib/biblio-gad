@@ -33158,7 +33158,8 @@
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_notte_di_luna_1988>,
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_notte_di_luna_2012> ;
     pribibo:hasSourceWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_ri> ;
-    pribibo:hasTitle "Notte di luna"^^xsd:string .
+    pribibo:hasTitle "Notte di luna"^^xsd:string ;
+    rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1943_bal>, <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1944_btm> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/work/work_notte_di_luna_2> a lrmoo:F1_Work ;
     schema1:genre <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_racconto> ;
@@ -35839,7 +35840,8 @@
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_navi_approdano_al_parapagal_1988>,
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_navi_approdano_al_parapagal_2012> ;
     pribibo:hasSourceWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_cdd> ;
-    pribibo:hasTitle "Navi approdano al Parapagàl"^^xsd:string .
+    pribibo:hasTitle "Navi approdano al Parapagàl"^^xsd:string ;
+    rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1943_bal>, <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1944_btm> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/work/work_nord_sud_ancora> a lrmoo:F1_Work ;
     lrmoo:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_nord_sud_ancora> ;
@@ -35908,7 +35910,8 @@
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_strane_dicerie_1988>,
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_strane_dicerie_2012> ;
     pribibo:hasSourceWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_cdd> ;
-    pribibo:hasTitle "Strane dicerie contristano i Bertoloni"^^xsd:string .
+    pribibo:hasTitle "Strane dicerie contristano i Bertoloni"^^xsd:string ;
+    rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1943_bal>, <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1944_btm> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/work/work_un_testimone> a lrmoo:F1_Work ;
     lrmoo:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_un_testimone> ;
@@ -37136,7 +37139,8 @@
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_al_parco_in_una_sera_di_maggio_2012>,
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_benignità_1943> ;
     pribibo:hasTitle "Al Parco, in una sera di maggio"^^xsd:string ;
-    pribibo:hasSourceWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_fulmine> .
+    pribibo:hasSourceWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_fulmine> ;
+    rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1943_bal>, <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1944_btm>, <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1945_bal> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/work/work_arte_del_belli> a lrmoo:F1_Work ;
     lrmoo:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_arte_del_belli_periodico>,
@@ -37183,7 +37187,8 @@
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_claudio_disimpara_a_vivere_1955>,
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_claudio_disimpara_a_vivere_1988>,
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_claudio_disimpara_a_vivere_2012> ;
-    pribibo:hasTitle "Claudio disimpara a vivere"^^xsd:string .
+    pribibo:hasTitle "Claudio disimpara a vivere"^^xsd:string ;
+    rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1943_bal>, <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1944_btm>, <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1945_bal> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/work/work_il_club_delle_ombre> a lrmoo:F1_Work ;
     lrmoo:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_club_delle_ombre_periodico_1>,
@@ -37257,7 +37262,8 @@
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_quattro_figlie_1955>,
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_quattro_figlie_1988>,
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_quattro_figlie_2012> ;
-    pribibo:hasTitle "Quattro figlie ebbe e ciascuna regina"^^xsd:string .
+    pribibo:hasTitle "Quattro figlie ebbe e ciascuna regina"^^xsd:string ;
+    rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1943_bal>, <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1944_btm>, <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1945_bal> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/work/work_un_concerto_di_centoventi_professori> a lrmoo:F1_Work ;
     lrmoo:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_un_concerto_di_120_professori_periodico>,
@@ -37274,7 +37280,8 @@
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_concerto_di_120_professori_1988>,
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_concerto_di_120_professori_2012> ;
     pribibo:hasTitle "Un «concerto» di centoventi professori"^^xsd:string ;
-    pribibo:hasSourceWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_fulmine> .
+    pribibo:hasSourceWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_fulmine> ;
+    rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1943_bal>, <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1944_btm>, <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1945_bal> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/work/work_un_inchino_rispettoso> a lrmoo:F1_Work ;
     lrmoo:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_un_inchino_rispettoso_ag>,
@@ -37711,7 +37718,8 @@
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_quando_il_girolamo_ha_smesso_1988>,
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_quando_il_girolamo_ha_smesso_2012> ;
     pribibo:hasSourceWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_fulmine> ;
-    pribibo:hasTitle "Quando il Girolamo ha smesso…."^^xsd:string .
+    pribibo:hasTitle "Quando il Girolamo ha smesso…."^^xsd:string ;
+    rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1943_bal>, <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1944_btm>, <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1945_bal> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/work/work_ri> a lrmoo:F1_Work ;
     lrmoo:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_ri> ;
@@ -37980,7 +37988,8 @@
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_i_ritagli_di_tempo_1988>,
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_i_ritagli_di_tempo_2012> ;
     pribibo:hasSourceWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_fulmine> ;
-    pribibo:hasTitle "I ritagli di tempo"^^xsd:string .
+    pribibo:hasTitle "I ritagli di tempo"^^xsd:string ;
+    rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1943_bal>, <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1944_btm>, <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1945_bal> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/work/work_ladalgisa> a lrmoo:F1_Work ;
     lrmoo:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_ladalgisa_primato>,
@@ -38000,7 +38009,8 @@
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_ladalgisa_1988>,
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_ladalgisa_2012> ;
     pribibo:hasTitle "L'Adalgisa"^^xsd:string ;
-    pribibo:hasSourceWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_fulmine> .
+    pribibo:hasSourceWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_fulmine> ;
+    rdai:P40069_has_related_work_of_item <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1943_bal>, <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1944_btm>, <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1945_bal>, <https://github.com/mod-bib/biblio-gad/ontology/issueitem/issueitem_tesoretto_1941_19_btm> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_a> a lrmoo:F2_Expression ;
     lrmoo:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_a> ;
