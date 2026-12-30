@@ -30743,7 +30743,8 @@
     pribibo:hasIdentifier "work_le_genti"^^xsd:string ;
     pribibo:hasPublicationComponent <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_le_genti_2003>,
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_le_genti_2016> ;
-    pribibo:hasTitle "Le genti"^^xsd:string .
+    pribibo:hasTitle "Le genti"^^xsd:string ;
+    pribibo:hasSourceWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_ep> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/work/work_le_marie_luise_e_la_eziologia_del_loro_patriottaggio_verbale> a lrmoo:F1_Work ;
     lrmoo:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_le_marie_luise> ;
@@ -30751,7 +30752,8 @@
     pribibo:hasIdentifier "work_le_marie_luise_e_la_eziologia_del_loro_patriottaggio_verbale"^^xsd:string ;
     pribibo:hasPublicationComponent <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_le_marie_luise_2003>,
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_le_marie_luise_2016> ;
-    pribibo:hasTitle "Le Marie Luise e la eziologia del loro patriottaggio verbale"^^xsd:string .
+    pribibo:hasTitle "Le Marie Luise e la eziologia del loro patriottaggio verbale"^^xsd:string ;
+    pribibo:hasSourceWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_ep> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/work/work_le_risorse_minerarie_del_territorio_etiopico> a lrmoo:F1_Work ;
     lrmoo:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_le_risorse_minerarie_periodico> ;
@@ -33242,7 +33244,8 @@
     pribibo:hasPublicationComponent <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_teatro_patriottico_anno_xx_1945>,
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_teatro_patriottico_anno_xx_1991>,
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_teatro_patriottico_anno_xx_2016> ;
-    pribibo:hasTitle "Teatro patriottico anno XX"^^xsd:string .
+    pribibo:hasTitle "Teatro patriottico anno XX"^^xsd:string ;
+    pribibo:hasSourceWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_ep> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/work/work_tecchi_idilli_moravi> a lrmoo:F1_Work ;
     lrmoo:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_tecchi_idilli_moravi> ;
@@ -33604,7 +33607,7 @@
 <https://github.com/mod-bib/biblio-gad/ontology/work/work_alla_fiera_di_milano> a lrmoo:F1_Work ;
     lrmoo:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_alla_fiera_di_milano_mdi-a>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_alla_fiera_di_milano_vlc> ;
-    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_vlc> ;
+    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_vlc>, <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi-a> ;
     schema1:genre <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_prosa> ;
     pribibo:hasIdentifier "work_alla_fiera_di_milano"^^xsd:string ;
     pribibo:hasPublicationComponent <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_alla_fiera_di_milano_1961>,
@@ -34706,7 +34709,7 @@
 <https://github.com/mod-bib/biblio-gad/ontology/work/work_frammento> a lrmoo:F1_Work ;
     lrmoo:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_frammento_sostando_mdi>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_frammento_sostando_mdi-a> ;
-    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi> ;
+    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi>, <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi-a> ;
     schema1:genre <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_prosa> ;
     pribibo:hasIdentifier "work_frammento"^^xsd:string ;
     pribibo:hasPublicationComponent <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_frammento_1939>,
@@ -35601,7 +35604,8 @@
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1955_c>,
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_1956_d>,
         <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_libro_delle_furie_2016> ;
-    pribibo:hasTitle "Il libro delle furie"^^xsd:string .
+    pribibo:hasTitle "Il libro delle furie"^^xsd:string ;
+    pribibo:hasSourceWork <https://github.com/mod-bib/biblio-gad/ontology/work/work_ep> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/work/work_il_mondo_comè> a lrmoo:F1_Work ;
     lrmoo:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_il_mondo_comè> ;
@@ -36330,7 +36334,7 @@
     lrmoo:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_libello_mdi>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_libello_mdi-a>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_libello_periodico> ;
-    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi> ;
+    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi>, <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi-a> ;
     schema1:genre <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_prosa> ;
     pribibo:hasIdentifier "work_libello"^^xsd:string ;
     pribibo:hasPublicationComponent <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_libello_1938>,
@@ -36380,7 +36384,7 @@
     lrmoo:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_luomo_e_la_macchina_a>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_luomo_e_la_macchina_mdi-a>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_luomo_e_la_macchina_periodico> ;
-    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_a> ;
+    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_a>, <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi-a> ;
     schema1:genre <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_prosa> ;
     pribibo:hasIdentifier "work_l'uomo_e_la_macchina"^^xsd:string ;
     pribibo:hasPublicationComponent <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_luomo_e_la_macchina_1940>,
@@ -36432,7 +36436,7 @@
     lrmoo:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_ronda_al_castello_mdi>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_ronda_al_castello_mdi-a>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_ronda_al_castello_tesoretto> ;
-    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi> ;
+    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi>, <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi-a> ;
     schema1:genre <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_racconto> ;
     pribibo:hasIdentifier "work_ronda_al_castello"^^xsd:string ;
     pribibo:hasPublicationComponent <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_ronda_al_castello_1939_1>,
@@ -36485,7 +36489,7 @@
     lrmoo:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_un_romanzo_giallo_nella_geologia_mdi>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_un_romanzo_giallo_nella_geologia_mdi-a>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_un_romanzo_giallo_nella_geologia_periodico> ;
-    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi> ;
+    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi>, <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi-a> ;
     schema1:genre <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_prosa> ;
     pribibo:hasIdentifier "work_un_romanzo_giallo_nella_geologia"^^xsd:string ;
     pribibo:hasPublicationComponent <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_romanzo_giallo_nella_geologia_1934>,
@@ -36512,7 +36516,7 @@
     lrmoo:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_una_tigre_al_parco_mdi>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_una_tigre_al_parco_mdi-a>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_una_tigre_al_parco_periodico> ;
-    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi> ;
+    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi>, <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi-a> ;
     schema1:genre <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_racconto> ;
     pribibo:hasIdentifier "work_una_tigre_nel_parco"^^xsd:string ;
     pribibo:hasPublicationComponent <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_una_tigre_al_parco_1936>,
@@ -36675,7 +36679,7 @@
     lrmoo:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_genti_e_terre_dabruzzo_mdi>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_genti_e_terre_dabruzzo_mdi-a>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_genti_e_terre_dabruzzo_periodico> ;
-    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi> ;
+    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi>, <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi-a> ;
     schema1:genre <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_prosa> ;
     pribibo:hasIdentifier "work_genti_e_terre_d'abruzzo"^^xsd:string ;
     pribibo:hasPublicationComponent <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_genti_e_terre_dabruzzo_1935>,
@@ -36715,7 +36719,7 @@
     lrmoo:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_il_petrarca_a_milano_mdi-a>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_il_petrarca_a_milano_periodico>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_il_petrarca_a_milano_vlc> ;
-    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_vlc> ;
+    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_vlc>, <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi-a> ;
     schema1:genre <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_prosa> ;
     pribibo:hasIdentifier "work_il_petrarca_a_milano"^^xsd:string ;
     pribibo:hasPublicationComponent <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_petrarca_a_milano_1959>,
@@ -36796,7 +36800,7 @@
     lrmoo:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_nella_notte_mdi>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_nella_notte_mdi-a>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_nella_notte_periodico_1> ;
-    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi> ;
+    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi>, <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi-a> ;
     schema1:genre <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_prosa> ;
     pribibo:hasIdentifier "work_nella_notte"^^xsd:string ;
     pribibo:hasPublicationComponent <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_nella_notte_1936>,
@@ -36881,7 +36885,7 @@
     lrmoo:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_un_cantiere_nelle_solitudini_giorno>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_un_cantiere_nelle_solitudini_mdi>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_un_cantiere_nelle_solitudini_periodico> ;
-    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi> ;
+    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi>, <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi-a> ;
     schema1:genre <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_prosa> ;
     pribibo:hasIdentifier "work_un_cantiere_nelle_solitudini"^^xsd:string ;
     pribibo:hasPublicationComponent <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_cantiere_nelle_solitudini_1934>,
@@ -36966,7 +36970,7 @@
     lrmoo:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_da_buenos_aires_mdi>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_da_buenos_aires_mdi-a>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_da_buenos_aires_periodico> ;
-    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi> ;
+    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi> , <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi-a> ;
     schema1:genre <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_prosa> ;
     pribibo:hasIdentifier "work_da_buenos_aires_a_resistencia"^^xsd:string ;
     pribibo:hasPublicationComponent <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_da_buenos_aires_1934>,
@@ -37080,7 +37084,7 @@
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_verso_teramo_mdi-a>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_verso_teramo_vlc> ;
     lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_a>,
-        <https://github.com/mod-bib/biblio-gad/ontology/work/work_vlc> ;
+        <https://github.com/mod-bib/biblio-gad/ontology/work/work_vlc>, <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi-a> ;
     schema1:genre <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_prosa> ;
     pribibo:hasIdentifier "work_verso_teramo"^^xsd:string ;
     pribibo:hasPublicationComponent <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_verso_teramo_1943>,
@@ -37227,7 +37231,7 @@
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_pianta_di_milano_mdi>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_pianta_di_milano_mdi-a>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_pianta_di_milano_periodico> ;
-    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi> ;
+    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi>, <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi-a> ;
     schema1:genre <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_prosa> ;
     pribibo:hasIdentifier "work_pianta_di_milano_decoro_dei_palazzi"^^xsd:string ;
     pribibo:hasPublicationComponent <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_pianta_di_milano_1936>,
@@ -37306,7 +37310,7 @@
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_mattinata_ai_macelli_periodico_1>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_mattinata_ai_macelli_periodico_2>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_mattinata_ai_macelli_princeps> ;
-    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi> ;
+    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi>, <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi-a> ;
     schema1:genre <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_prosa> ;
     pribibo:hasIdentifier "work_una_mattinata_ai_macelli"^^xsd:string ;
     pribibo:hasPublicationComponent <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_mattinata_ai_macelli_1934>,
@@ -37461,7 +37465,7 @@
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_anastomosi_periodico>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_anastomosi_vlc> ;
     lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_a>,
-        <https://github.com/mod-bib/biblio-gad/ontology/work/work_vlc> ;
+        <https://github.com/mod-bib/biblio-gad/ontology/work/work_vlc>, <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi-a> ;
     schema1:genre <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_prosa> ;
     pribibo:hasIdentifier "work_anastomosi"^^xsd:string ;
     pribibo:hasPublicationComponent <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_anastomosi_1940>,
@@ -37479,7 +37483,7 @@
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_carabattole_a_porta_ludovica_vlc>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_fiera_a_milano_periodico> ;
     lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_a>,
-        <https://github.com/mod-bib/biblio-gad/ontology/work/work_vlc> ;
+        <https://github.com/mod-bib/biblio-gad/ontology/work/work_vlc>, <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi-a> ;
     schema1:genre <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_prosa> ;
     pribibo:hasIdentifier "work_carabattole_a_porta_ludovica"^^xsd:string ;
     pribibo:hasPublicationComponent <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_carabattole_a_porta_ludovica_1943>,
@@ -37497,7 +37501,7 @@
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_dalle_specchiere_dei_laghi_periodico>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_dalle_specchiere_dei_laghi_vlc> ;
     lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_a>,
-        <https://github.com/mod-bib/biblio-gad/ontology/work/work_vlc> ;
+        <https://github.com/mod-bib/biblio-gad/ontology/work/work_vlc>, <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi-a> ;
     schema1:genre <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_prosa> ;
     pribibo:hasIdentifier "work_dalle_specchiere_dei_laghi"^^xsd:string ;
     pribibo:hasPublicationComponent <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_dalle_specchiere_dei_laghi_1941>,
@@ -37515,7 +37519,7 @@
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_del_duomo_di_como_vlc>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_sul_duomo_di_como_periodico> ;
     lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_a>,
-        <https://github.com/mod-bib/biblio-gad/ontology/work/work_vlc> ;
+        <https://github.com/mod-bib/biblio-gad/ontology/work/work_vlc>, <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi-a> ;
     schema1:genre <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_prosa> ;
     pribibo:hasIdentifier "work_del_duomo_di_como"^^xsd:string ;
     pribibo:hasPublicationComponent <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_del_duomo_di_como_1943>,
@@ -37533,7 +37537,7 @@
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_il_pozzo_numero_quattordici_periodico_1>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_il_pozzo_numero_quattordici_periodico_2>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_il_pozzo_numero_quattordici_periodico_3> ;
-    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi> ;
+    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi>, <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi-a> ;
     schema1:genre <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_prosa> ;
     pribibo:hasIdentifier "work_il_pozzo_numero_quattordici"^^xsd:string ;
     pribibo:hasPublicationComponent <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_pozzo_numero_quattordici_1934>,
@@ -37616,7 +37620,7 @@
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_la_nostra_casa_si_trasforma_periodico_1>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_la_nostra_casa_si_trasforma_periodico_2>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_la_nostra_casa_si_trasforma_vlc> ;
-    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_vlc> ;
+    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_vlc>, <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi-a> ;
     rdaw:P10072_has_manifestation_of_work <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_saggi_italiani_1960> ;
     schema1:genre <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_prosa> ;
     pribibo:hasIdentifier "work_la_nostra_casa_si_trasforma"^^xsd:string ;
@@ -37634,7 +37638,7 @@
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_le_tre_rose_di_collemaggio_mdi-a>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_le_tre_rose_di_collemaggio_vlc> ;
     lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi>,
-        <https://github.com/mod-bib/biblio-gad/ontology/work/work_vlc> ;
+        <https://github.com/mod-bib/biblio-gad/ontology/work/work_vlc>, <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi-a> ;
     schema1:genre <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_prosa> ;
     pribibo:hasIdentifier "work_le_tre_rose_di_collemaggio"^^xsd:string ;
     pribibo:hasPublicationComponent <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_antico_vigore_1935>,
@@ -37676,7 +37680,7 @@
     lrmoo:R3_is_realised_in <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_il_capolavoro_di_figaro>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_per_un_barbiere_mdi-a>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_per_un_barbiere_vlc> ;
-    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_vlc> ;
+    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_vlc>, <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi-a> ;
     schema1:genre <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_prosa> ;
     pribibo:hasIdentifier "work_per_un_barbiere"^^xsd:string ;
     pribibo:hasPublicationComponent <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_barbiere_di_siviglia_1954>,
@@ -37719,7 +37723,7 @@
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_risotto_alla_milanese_vallecchi>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_risotto_patrio_mdi-a>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_risotto_patrio_vlc> ;
-    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_vlc> ;
+    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_vlc>, <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi-a> ;
     rdaw:P10072_has_manifestation_of_work <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_agenda_vallecchi_1960> ;
     schema1:genre <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_prosa> ;
     pribibo:hasIdentifier "work_risotto_patrio"^^xsd:string ;
@@ -37737,7 +37741,7 @@
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_spume_periodico>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_spume_vlc> ;
     lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_a>,
-        <https://github.com/mod-bib/biblio-gad/ontology/work/work_vlc> ;
+        <https://github.com/mod-bib/biblio-gad/ontology/work/work_vlc>, <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi-a> ;
     schema1:genre <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_prosa> ;
     pribibo:hasIdentifier "work_spume_sotto_i_piani_di_invrea"^^xsd:string ;
     pribibo:hasPublicationComponent <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_spume_1940>,
@@ -37755,7 +37759,7 @@
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_terra_lombarda_periodico>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_terra_lombarda_vlc> ;
     lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_a>,
-        <https://github.com/mod-bib/biblio-gad/ontology/work/work_vlc> ;
+        <https://github.com/mod-bib/biblio-gad/ontology/work/work_vlc>, <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi-a> ;
     schema1:genre <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_prosa> ;
     pribibo:hasIdentifier "work_terra_lombarda"^^xsd:string ;
     pribibo:hasPublicationComponent <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_terra_lombarda_1940>,
@@ -37815,7 +37819,7 @@
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_mercato_frutta_e_verdura_mdi-a>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_mercato_frutta_e_verdura_periodico_1>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_mercato_frutta_e_verdura_periodico_2> ;
-    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi> ;
+    lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi>, <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi-a> ;
     schema1:genre <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_prosa> ;
     pribibo:hasIdentifier "work_mercato_di_frutta_e_verdura"^^xsd:string ;
     pribibo:hasPublicationComponent <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_mercato_di_frutta_e_verdura_1939>,
@@ -37941,7 +37945,7 @@
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_la_borsa_di_milano_periodico>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_una_mattinata_alla_borsa_periodico> ;
     lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi>,
-        <https://github.com/mod-bib/biblio-gad/ontology/work/work_vlc> ;
+        <https://github.com/mod-bib/biblio-gad/ontology/work/work_vlc>, <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi-a> ;
     schema1:genre <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_prosa> ;
     pribibo:hasIdentifier "work_alla_borsa_di_milano"^^xsd:string ;
     pribibo:hasPublicationComponent <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_alla_borsa_di_milano_1939>,
@@ -38160,7 +38164,7 @@
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_il_viaggio_delle_acque_periodico_3>,
         <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_il_viaggio_delle_acque_vlc> ;
     lrmoo:R67i_forms_part_of <https://github.com/mod-bib/biblio-gad/ontology/work/work_a>,
-        <https://github.com/mod-bib/biblio-gad/ontology/work/work_vlc> ;
+        <https://github.com/mod-bib/biblio-gad/ontology/work/work_vlc>, <https://github.com/mod-bib/biblio-gad/ontology/work/work_mdi-a> ;
     schema1:genre <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_prosa> ;
     pribibo:hasIdentifier "work_il_viaggio_delle_acque"^^xsd:string ;
     pribibo:hasPublicationComponent <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_il_viaggio_delle_acque_1940>,
