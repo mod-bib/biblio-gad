@@ -1,6 +1,6 @@
 from collections import defaultdict
 import bokeh
-from bokeh.models import HoverTool, Scatter, CustomJS, RadioButtonGroup, Div, InlineStyleSheet
+from bokeh.models import HoverTool, Scatter, CustomJS, RadioButtonGroup, Div, InlineStyleSheet, Legend, LegendItem
 from bokeh.plotting import figure, from_networkx, output_file, save
 from bokeh.layouts import row, column
 import networkx as nx
@@ -25,6 +25,21 @@ type_colors = {
     "http://www.cidoc-crm.org/cidoc-crm/E39_Actor": "#3a0551"
 }
 default_color = "#9e9ac8"
+
+legend_colors = {
+    "schema:Person": "#33087e",
+    "schema:Place": "#a12d16",
+    "lrmoo:F1_Work": "#07aec8",
+    "lrmoo:F2_Expression": "#046877",
+    "pribibo:VolumePublication": "#023C45",
+    "pribibo:PeriodicalIssue": "#084048",
+    "pribibo:Periodical": "#324548",
+    "pribibo:PublicationComponent": "#1D636D",
+    "pribibo:VolumeItem": "#013239",
+    "pribibo:IssueItem": "#01262C",
+    "skos:Concept": "#A42DA2",
+    "crm:E39_Actor": "#3a0551"
+}
 
 # Optional: map local names or QNames to canonical keys if your TTL varies
 def qname_or_str(term):
@@ -74,7 +89,7 @@ plot = figure(
 plot.title.text_font_size = "25px"
 plot.title.text_color = "darkslategray"
 
-graph = from_networkx(G, nx.spring_layout, seed=42, scale=1.0, center=(0, 0))
+graph = from_networkx(G, nx.spring_layout, k=1, seed=42, scale=1.0, center=(0, 0))
 
 ds = graph.node_renderer.data_source
 seen_types = {str(o) for _, p, o in g if p == RDF.type}
@@ -88,7 +103,7 @@ deg = {str(node): d for node, d in G.degree()}
 
 raw_deg = [deg.get(n, 0) for n in node_ids]
 max_d = max(raw_deg) if raw_deg else 1
-min_size, max_size = 15, 50
+min_size, max_size = 5, 25
 
 ds.data["index"] = node_ids
 ds.data["degree"] = raw_deg
@@ -299,6 +314,19 @@ radio_button_group.js_on_change(
 
 sidebar = column(div, radio_button_group, sizing_mode="fixed", width=220, height=600)
 layout = row(sidebar, plot, sizing_mode="stretch_both")
+
+legend_items = []
+for node_class, color in legend_colors.items():
+    legend_info = plot.scatter(
+        x=[None],
+        y=[None],
+        size=10,
+        fill_color=color,
+        line_color="white",
+    )
+    legend_items.append(LegendItem(label=node_class, renderers=[legend_info]))
+
+plot.add_layout(Legend(items=legend_items, title="Legend", location="top_right"), "right")
 
 output_file("network_case_1.html")
 save(layout)
