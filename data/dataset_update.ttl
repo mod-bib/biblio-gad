@@ -9,6 +9,8 @@
 @prefix schema1: <http://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix oa: <http://www.w3.org/ns/oa#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_catalogo_di_mostra> a skos:Concept ;
     rdfs:label "Catalogo di mostra"^^xsd:string ;
@@ -515,7 +517,11 @@
     pribibo:hasIdentifier "volumeitem_l'a_1943_bal"^^xsd:string ;
     pribibo:hasTitle "L'Adalgisa - Disegni milanesi"^^xsd:string ;
     pribibo:isAnnotated true ;
-    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_notte_di_luna_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_quando_il_girolamo_ha_smesso_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_claudio_disimpara_a_vivere_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_quattro_figlie_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_strane_dicerie_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_i_ritagli_di_tempo_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_navi_approdano_al_parapagal_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_concerto_di_120_professori_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_al_parco_in_una_sera_di_maggio_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_ladalgisa_1944> .
+    pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_notte_di_luna_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_quando_il_girolamo_ha_smesso_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_claudio_disimpara_a_vivere_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_quattro_figlie_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_strane_dicerie_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_i_ritagli_di_tempo_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_navi_approdano_al_parapagal_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_un_concerto_di_120_professori_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_al_parco_in_una_sera_di_maggio_1944>, <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_ladalgisa_1944> ;
+    pribibo:hasAnnotation <https://github.com/mod-bib/biblio-gad/ontology/annotation/annotation_item_la_1944_bal_1>,
+        <https://github.com/mod-bib/biblio-gad/ontology/annotation/annotation_item_la_1944_bal_2>,
+        <https://github.com/mod-bib/biblio-gad/ontology/annotation/annotation_item_la_1944_bal_3>,
+        <https://github.com/mod-bib/biblio-gad/ontology/annotation/annotation_item_la_1944_bal_4> .
 
 <https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1944_btm> a pribibo:VolumeItem ;
     lrmoo:R7_exemplifies <https://github.com/mod-bib/biblio-gad/ontology/ceg/ceg_la_1944> ;
@@ -39257,3 +39263,91 @@
     pribibo:hasTitle "Il Tesoretto. Almanacco dello \"Specchio\""^^xsd:string ;
     pribibo:isAnnotated true ;
     pribibo:represents <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_ladalgisa_1941> .
+
+<https://github.com/mod-bib/biblio-gad/ontology/annotation/annotation_item_la_1944_bal_1> a oa:Annotation ;
+    dcterms:created <https://github.com/mod-bib/biblio-gad/ontology/1944/1944> ;
+    dcterms:creator <https://github.com/mod-bib/biblio-gad/ontology/person/person_ceg> ;
+    oa:hasBody <https://github.com/mod-bib/biblio-gad/ontology/textualbody/textualbody_annotation_item_bal_1944_1> ;
+    oa:hasTarget <https://github.com/mod-bib/biblio-gad/ontology/specificresource/specificresource_annotation_item_bal_1944_1> ;
+    oa:motivatedBy <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_introducing_variants> ;
+    pribibo:hasAnnotationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_annotazione_testuale> ;
+    pribibo:hasIdentifier "annotation_item_la_1944_bal_1"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/annotation/annotation_item_la_1944_bal_2> a oa:Annotation ;
+    dcterms:created <https://github.com/mod-bib/biblio-gad/ontology/1944/1944> ;
+    dcterms:creator <https://github.com/mod-bib/biblio-gad/ontology/person/person_ceg> ;
+    oa:hasBody <https://github.com/mod-bib/biblio-gad/ontology/textualbody/textualbody_annotation_item_bal_1944_2> ;
+    oa:hasTarget <https://github.com/mod-bib/biblio-gad/ontology/specificresource/specificresource_annotation_item_bal_1944_2> ;
+    oa:motivatedBy <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_critiquing_textual_solutions> ;
+    pribibo:hasAnnotationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_annotazione_testuale> ;
+    pribibo:hasIdentifier "annotation_item_la_1944_bal_2"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/annotation/annotation_item_la_1944_bal_3> a oa:Annotation ;
+    dcterms:created <https://github.com/mod-bib/biblio-gad/ontology/1944/1944> ;
+    dcterms:creator <https://github.com/mod-bib/biblio-gad/ontology/person/person_ceg> ;
+    oa:hasBody <https://github.com/mod-bib/biblio-gad/ontology/textualbody/textualbody_annotation_item_bal_1944_3> ;
+    oa:hasTarget <https://github.com/mod-bib/biblio-gad/ontology/annotation/annotation_item_la_1944_bal_4> ;
+    oa:motivatedBy <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_linking> ;
+    pribibo:hasAnnotationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_asterisco_tra_parentesi_tonde> ;
+    pribibo:hasIdentifier "annotation_item_la_1944_bal_3"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/concept/concept_asterisco_tra_parentesi_tonde> a skos:Concept ;
+    rdfs:label "Asterisco tra parentesi tonde"^^xsd:string ;
+    pribibo:hasIdentifier "concept_asterisco_tra_parentesi_tonde"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/concept/concept_critiquing_textual_solutions> a skos:Concept ;
+    rdfs:label "Critinquing textual solutions"^^xsd:string ;
+    pribibo:hasIdentifier "concept_critiquing_textual_solutions"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/concept/concept_identifying_literary_sources> a skos:Concept ;
+    rdfs:label "Identifying literary sources"^^xsd:string ;
+    pribibo:hasIdentifier "concept_identifying_literary_sources"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/concept/concept_introducing_variants> a skos:Concept ;
+    rdfs:label "Introducing variants"^^xsd:string ;
+    pribibo:hasIdentifier "concept_introducing_variants"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/concept/concept_linking> a skos:Concept ;
+    rdfs:label "Linking"^^xsd:string ;
+    pribibo:hasIdentifier "concept_linking"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/specificresource/specificresource_annotation_item_bal_1944_1> a oa:SpecificResource ;
+    oa:TextQuoteSelector "commodori»."^^xsd:string ;
+    pribibo:hasIdentifier "specificresource_annotation_item_bal_1944_1"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/specificresource/specificresource_annotation_item_bal_1944_2> a oa:SpecificResource ;
+    oa:TextQuoteSelector "A irretire l’anima golosa d’un duemila preti di campagna nel ròccolo del nove per cento"^^xsd:string ;
+    pribibo:hasIdentifier "specificresource_annotation_item_bal_1944_2"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/specificresource/specificresource_annotation_item_bal_1944_4> a oa:SpecificResource ;
+    oa:TextQuoteSelector "Dalle insubri cavalle esercitato"^^xsd:string ;
+    pribibo:hasIdentifier "specificresource_annotation_item_bal_1944_4"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/textualbody/textualbody_annotation_item_bal_1944_1> a oa:TextualBody ;
+    oa:BodyValue "farabutti .»"^^xsd:string ;
+    pribibo:hasIdentifier "textualbody_annotation_item_bal_1944_1"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/textualbody/textualbody_annotation_item_bal_1944_2> a oa:TextualBody ;
+    oa:BodyValue "A irretire l’anima golosa d’un duemila preti di campagna nel ròccolo del nove per cento"^^xsd:string ;
+    pribibo:hasIdentifier "textualbody_annotation_item_bal_1944_2"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/textualbody/textualbody_annotation_item_bal_1944_3> a oa:TextualBody ;
+    oa:BodyValue "(*)"^^xsd:string ;
+    pribibo:hasIdentifier "textualbody_annotation_item_bal_1944_3"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/textualbody/textualbody_annotation_item_bal_1944_4> a oa:TextualBody ;
+    oa:BodyValue "A. Manzoni = “Urania”: v.2"^^xsd:string ;
+    pribibo:hasIdentifier "textualbody_annotation_item_bal_1944_4"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/annotation/annotation_item_la_1944_bal_4> a oa:Annotation ;
+    dcterms:created <https://github.com/mod-bib/biblio-gad/ontology/1944/1944> ;
+    dcterms:creator <https://github.com/mod-bib/biblio-gad/ontology/person/person_ceg> ;
+    oa:hasBody <https://github.com/mod-bib/biblio-gad/ontology/textualbody/textualbody_annotation_item_bal_1944_4> ;
+    oa:hasTarget <https://github.com/mod-bib/biblio-gad/ontology/specificresource/specificresource_annotation_item_bal_1944_4> ;
+    oa:motivatedBy <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_identifying_literary_sources> ;
+    pribibo:hasAnnotationType <https://github.com/mod-bib/biblio-gad/ontology/concept/concept_annotazione_testuale> ;
+    pribibo:hasIdentifier "annotation_item_la_1944_bal_4"^^xsd:string .
+
+<https://github.com/mod-bib/biblio-gad/ontology/concept/concept_annotazione_testuale> a skos:Concept ;
+    rdfs:label "Annotazione testuale"^^xsd:string ;
+    pribibo:hasIdentifier "concept_annotazione_testuale"^^xsd:string .
