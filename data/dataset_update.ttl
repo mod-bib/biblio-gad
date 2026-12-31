@@ -36916,7 +36916,7 @@
 
 <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_la_seconda_edizione> a lrmoo:F2_Expression ;
     lrmoo:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_la> ;
-    lrmoo:R4i_is_embodied_in <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_1945> ;
+    lrmoo:R4i_is_embodied_in <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_la_1945> ;
     pribibo:hasCompositionDateFrom "?"^^xsd:string ;
     pribibo:hasCompositionDateTo "ante 21/07/1945"^^xsd:string ;
     pribibo:hasIdentifier "expression_l'a_seconda_edizione"^^xsd:string ;
@@ -37888,8 +37888,8 @@
 
 <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_la_princeps> a lrmoo:F2_Expression ;
     lrmoo:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_la> ;
-    lrmoo:R4i_is_embodied_in <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_1944>,
-        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_2012> ;
+    lrmoo:R4i_is_embodied_in <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_la_1944>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_la_2012> ;
     pribibo:hasCompositionDateFrom "post 09/1941"^^xsd:string ;
     pribibo:hasCompositionDateTo "ante 22/12/1943"^^xsd:string ;
     pribibo:hasIdentifier "expression_l'a_princeps"^^xsd:string ;
@@ -38120,8 +38120,8 @@
 
 <https://github.com/mod-bib/biblio-gad/ontology/expression/expression_la_sf> a lrmoo:F2_Expression ;
     lrmoo:R3i_realises <https://github.com/mod-bib/biblio-gad/ontology/work/work_la> ;
-    lrmoo:R4i_is_embodied_in <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_1955>,
-        <https://github.com/mod-bib/biblio-gad/ontology/publicationcomponent/publicationcomponent_la_1988> ;
+    lrmoo:R4i_is_embodied_in <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_la_1955>,
+        <https://github.com/mod-bib/biblio-gad/ontology/volumepublication/volumepublication_la_1988> ;
     pribibo:hasCompositionDateFrom "post 12/1952"^^xsd:string ;
     pribibo:hasCompositionDateTo "ante 12/1955"^^xsd:string ;
     pribibo:hasIdentifier "expression_l'a_sf"^^xsd:string ;
