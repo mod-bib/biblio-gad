@@ -139,7 +139,7 @@ nav a:hover {
 }
 
 .subgrid-item button {
-    background-color: #4f2f4f;
+    background-color: darkslategray;
 }
 
 .title-highlight {
@@ -151,6 +151,15 @@ nav a:hover {
     height:fit-content;
 }
 
+#boxes p {
+    text-align: justify;
+    padding: 1em;
+}
+
+.cover-highlight {
+    color: darkslategray;
+    font-weight: bold;
+}
 /*main page sections*/
 
 /* #boxes {
