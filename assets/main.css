@@ -23,9 +23,10 @@
     --body-secondary-light: #746a95;
     --body-complementary-light: rgba(52, 32, 30, 0.8);
     --body-complementary: rgb(47, 24, 21);
-    --nav-height: 10vh;
+    --nav-height: 7vh;
     --height-title-case-la: 6vh;
     --option-band-case-la: 15vh;
+    --footer-height: 3vh;
 }
 body {
     /* background-color: white; */
@@ -54,7 +55,7 @@ h3 {
     padding-top: 0.5em;
 }
 nav {
-    background-color: var(--body-primary);
+    background-color: rgba(255, 255, 255, 0.6);
     border-bottom: 1px black;
     height: var(--nav-height);
     /* filter: drop-shadow(0px 0px 10px rgba(255,255,255,.5)) */
@@ -65,11 +66,13 @@ nav {
     color: white !important;
 }
 nav a {
-    color: black;
+    color: darkslategray;
     text-decoration: none;
+    font-weight: bold;
 }
 nav a:hover {
     font-weight: bold;
+    color: rgba(68, 67, 67, 0.7);
 }
 .grid-container {
     display: grid;
@@ -78,10 +81,13 @@ nav a:hover {
 }
 #index-container {
     scroll-behavior: smooth;
+    overflow-x: hidden;
+    overflow-y: hidden;
+
 }
 #cover {
-    height: 100vh;
-    background-color: rgba(255, 255, 255, 0.5);
+    height: 90vh;
+    background-color: rgba(255, 255, 255, 0.6);
     background-size: cover;
     position: relative;
     display: grid;
@@ -110,7 +116,7 @@ nav a:hover {
 #cover-item-title > h1 {
     font-size: 7em;
     text-align: left;
-    padding-bottom: 0.2em;
+    /* padding-bottom: 0.2em; */
     color: rgba(68, 67, 67, 0.7);
 }
 
@@ -140,9 +146,14 @@ nav a:hover {
     font-weight: bold;
 }
 
+#boxes {
+    align-self: center;
+    height:fit-content;
+}
+
 /*main page sections*/
 
-#boxes {
+/* #boxes {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 5px;
@@ -177,7 +188,7 @@ nav a:hover {
 
 #credits-box {
     grid-column: 3;
-}
+} */
 
 #project, #main-model {
     height: fit-content;
@@ -628,12 +639,24 @@ div[data-classType] {
 
 /*----Footer----*/
 #footer {
-    height: min-content;
-    background-color: var(--body-primary);
-    border-top: 1px solid black;
-    margin-top: 2em;
+    height: fit-content;
+    background-color: rgba(255, 255, 255, 0.6);
+    width: 100vw;
+    /* box-shadow: 0 4px 5px -5px var(--body-secondary); */
+    border-top: 1px solid rgba(128, 128, 128, 0.4);
 }
-footer .row {
+
+#footer p {
+    text-align: center;
+    margin-bottom: 0 !important;
+}
+
+#footer a {
+    color: darkslategray;
+    font-weight: bold;
+}
+
+/* footer .row {
     padding: 0;
 }
 #footer-title {
@@ -660,7 +683,7 @@ footer .row {
 #footer i {
     padding-right: 0.5rem;
     color: black;
-}
+} */
 
 /*Visualization 1 L'A*/
 #main-case-1 {
