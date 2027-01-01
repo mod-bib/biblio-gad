@@ -39328,7 +39328,7 @@
     pribibo:hasIdentifier "textualbody_annotation_item_bal_1944_1"^^xsd:string .
 
 <https://github.com/mod-bib/biblio-gad/ontology/textualbody/textualbody_annotation_item_bal_1944_2> a oa:TextualBody ;
-    oa:BodyValue "A irretire l’anima golosa d’un duemila preti di campagna nel ròccolo del nove per cento"^^xsd:string ;
+    oa:BodyValue "Sta bene"^^xsd:string ;
     pribibo:hasIdentifier "textualbody_annotation_item_bal_1944_2"^^xsd:string .
 
 <https://github.com/mod-bib/biblio-gad/ontology/textualbody/textualbody_annotation_item_bal_1944_3> a oa:TextualBody ;

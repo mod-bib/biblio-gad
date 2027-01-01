@@ -1,0 +1,6 @@
+item,itemTitle,keeperLabel,hasAnnotations,note
+https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1943_bal,L'Adalgisa - Disegni milanesi,Biblioteca Archivio Liberati,true,
+https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1944_btm,L'Adalgisa - Disegni milanesi,Biblioteca Trivulziana di Milano,true,Postille per il tipografo
+https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1945_bal,L'Adalgisa - Disegni milanesi,Biblioteca Archivio Liberati,true,
+https://github.com/mod-bib/biblio-gad/ontology/volumeitem/volumeitem_la_1945_btm,L'Adalgisa - Disegni milanesi,Biblioteca Trivulziana di Milano,false,
+https://github.com/mod-bib/biblio-gad/ontology/issueitem/issueitem_tesoretto_1941_19_btm,"Il Tesoretto. Almanacco dello ""Specchio""",Biblioteca Trivulziana di Milano,true,Correzioni
