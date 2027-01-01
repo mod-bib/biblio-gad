@@ -714,3 +714,27 @@ div[data-classType] {
     font-size: x-large;
     color: aliceblue;
 }
+
+#fixed-doc-nav {
+    position: sticky;
+    margin-top: 2em;
+    margin-bottom: 6em;
+    text-align: center;
+}
+
+#fixed-doc-nav a {
+    background-color: darkslategray;
+    color: white;
+    padding: 1em;
+    border-radius: 5px;
+    margin-right: 0.6em;
+}
+
+#footer-text {
+    padding: 2em;
+}
+
+#footer-links {
+    padding: 2em;
+    font-size: larger;
+}
