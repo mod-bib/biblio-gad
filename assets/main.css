@@ -138,8 +138,15 @@ nav a:hover {
     text-align: center;
 }
 
-.subgrid-item button {
+.subgrid-item h4 {
+    margin-bottom: 0.5em;
+}
+
+.subgrid-item a.button {
     background-color: darkslategray;
+    padding: 0.5em;
+    border-radius: 5px;
+    color: white;
 }
 
 .title-highlight {
@@ -147,8 +154,9 @@ nav a:hover {
 }
 
 #boxes {
-    align-self: center;
+    align-self: self-start;
     height:fit-content;
+    padding-top: 1em;
 }
 
 #boxes p {
