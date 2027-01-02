@@ -42,7 +42,7 @@
             </div>
             </nav>
           </div>
-            <div class="container col-md-12" id="project">
+            <div class="container col-md-12" id="documentation">
                 <h1 id="project-sec">Documentation</h1>
                 <div id="fixed-doc-nav">
                     <a class="button" href="#ontology-title">Ontology</a>
@@ -51,11 +51,33 @@
                 </div>
                 <div>
                     <h2 id="ontology-title">Ontology</h2>
-                    <p></p>
+                    <p>In order to formalize the ontology, a sample of the data was selected, transformed in turtle format and used as a base to further describe the ontology in <a href="https://protege.stanford.edu/" target="_blank">Protégé</a>. Specifically, the sample includes the short-story <i>Al Parco in una sera di maggio</i> – which presents relations at the work level with the novel <i>Un fulmine sul 220</i> and, before being included in the collection <i>L’Adalgisa</i>, was published in the magazine «Primato» with the title <i>La benignità</i> – and the article <i>La centrale di Cornigliano</i>, in order to include the offprint held in the author’s library.</p>
+                    <p>The sample turtle file, complemented with object and data properties declarations, was then opened in the ontology editor in order to further refine it. Each class was described by introducing restrictions. Specifically, <span class="class-or-prop">Publication</span> was described as subclass of <span class="class-or-prop">F3 Manifestation</span> and <span class="class-or-prop">PeriodicalIssue</span>, <span class="class-or-prop">Offprint</span> and <span class="class-or-prop">VolumePublication</span> as subclasses of <span class="class-or-prop">Publication</span>; <span class="class-or-prop">Clipping</span>, <span class="class-or-prop">IssueItem</span>, <span class="class-or-prop">OffprintItem</span> and <span class="class-or-prop">VolumeItem</span> as subclasses of <span class="class-or-prop">F5 Item</span>. Disjointness was declared on sibling classes and on <span class="class-or-prop">PublicationComponent</span> and <span class="class-or-prop">F3 Manifestation</span>. Additionally, quantifier and cardinality restrictions were introduced where relevant. Specifically,  <strong>existential restrictions</strong> where introduced whenever it was necessary to specify that individuals of a class are related through a property with at least one individual belonging to the specified class. For example, individuals of the class <span class="class-or-prop">F2_Expression</span> are related by the property <span class="class-or-prop">lrmoo:R4i_is_embodied_in</span> in at least one individual belonging to class <span class="class-or-prop">F3_Manifestation</span>, i.e. each text must be embodied in at least one publication.</p>
+                    <pre>
+                      lrmoo:F2_Expression rdf:type owl:Class ;
+                          rdfs:subClassOf [ rdf:type owl:Restriction ;
+                          owl:onProperty lrmoo:R4i_is_embodied_in ;
+                          owl:someValuesFrom lrmoo:F3_Manifestation
+                      ]
+                    </pre>
+                    <p><strong>Universal restriction</strong> where introduced whenever it was necessary to state that individuals of a given class are related through a property only with individuals belonging to the specified class. For example, since, at the Manifestation level, volumes, periodical issues and offprints were distinguished, universal restrictions where declared on the property <span class="class-or-prop">lrmoo:R7_is_exemplified_by</span> to specify that offprints can only be exemplified by offprint items, volumes by volumes and issues by issues:</p>
+                    <pre>
+                      pribibo:Offprint rdf:type owl:Class ;
+                          rdfs:subClassOf pribibo:Publication ,
+                                          [ rdf:type owl:Restriction 
+                                          owl:onProperty lrmoo:R7i_is_exemplified_by ;
+                                          owl:allValuesFrom pribibo:OffprintItem
+                                          ]
+                    </pre>
+                    <p><strong>Qualified cardinality restrictions</strong> were also specified where relevant. A maximum cardinality of one, for instance, was declared on the property <span class="class-or-prop">lrmoo:R2_is_derivative_of</span> to state that an individual belonging to the class <span class="class-or-prop">F1_Work</span> can be related to maximum one individual of the same class from which it is derived. A cardinality of exactly one was declared on the property <span class="class-or-prop">isCutFrom</span>, to specify that a clipping can be related to only one physical object it is physically cut out from.</p>
+                    <p>For what concerns object properties, Protégé was used in order to specify inverse properties and properties characteristics. Additionally, for each object property <strong>domain</strong> and <strong>range</strong> were declared where appropriate. Finally, properties characteristics were specified (all properties are <strong>asymmetric</strong> and <strong>irreflexive</strong>, part-of properties are also <strong>transitive</strong>).</p>
+                    <p>SKOS was directly imported in the ontology in order to allow the definition of semantic relations between individuals reused from the Web Annotation Ontology and more specific individuals defined for the case study at hand.</p>
+                    <p>Finally, Protégé was used in order to add comments documenting the ontology and the classes, object properties and datatype properties in the model.</p>
                 </div>
                 <div>
                     <h2 id="vocabularies-title">SKOS vocabularies</h2>
-                    <p></p>
+                    <p>Values for typings were defined in SKOS controlled vocabularies. Specifically, three vocabularies were defined: the <i>Annotation Type Thesaurus</i>, the <i>Genre Thesaurus</i> and the <i>Publication Type Thesaurus</i>.</p>
+                    <p>The <i>Annotation Type Thesaurus</i> presents a classification of annotations deposited on copies of Gadda’s works based on formal characteristics. Based on the literature on the topic two <strong>top concepts</strong> have been identified: <strong>ownership note (nota di possesso)</strong> and <strong>marginal note (postilla)</strong>. Ownership notes, according to the taxonomy proposed by Frasso, were not assimilated to marginalia as their function lies primarily in the protection of the book. Within the category of marginalia, on the other hand, were included both graphic signs (e.g. what has traditionally been named “non-verbal” note) such as underlinings, foldings, symbols of various kinds, and verbal marginalia, namely textual annotations of varying extent and complexity. The following taxonomy is therefore both based on literature on the subject and on the typology of annotations on Gadda’s books, specifically on the copy of <i>L’Adalgisa</i> held at Biblioteca Archivio Liberati.</p>
                 </div>
                 <div>
                     <h2 id="website-title">Website</h2>

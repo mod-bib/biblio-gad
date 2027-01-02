@@ -207,15 +207,15 @@ nav a:hover {
     grid-column: 3;
 } */
 
-#project, #main-model {
+#project, #main-model, #documentation {
     height: fit-content;
     padding: 5em;
 }
-#project h1, #project h2, #main-model h1, #main-model h2, #voc-item-container h1 {
+#project h1, #project h2, #main-model h1, #main-model h2, #voc-item-container h1, #documentation h1 {
     font-family: 'Georgia';
     color: darkslategray;
 }
-#project h1, #main-model h1 {
+#project h1, #main-model h1, #documentation h1 {
     font-size: 3.5em;
 }
 
@@ -224,7 +224,7 @@ nav a:hover {
     padding-right: 0.5em;
 }
 
-#project p, #main-model p, #main-model li {
+#project p, #main-model p, #main-model li, #documentation p, #documentation li {
     font-size: 1.5em;
 }
 #biblio h1:first-child, #tei-encoding h1:first-child, #main-doc h1:first-child {
@@ -723,11 +723,18 @@ div[data-classType] {
 }
 
 #fixed-doc-nav a {
+    background-color: white;
+    border: 2px solid darkslategray;
+    color: darkslategray;
+    padding: 1em;
+    border-radius: 50px 50px 50px 50px;
+    margin-right: 0.6em;
+    font-weight: bold;
+}
+
+#fixed-doc-nav a:hover {
     background-color: darkslategray;
     color: white;
-    padding: 1em;
-    border-radius: 5px;
-    margin-right: 0.6em;
 }
 
 #footer-text {
@@ -737,4 +744,13 @@ div[data-classType] {
 #footer-links {
     padding: 2em;
     font-size: larger;
+}
+
+#documentation pre {
+    font-size: larger;
+}
+
+#documentation h2 {
+    padding-top: 2em;
+    color: darkslategray;
 }
